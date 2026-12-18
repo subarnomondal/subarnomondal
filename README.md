@@ -2,7 +2,7 @@
 
 Full-stack developer and SaaS architect. Final-year CSE (AI & ML) student at UEM Kolkata.
 
-Currently building [CLIO](https://github.com/subarnomondal/CLIO) — an autonomous AI Chromium browser and QA/defensive security workbench built with Electron, TypeScript, Chrome DevTools Protocol (CDP), and Model Context Protocol (MCP).
+Currently building [CLIO](https://github.com/subarnomondal/CLIO) – an autonomous AI Chromium browser and QA/defensive security workbench built with Electron, TypeScript, Chrome DevTools Protocol (CDP), and Model Context Protocol (MCP).
 
 ---
 
@@ -20,7 +20,7 @@ Currently building [CLIO](https://github.com/subarnomondal/CLIO) — an autonomo
 
 - Recognition certificate at **LTIMindtree Ideathon 2025** (Kolkata)
 - Participated in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
-- Built public projects including **CLIO**, **ironforge-gym**, and **edensportsandgames**
+- Built public projects including [**CLIO**](https://github.com/subarnomondal/CLIO), [**ironforge-gym**](https://github.com/subarnomondal/ironforge-gym), and [**edensportsandgames**](https://github.com/subarnomondal/edensportsandgames)
 - **166+ contributions** on GitHub in the past year
 
 ---
