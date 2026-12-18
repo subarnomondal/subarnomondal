@@ -1,16 +1,21 @@
-## Hi there 👋
+# Subarno Mondal
 
-<!--
-**subarnomondal/subarnomondal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and SaaS architect. Final-year CSE (AI & ML) student at UEM Kolkata.
 
-Here are some ideas to get you started:
+Currently building [CLIO](https://github.com/subarnomondal/CLIO) — an autonomous AI Chromium browser and QA/defensive security workbench built with Electron, TypeScript, Chrome DevTools Protocol (CDP), and Model Context Protocol (MCP).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Focus
+
+- Full-stack web architecture and developer tooling
+- Autonomous browser workflows and local-first AI agents
+- Minimal, fast, dark-first interfaces
+
+### Stack
+
+`TypeScript` `Next.js` `Node.js` `Python` `Electron` `React` `Tailwind CSS` `Express` `CDP` `MCP`
+
+---
+
+[GitHub](https://github.com/subarnomondal) · [Email](mailto:subarnomondal042@gmail.com)
