@@ -16,6 +16,13 @@ Currently building [CLIO](https://github.com/subarnomondal/CLIO) — an autonomo
 
 `TypeScript` `Next.js` `Node.js` `Python` `Electron` `React` `Tailwind CSS` `Express` `CDP` `MCP`
 
+### Achievements
+
+- Recognition certificate at **LTIMindtree Ideathon 2025** (Kolkata)
+- Participated in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
+- Built public projects including **CLIO**, **ironforge-gym**, and **edensportsandgames**
+- **166+ contributions** on GitHub in the past year
+
 ---
 
 [GitHub](https://github.com/subarnomondal) · [Email](mailto:subarnomondal042@gmail.com)
