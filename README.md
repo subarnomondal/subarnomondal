@@ -19,6 +19,7 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
 | **[CursorPilot](https://github.com/subarnomondal/CursorPilot)**<br/>`TypeScript` `Electron` `CDP` `MCP` · [`v1.0.1`](https://github.com/subarnomondal/CursorPilot/releases/tag/v1.0.1) · [Demo](https://github.com/subarnomondal/CursorPilot/blob/main/assets/demo.mp4) | Autonomous Chromium browser with an AI sidebar and animated cursor. Runs live DOM-based navigation, QA checks, and defensive security audits with cloud or local LLMs and a stdio MCP server. |
 | **[CLIO](https://github.com/subarnomondal/CLIO)**<br/>`Python` `Three.js` `Playwright` `MCP` · [Demo](https://github.com/subarnomondal/CLIO/blob/main/assets/demo_video.mp4) | Local-first AI desktop assistant and real-time 3D VTuber engine with FFT lip-sync, LLM-directed expressions, rolling 7-day memory, offline privacy mode, and Windows automation. |
 | **[ironforge-gym](https://github.com/subarnomondal/ironforge-gym)**<br/>`TypeScript` `Next.js` `Tailwind CSS` `Framer Motion` · [Live](https://ironforge-gym-eosin.vercel.app) | Responsive multi-page fitness web application featuring class schedules, trainer profiles, membership tiers, motion choreography, and an integrated WhatsApp inquiry widget. |
+| **Confidential Project**<br/>`Private` `In Development` · *Undisclosed* | Active private build under development. Details, architecture, and source code are intentionally undisclosed pending release. |
 
 <p align="center">
   <img src="assets/city-3d.svg" alt="Animated 3D isometric city skyline" width="100%" />

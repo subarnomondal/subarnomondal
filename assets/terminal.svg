@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 444" width="820" height="444" role="img" aria-label="Hiyoku016 — Profile Summary Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 464" width="820" height="464" role="img" aria-label="Hiyoku016 — Profile Summary Terminal">
   <defs>
     <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
@@ -11,10 +11,10 @@
       <stop offset="100%" stop-color="#11161d"/>
     </linearGradient>
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="818" height="442" rx="12" ry="12"/>
+      <rect x="1" y="1" width="818" height="462" rx="12" ry="12"/>
     </clipPath>
     <clipPath id="typeClip">
-      <rect class="type-mask" x="45" y="404" width="336" height="28"/>
+      <rect class="type-mask" x="45" y="424" width="336" height="28"/>
     </clipPath>
     <style>
       .mono {
@@ -40,6 +40,7 @@
       .indigo { fill: #a5b4fc; }
       .green { fill: #7ee787; }
       .sky { fill: #a5d6ff; }
+      .amber { fill: #fbbf24; }
 
       .type-cursor {
         transform: translateX(338px);
@@ -101,7 +102,7 @@
 
   <g clip-path="url(#cardClip)">
     <!-- Terminal background -->
-    <rect x="0" y="0" width="820" height="444" fill="#0d1117"/>
+    <rect x="0" y="0" width="820" height="464" fill="#0d1117"/>
 
     <!-- Top header bar -->
     <rect x="0" y="0" width="820" height="40" fill="url(#headerBg)"/>
@@ -110,7 +111,7 @@
     <!-- Animated top & bottom glowing energy beams -->
     <rect x="0" y="0" width="820" height="2" fill="#1f2937" opacity="0.5"/>
     <rect class="beam-top" x="0" y="0" width="260" height="2" fill="url(#beam)"/>
-    <rect class="beam-bottom" x="0" y="442" width="240" height="2" fill="url(#beam)" opacity="0.8"/>
+    <rect class="beam-bottom" x="0" y="462" width="240" height="2" fill="url(#beam)" opacity="0.8"/>
 
     <!-- Window controls -->
     <circle cx="24" cy="20" r="5.5" fill="#ff5f56" opacity="0.85"/>
@@ -145,35 +146,39 @@
     <text x="178" y="206" class="mono dim">live</text>
     <text x="252" y="206" class="mono muted">Next.js multi-page fitness web application</text>
 
+    <text x="45" y="226" class="mono amber">[redacted]/</text>
+    <text x="178" y="226" class="mono dim">private</text>
+    <text x="252" y="226" class="mono muted">Confidential project &#8212; undisclosed pending release</text>
+
     <!-- 3. Environment / Tech Stack -->
-    <text x="28" y="238" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat stack.env</tspan></text>
-    <text x="45" y="260" class="mono muted">LANG</text>
-    <text x="90" y="260" class="mono dim">=</text>
-    <text x="108" y="260" class="mono sky">"TypeScript, Python, JavaScript"</text>
-    <text x="45" y="280" class="mono muted">WEB</text>
+    <text x="28" y="258" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat stack.env</tspan></text>
+    <text x="45" y="280" class="mono muted">LANG</text>
     <text x="90" y="280" class="mono dim">=</text>
-    <text x="108" y="280" class="mono sky">"Next.js, React, Node.js, Express, Tailwind CSS, Electron"</text>
-    <text x="45" y="300" class="mono muted">AI</text>
+    <text x="108" y="280" class="mono sky">"TypeScript, Python, JavaScript"</text>
+    <text x="45" y="300" class="mono muted">WEB</text>
     <text x="90" y="300" class="mono dim">=</text>
-    <text x="108" y="300" class="mono green">"Chrome DevTools Protocol, Playwright, MCP, Ollama, Three.js"</text>
+    <text x="108" y="300" class="mono sky">"Next.js, React, Node.js, Express, Tailwind CSS, Electron"</text>
+    <text x="45" y="320" class="mono muted">AI</text>
+    <text x="90" y="320" class="mono dim">=</text>
+    <text x="108" y="320" class="mono green">"Chrome DevTools Protocol, Playwright, MCP, Ollama, Three.js"</text>
 
     <!-- 4. Recognition & Activity -->
-    <text x="28" y="332" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat achievements.log</tspan></text>
-    <text x="45" y="354" class="mono cyan">[2025]</text>
-    <text x="108" y="354" class="mono muted">First Runner-Up &#8212; LTIMindtree Ideathon Contest</text>
-    <text x="45" y="374" class="mono indigo">[PROG]</text>
-    <text x="108" y="374" class="mono muted">TCS HackQuest &#183; WEN-Ignite Entrepreneurship Program</text>
-    <text x="45" y="394" class="mono green">[OPEN]</text>
-    <text x="108" y="394" class="mono muted">Available for full-stack &amp; AI engineering collaborations</text>
+    <text x="28" y="352" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat achievements.log</tspan></text>
+    <text x="45" y="374" class="mono cyan">[2025]</text>
+    <text x="108" y="374" class="mono muted">First Runner-Up &#8212; LTIMindtree Ideathon Contest</text>
+    <text x="45" y="394" class="mono indigo">[PROG]</text>
+    <text x="108" y="394" class="mono muted">TCS HackQuest &#183; WEN-Ignite Entrepreneurship Program</text>
+    <text x="45" y="414" class="mono green">[OPEN]</text>
+    <text x="108" y="414" class="mono muted">Available for full-stack &amp; AI engineering collaborations</text>
 
     <!-- 5. Animated typing prompt line with tracking cursor -->
-    <text x="28" y="422" class="mono"><tspan class="prompt">&#10095;</tspan></text>
+    <text x="28" y="442" class="mono"><tspan class="prompt">&#10095;</tspan></text>
     <g clip-path="url(#typeClip)">
-      <text x="45" y="422" class="mono cmd" textLength="332" lengthAdjust="spacing">Developing CursorPilot &#183; CLIO &#183; MCP tools</text>
+      <text x="45" y="442" class="mono cmd" textLength="332" lengthAdjust="spacing">Developing CursorPilot &#183; CLIO &#183; MCP tools</text>
     </g>
-    <rect class="type-cursor" x="45" y="409" width="8" height="15" rx="1.5" fill="#38bdf8"/>
+    <rect class="type-cursor" x="45" y="429" width="8" height="15" rx="1.5" fill="#38bdf8"/>
   </g>
 
   <!-- Card border -->
-  <rect x="1" y="1" width="818" height="442" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="818" height="462" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1"/>
 </svg>
