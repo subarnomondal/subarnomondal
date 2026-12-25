@@ -43,7 +43,7 @@
     </linearGradient>
     <linearGradient id="hlBeam-0" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="tr-1" x1="100%" y1="0%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.95"/>
@@ -70,7 +70,7 @@
     </linearGradient>
     <linearGradient id="hlBeam-3" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="tr-4" x1="100%" y1="0%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#34d399" stop-opacity="0.95"/>
@@ -82,13 +82,13 @@
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="tr-5" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.95"/>
-      <stop offset="35%" stop-color="#818cf8" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#fbbf24" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hlBeam-5" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
     </linearGradient>
     <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="2.1" result="b"/>
@@ -146,16 +146,12 @@
         .star-1 { animation: twinkle 4.7s ease-in-out -1.2s infinite; }
         .star-2 { animation: twinkle 5.3s ease-in-out -2.4s infinite; }
         .star-3 { animation: twinkle 4.0s ease-in-out -3.1s infinite; }
-        .orbit-pulse {
-          stroke-dasharray: 165 835;
-          animation: orbitTrace 9s linear infinite;
-        }
         .live-dot { animation: dotPulse 1.8s ease-in-out infinite; }
         .ph-1 { animation: phase1 14.0s linear infinite; }
         .ph-2 { animation: phase2 14.0s linear infinite; }
         .ph-3 { animation: phase3 14.0s linear infinite; }
         .ph-4 { animation: phase4 14.0s linear infinite; }
-        .prog-bar { animation: progSweep 14.0s linear infinite; transform-origin: 24px 399px; }
+        .prog-bar { animation: progSweep 14.0s linear infinite; transform-origin: 24px 407px; }
                 @keyframes carMove-0 { from { stroke-dashoffset: 288.5; } to { stroke-dashoffset: -28; } }
         .car-0 { animation: carMove-0 3.4s linear 0s infinite; }
         @keyframes carMove-1 { from { stroke-dashoffset: 278.5; } to { stroke-dashoffset: -18; } }
@@ -172,54 +168,62 @@
         .car-6 { animation: carMove-6 4.6s linear -1.4s infinite; }
         @keyframes carMove-7 { from { stroke-dashoffset: 278.5; } to { stroke-dashoffset: -18; } }
         .car-7 { animation: carMove-7 4.2s linear -3.0s infinite; }
-                @keyframes fly-0 { 0% { transform: translate(880px, 146px); } 100% { transform: translate(-80px, 186px); } }
-        .fcar-0 { animation: fly-0 9.6s linear -2.4s infinite; }
-        @keyframes fly-1 { 0% { transform: translate(-80px, 152px); } 100% { transform: translate(880px, 96px); } }
-        .fcar-1 { animation: fly-1 8.2s linear -5.1s infinite; }
-        @keyframes fly-2 { 0% { transform: translate(-80px, 294px); } 100% { transform: translate(880px, 154px); } }
-        .fcar-2 { animation: fly-2 7.8s linear -3.4s infinite; }
-        @keyframes fly-3 { 0% { transform: translate(880px, 268px); } 100% { transform: translate(-80px, 336px); } }
-        .fcar-3 { animation: fly-3 8.8s linear -4.6s infinite; }
-        @keyframes fly-4 { 0% { transform: translate(-80px, 214px); } 100% { transform: translate(880px, 318px); } }
-        .fcar-4 { animation: fly-4 10.4s linear -7.2s infinite; }
-        @keyframes fly-5 { 0% { transform: translate(880px, 198px); } 100% { transform: translate(-80px, 272px); } }
-        .fcar-5 { animation: fly-5 9.2s linear -1.8s infinite; }
+                @keyframes drive-0 { 0% { transform: translate(204.4px, 224.5px); } 100% { transform: translate(406.7px, 341.4px); } }
+        .rcar-0 { transform: translate(305.6px, 282.9px); animation: drive-0 7.2s linear -1.4s infinite; }
+        @keyframes drive-1 { 0% { transform: translate(404.3px, 342.8px); } 100% { transform: translate(201.9px, 226.0px); } }
+        .rcar-1 { transform: translate(303.1px, 284.4px); animation: drive-1 7.8s linear -3.6s infinite; }
+        @keyframes drive-2 { 0% { transform: translate(413.3px, 341.4px); } 100% { transform: translate(615.6px, 224.5px); } }
+        .rcar-2 { transform: translate(514.4px, 282.9px); animation: drive-2 7.5s linear -2.1s infinite; }
+        @keyframes drive-3 { 0% { transform: translate(618.1px, 226.0px); } 100% { transform: translate(415.7px, 342.8px); } }
+        .rcar-3 { transform: translate(516.9px, 284.4px); animation: drive-3 8.2s linear -5.0s infinite; }
+                @keyframes fly-0 { 0% { transform: translate(850px, 128px); } 100% { transform: translate(-50px, 166px); } }
+        .fcar-0 { transform: translate(598.0px, 138.6px); animation: fly-0 9.0s linear -2.5s infinite; }
+        @keyframes fly-1 { 0% { transform: translate(-50px, 134px); } 100% { transform: translate(850px, 82px); } }
+        .fcar-1 { transform: translate(310.0px, 113.2px); animation: fly-1 8.0s linear -5.0s infinite; }
+        @keyframes fly-2 { 0% { transform: translate(-50px, 290px); } 100% { transform: translate(850px, 160px); } }
+        .fcar-2 { transform: translate(418.0px, 222.4px); animation: fly-2 7.6s linear -2.8s infinite; }
+        @keyframes fly-3 { 0% { transform: translate(850px, 258px); } 100% { transform: translate(-50px, 326px); } }
+        .fcar-3 { transform: translate(274.0px, 301.5px); animation: fly-3 8.4s linear -4.1s infinite; }
+        @keyframes fly-4 { 0% { transform: translate(-50px, 206px); } 100% { transform: translate(850px, 304px); } }
+        .fcar-4 { transform: translate(634.0px, 280.5px); animation: fly-4 9.8s linear -6.2s infinite; }
+        @keyframes fly-5 { 0% { transform: translate(850px, 114px); } 100% { transform: translate(-50px, 198px); } }
+        .fcar-5 { transform: translate(58.0px, 187.9px); animation: fly-5 9.2s linear -1.3s infinite; }
                 @keyframes walk-0 { 0% { transform: translate(210.1px, 235.4px); } 50% { transform: translate(273.5px, 272.0px); } 100% { transform: translate(210.1px, 235.4px); } }
-        .ped-0 { animation: walk-0 17.0s linear -1.2s infinite; }
+        .ped-0 { transform: translate(241.8px, 253.7px); animation: walk-0 17.0s linear -1.2s infinite; }
         @keyframes walk-1 { 0% { transform: translate(302.1px, 288.5px); } 50% { transform: translate(236.7px, 250.8px); } 100% { transform: translate(302.1px, 288.5px); } }
-        .ped-1 { animation: walk-1 19.6s linear -4.1s infinite; }
+        .ped-1 { transform: translate(269.4px, 269.7px); animation: walk-1 19.6s linear -4.1s infinite; }
         @keyframes walk-2 { 0% { transform: translate(274.7px, 273.7px); } 50% { transform: translate(334.0px, 307.9px); } 100% { transform: translate(274.7px, 273.7px); } }
-        .ped-2 { animation: walk-2 16.4s linear -2.5s infinite; }
+        .ped-2 { transform: translate(304.3px, 290.8px); animation: walk-2 16.4s linear -2.5s infinite; }
         @keyframes walk-3 { 0% { transform: translate(363.4px, 323.9px); } 50% { transform: translate(308.2px, 292.1px); } 100% { transform: translate(363.4px, 323.9px); } }
-        .ped-3 { animation: walk-3 18.2s linear -6.0s infinite; }
+        .ped-3 { transform: translate(335.8px, 308.0px); animation: walk-3 18.2s linear -6.0s infinite; }
         @keyframes walk-4 { 0% { transform: translate(332.1px, 306.6px); } 50% { transform: translate(395.5px, 343.2px); } 100% { transform: translate(332.1px, 306.6px); } }
-        .ped-4 { animation: walk-4 17.6s linear -0.8s infinite; }
+        .ped-4 { transform: translate(363.8px, 324.9px); animation: walk-4 17.6s linear -0.8s infinite; }
         @keyframes walk-5 { 0% { transform: translate(400.6px, 344.9px); } 50% { transform: translate(347.5px, 314.3px); } 100% { transform: translate(400.6px, 344.9px); } }
-        .ped-5 { animation: walk-5 19.0s linear -5.2s infinite; }
+        .ped-5 { transform: translate(374.0px, 329.6px); animation: walk-5 19.0s linear -5.2s infinite; }
         @keyframes walk-6 { 0% { transform: translate(244.0px, 256.0px); } 50% { transform: translate(293.1px, 284.3px); } 100% { transform: translate(244.0px, 256.0px); } }
-        .ped-6 { animation: walk-6 15.6s linear -3.4s infinite; }
+        .ped-6 { transform: translate(268.6px, 270.1px); animation: walk-6 15.6s linear -3.4s infinite; }
         @keyframes walk-7 { 0% { transform: translate(314.6px, 295.5px); } 50% { transform: translate(380.0px, 333.3px); } 100% { transform: translate(314.6px, 295.5px); } }
-        .ped-7 { animation: walk-7 20.4s linear -7.1s infinite; }
+        .ped-7 { transform: translate(347.3px, 314.4px); animation: walk-7 20.4s linear -7.1s infinite; }
         @keyframes walk-8 { 0% { transform: translate(607.8px, 236.6px); } 50% { transform: translate(542.4px, 274.4px); } 100% { transform: translate(607.8px, 236.6px); } }
-        .ped-8 { animation: walk-8 18.0s linear -1.8s infinite; }
+        .ped-8 { transform: translate(575.1px, 255.5px); animation: walk-8 18.0s linear -1.8s infinite; }
         @keyframes walk-9 { 0% { transform: translate(520.8px, 287.8px); } 50% { transform: translate(590.3px, 247.7px); } 100% { transform: translate(520.8px, 287.8px); } }
-        .ped-9 { animation: walk-9 20.0s linear -5.4s infinite; }
+        .ped-9 { transform: translate(555.5px, 267.8px); animation: walk-9 20.0s linear -5.4s infinite; }
         @keyframes walk-10 { 0% { transform: translate(546.3px, 271.9px); } 50% { transform: translate(483.0px, 308.5px); } 100% { transform: translate(546.3px, 271.9px); } }
-        .ped-10 { animation: walk-10 17.2s linear -2.9s infinite; }
+        .ped-10 { transform: translate(514.6px, 290.2px); animation: walk-10 17.2s linear -2.9s infinite; }
         @keyframes walk-11 { 0% { transform: translate(453.1px, 326.7px); } 50% { transform: translate(518.5px, 288.9px); } 100% { transform: translate(453.1px, 326.7px); } }
-        .ped-11 { animation: walk-11 18.6s linear -6.5s infinite; }
+        .ped-11 { transform: translate(485.8px, 307.8px); animation: walk-11 18.6s linear -6.5s infinite; }
         @keyframes walk-12 { 0% { transform: translate(481.1px, 309.8px); } 50% { transform: translate(421.9px, 344.0px); } 100% { transform: translate(481.1px, 309.8px); } }
-        .ped-12 { animation: walk-12 16.8s linear -0.4s infinite; }
+        .ped-12 { transform: translate(451.5px, 326.9px); animation: walk-12 16.8s linear -0.4s infinite; }
         @keyframes walk-13 { 0% { transform: translate(426.8px, 342.1px); } 50% { transform: translate(490.1px, 305.5px); } 100% { transform: translate(426.8px, 342.1px); } }
-        .ped-13 { animation: walk-13 19.4s linear -4.8s infinite; }
+        .ped-13 { transform: translate(458.4px, 323.8px); animation: walk-13 19.4s linear -4.8s infinite; }
         @keyframes walk-14 { 0% { transform: translate(580.9px, 251.7px); } 50% { transform: translate(527.7px, 282.4px); } 100% { transform: translate(580.9px, 251.7px); } }
-        .ped-14 { animation: walk-14 16.0s linear -3.2s infinite; }
+        .ped-14 { transform: translate(554.3px, 267.1px); animation: walk-14 16.0s linear -3.2s infinite; }
         @keyframes walk-15 { 0% { transform: translate(510.1px, 293.5px); } 50% { transform: translate(444.7px, 331.3px); } 100% { transform: translate(510.1px, 293.5px); } }
-        .ped-15 { animation: walk-15 19.2s linear -7.6s infinite; }
+        .ped-15 { transform: translate(477.4px, 312.4px); animation: walk-15 19.2s linear -7.6s infinite; }
         @keyframes walk-16 { 0% { transform: translate(270.6px, 257.2px); } 50% { transform: translate(258.8px, 264.0px); } 100% { transform: translate(270.6px, 257.2px); } }
-        .ped-16 { animation: walk-16 9.2s linear -1.1s infinite; }
+        .ped-16 { transform: translate(264.7px, 260.6px); animation: walk-16 9.2s linear -1.1s infinite; }
         @keyframes walk-17 { 0% { transform: translate(467.6px, 304.4px); } 50% { transform: translate(479.5px, 311.2px); } 100% { transform: translate(467.6px, 304.4px); } }
-        .ped-17 { animation: walk-17 9.6s linear -2.3s infinite; }
+        .ped-17 { transform: translate(473.6px, 307.8px); animation: walk-17 9.6s linear -2.3s infinite; }
         .bob-0 { animation: walkBob 0.48s ease-in-out infinite; }
         .bob-1 { animation: walkBob 0.56s ease-in-out -0.2s infinite; }
         .bob-2 { animation: walkBob 0.52s ease-in-out -0.35s infinite; }
@@ -519,63 +523,61 @@
     <circle class="star star-0" cx="200.3" cy="119.3" r="1.18" fill="#c7d2fe" opacity="0.40"/>
     <circle class="star star-1" cx="265.7" cy="191.0" r="0.73" fill="#a7f3d0" opacity="0.65"/>
 
-    <!-- Orbital patrol path (faint ring + glowing tail) -->
-    <path d="M192,124 A218,32 0 1,1 628,124 A218,32 0 1,1 192,124 Z" fill="none" stroke="#223044" stroke-width="0.9" stroke-dasharray="4 7" opacity="0.52"/>
-    <g class="post-build">
-      <path class="orbit-pulse" pathLength="1000" d="M192,124 A218,32 0 1,1 628,124 A218,32 0 1,1 192,124 Z" fill="none" stroke="url(#orbitGrad)" stroke-width="1.6" stroke-linecap="round" opacity="0.88" filter="url(#softGlow)"/>
-    </g>
-
     <!-- Hovering shadow -->
     <polygon class="shadow-float" points="410.0,119.9 639.7,252.6 410.0,385.2 180.3,252.6" fill="#03060c" opacity="0.44" filter="url(#shadowBlur)"/>
 
     <!-- Background high-altitude futuristic flying cars -->
     <g class="post-build">
-      <g class="fcar fcar-0" style="transform: translate(352.0px, 168.0px);">
-        <g transform="rotate(-1.6) scale(-1, 1) scale(0.78)">
-          <!-- Dual luminous exhaust trails -->
-          <rect x="-78" y="1.1" width="65" height="2.2" rx="1.1" fill="url(#tr-0)"/>
-          <rect x="-60" y="-1.8" width="48" height="1.3" rx="0.65" fill="url(#tr-0)" opacity="0.72"/>
+      <g class="fcar fcar-0">
+        <g transform="rotate(-1.3) scale(-1, 1) scale(1.18)">
+          <!-- Bold luminous twin exhaust trails -->
+          <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-0)"/>
+          <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-0)" opacity="0.82"/>
           <!-- Soft downward hover-repulsor glow -->
-          <ellipse cx="0" cy="6.8" rx="13" ry="2.4" fill="#818cf8" opacity="0.28"/>
-          <!-- Subtle headlight cone -->
-          <polygon points="15,1.2 46,-4.2 46,6.8" fill="url(#hlBeam-0)" opacity="0.58"/>
-          <!-- Sculpted dark obsidian 3D chassis & underbody -->
-          <polygon points="-14,1.2 -11,-2.2 3,-3.8 14.5,0.2 15.8,3.2 -13.2,4.4" fill="#0b111b" stroke="#818cf8" stroke-width="0.65" stroke-opacity="0.75" stroke-linejoin="round"/>
-          <!-- Upper fuselage deck -->
-          <polygon points="-12,-0.2 -9,-2.8 4,-4.2 14.5,0.2 6,1.6 -12,1.6" fill="#1b2a3e"/>
+          <ellipse cx="0" cy="7.2" rx="14" ry="2.7" fill="#a5b4fc" opacity="0.34"/>
+          <!-- Volumetric headlight cone -->
+          <polygon points="15,1.2 48,-4.5 48,7.0" fill="url(#hlBeam-0)" opacity="0.68"/>
+          <!-- Sculpted bright metallic 3D chassis & underbody -->
+          <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#a5b4fc" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular upper fuselage deck -->
+          <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#47607f"/>
+          <!-- Bright roof ridge highlight -->
+          <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.85"/>
           <!-- Aero side nacelle pod -->
-          <polygon points="-11,1.6 7,1.4 10,3.2 -12.5,3.8" fill="#131e2c" stroke="#2c415c" stroke-width="0.45"/>
+          <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#a5b4fc" stroke-opacity="0.55" stroke-width="0.5"/>
           <!-- Glowing wrap-around panoramic canopy -->
-          <polygon points="-6,-1.6 1,-4.0 7.2,-2.2 2.5,-0.5" fill="#818cf8" fill-opacity="0.88"/>
-          <line x1="-3.5" y1="-2.2" x2="3.5" y2="-3.1" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.8"/>
-          <!-- Front headlight & twin rear thrusters -->
-          <circle cx="15.0" cy="1.3" r="1.4" fill="#e6edf3" filter="url(#softGlow)"/>
-          <circle cx="-13.6" cy="2.1" r="1.8" fill="#818cf8" filter="url(#softGlow)"/>
-          <circle cx="-12.8" cy="-1.2" r="1.2" fill="#818cf8" opacity="0.9"/>
+          <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#a5b4fc" fill-opacity="0.95"/>
+          <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#f8fafc" stroke-width="0.7" stroke-opacity="0.9"/>
+          <!-- Front headlight & twin glowing rear thrusters -->
+          <circle cx="15.4" cy="1.3" r="1.65" fill="#ffffff" filter="url(#softGlow)"/>
+          <circle cx="-13.8" cy="2.1" r="2.0" fill="#818cf8" filter="url(#softGlow)"/>
+          <circle cx="-13.0" cy="-1.2" r="1.35" fill="#818cf8" opacity="0.95"/>
         </g>
       </g>
-      <g class="fcar fcar-1" style="transform: translate(448.0px, 121.2px);">
-        <g transform="rotate(-2.2) scale(0.70)">
-          <!-- Dual luminous exhaust trails -->
-          <rect x="-78" y="1.1" width="65" height="2.2" rx="1.1" fill="url(#tr-1)"/>
-          <rect x="-60" y="-1.8" width="48" height="1.3" rx="0.65" fill="url(#tr-1)" opacity="0.72"/>
+      <g class="fcar fcar-1">
+        <g transform="rotate(-1.8) scale(1.08)">
+          <!-- Bold luminous twin exhaust trails -->
+          <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-1)"/>
+          <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-1)" opacity="0.82"/>
           <!-- Soft downward hover-repulsor glow -->
-          <ellipse cx="0" cy="6.8" rx="13" ry="2.4" fill="#38bdf8" opacity="0.28"/>
-          <!-- Subtle headlight cone -->
-          <polygon points="15,1.2 46,-4.2 46,6.8" fill="url(#hlBeam-1)" opacity="0.58"/>
-          <!-- Sculpted dark obsidian 3D chassis & underbody -->
-          <polygon points="-14,1.2 -11,-2.2 3,-3.8 14.5,0.2 15.8,3.2 -13.2,4.4" fill="#0b111b" stroke="#38bdf8" stroke-width="0.65" stroke-opacity="0.75" stroke-linejoin="round"/>
-          <!-- Upper fuselage deck -->
-          <polygon points="-12,-0.2 -9,-2.8 4,-4.2 14.5,0.2 6,1.6 -12,1.6" fill="#1b2a3e"/>
+          <ellipse cx="0" cy="7.2" rx="14" ry="2.7" fill="#38bdf8" opacity="0.34"/>
+          <!-- Volumetric headlight cone -->
+          <polygon points="15,1.2 48,-4.5 48,7.0" fill="url(#hlBeam-1)" opacity="0.68"/>
+          <!-- Sculpted bright metallic 3D chassis & underbody -->
+          <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#38bdf8" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular upper fuselage deck -->
+          <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#47607f"/>
+          <!-- Bright roof ridge highlight -->
+          <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.85"/>
           <!-- Aero side nacelle pod -->
-          <polygon points="-11,1.6 7,1.4 10,3.2 -12.5,3.8" fill="#131e2c" stroke="#2c415c" stroke-width="0.45"/>
+          <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="0.5"/>
           <!-- Glowing wrap-around panoramic canopy -->
-          <polygon points="-6,-1.6 1,-4.0 7.2,-2.2 2.5,-0.5" fill="#38bdf8" fill-opacity="0.88"/>
-          <line x1="-3.5" y1="-2.2" x2="3.5" y2="-3.1" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.8"/>
-          <!-- Front headlight & twin rear thrusters -->
-          <circle cx="15.0" cy="1.3" r="1.4" fill="#e6edf3" filter="url(#softGlow)"/>
-          <circle cx="-13.6" cy="2.1" r="1.8" fill="#f43f5e" filter="url(#softGlow)"/>
-          <circle cx="-12.8" cy="-1.2" r="1.2" fill="#f43f5e" opacity="0.9"/>
+          <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#38bdf8" fill-opacity="0.95"/>
+          <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#f8fafc" stroke-width="0.7" stroke-opacity="0.9"/>
+          <!-- Front headlight & twin glowing rear thrusters -->
+          <circle cx="15.4" cy="1.3" r="1.65" fill="#ffffff" filter="url(#softGlow)"/>
+          <circle cx="-13.8" cy="2.1" r="2.0" fill="#f43f5e" filter="url(#softGlow)"/>
+          <circle cx="-13.0" cy="-1.2" r="1.35" fill="#f43f5e" opacity="0.95"/>
         </g>
       </g>
     </g>
@@ -2014,8 +2016,44 @@
         <line class="post-build" x1="410.0" y1="173.6" x2="389.6" y2="161.8" stroke="#38bdf8" stroke-width="2.1" stroke-opacity="0.82" stroke-linecap="round" filter="url(#softGlow)"/>
         <line class="post-build" x1="410.0" y1="201.4" x2="430.4" y2="213.2" stroke="#34d399" stroke-width="2.1" stroke-opacity="0.82" stroke-linecap="round" filter="url(#softGlow)"/>
 
-      <!-- Streetlamps & animated walking pedestrians on visible front promenades -->
+      <!-- Streetlamps, miniature road cars & animated walking pedestrians on visible front promenades -->
       <g class="post-build">
+        <g class="rcar rcar-0">
+          <g transform="rotate(30.0)">
+            <ellipse cx="0" cy="0.5" rx="6.8" ry="2.6" fill="#020617" opacity="0.65"/>
+            <polygon points="-6,-1.6 4.5,-1.8 6.8,0 4.5,1.8 -6,1.6" fill="#334155" stroke="#38bdf8" stroke-width="0.7"/>
+            <rect x="-2.2" y="-1.1" width="4.2" height="2.2" rx="0.6" fill="#38bdf8" opacity="0.9"/>
+            <circle cx="6.4" cy="0" r="1.2" fill="#f8fafc" filter="url(#softGlow)"/>
+            <circle cx="-5.8" cy="0" r="1.0" fill="#fb7185"/>
+          </g>
+        </g>
+        <g class="rcar rcar-1">
+          <g transform="rotate(-150.0)">
+            <ellipse cx="0" cy="0.5" rx="6.8" ry="2.6" fill="#020617" opacity="0.65"/>
+            <polygon points="-6,-1.6 4.5,-1.8 6.8,0 4.5,1.8 -6,1.6" fill="#334155" stroke="#f43f5e" stroke-width="0.7"/>
+            <rect x="-2.2" y="-1.1" width="4.2" height="2.2" rx="0.6" fill="#f43f5e" opacity="0.9"/>
+            <circle cx="6.4" cy="0" r="1.2" fill="#f8fafc" filter="url(#softGlow)"/>
+            <circle cx="-5.8" cy="0" r="1.0" fill="#fb7185"/>
+          </g>
+        </g>
+        <g class="rcar rcar-2">
+          <g transform="rotate(-30.0)">
+            <ellipse cx="0" cy="0.5" rx="6.8" ry="2.6" fill="#020617" opacity="0.65"/>
+            <polygon points="-6,-1.6 4.5,-1.8 6.8,0 4.5,1.8 -6,1.6" fill="#334155" stroke="#a5b4fc" stroke-width="0.7"/>
+            <rect x="-2.2" y="-1.1" width="4.2" height="2.2" rx="0.6" fill="#a5b4fc" opacity="0.9"/>
+            <circle cx="6.4" cy="0" r="1.2" fill="#f8fafc" filter="url(#softGlow)"/>
+            <circle cx="-5.8" cy="0" r="1.0" fill="#fb7185"/>
+          </g>
+        </g>
+        <g class="rcar rcar-3">
+          <g transform="rotate(150.0)">
+            <ellipse cx="0" cy="0.5" rx="6.8" ry="2.6" fill="#020617" opacity="0.65"/>
+            <polygon points="-6,-1.6 4.5,-1.8 6.8,0 4.5,1.8 -6,1.6" fill="#334155" stroke="#34d399" stroke-width="0.7"/>
+            <rect x="-2.2" y="-1.1" width="4.2" height="2.2" rx="0.6" fill="#34d399" opacity="0.9"/>
+            <circle cx="6.4" cy="0" r="1.2" fill="#f8fafc" filter="url(#softGlow)"/>
+            <circle cx="-5.8" cy="0" r="1.0" fill="#fb7185"/>
+          </g>
+        </g>
         <ellipse cx="219.7" cy="241.7" rx="7.5" ry="3.8" fill="#fde68a" opacity="0.14"/>
         <line x1="219.7" y1="241.7" x2="219.7" y2="234.4" stroke="#64748b" stroke-width="0.9"/>
         <circle cx="219.7" cy="234.4" r="1.45" fill="#fde68a" filter="url(#softGlow)"/>
@@ -2052,126 +2090,126 @@
         <ellipse cx="434.7" cy="337.3" rx="7.5" ry="3.8" fill="#fde68a" opacity="0.14"/>
         <line x1="434.7" y1="337.3" x2="434.7" y2="330.0" stroke="#64748b" stroke-width="0.9"/>
         <circle cx="434.7" cy="330.0" r="1.45" fill="#fde68a" filter="url(#softGlow)"/>
-        <g class="ped ped-0" style="transform: translate(241.8px, 253.7px);">
+        <g class="ped ped-0">
           <g class="bob bob-0">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#38bdf8"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-1" style="transform: translate(269.4px, 269.7px);">
+        <g class="ped ped-1">
           <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#e2e8f0"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-2" style="transform: translate(304.3px, 290.8px);">
+        <g class="ped ped-2">
           <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#a5b4fc"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-3" style="transform: translate(335.8px, 308.0px);">
+        <g class="ped ped-3">
           <g class="bob bob-0">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#fbbf24"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-4" style="transform: translate(363.8px, 324.9px);">
+        <g class="ped ped-4">
           <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#6ee7b7"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-5" style="transform: translate(374.0px, 329.6px);">
+        <g class="ped ped-5">
           <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#f472b6"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-6" style="transform: translate(268.6px, 270.1px);">
+        <g class="ped ped-6">
           <g class="bob bob-0">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#cbd5e1"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-7" style="transform: translate(347.3px, 314.4px);">
+        <g class="ped ped-7">
           <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#38bdf8"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-8" style="transform: translate(575.1px, 255.5px);">
+        <g class="ped ped-8">
           <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#a5b4fc"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-9" style="transform: translate(555.5px, 267.8px);">
+        <g class="ped ped-9">
           <g class="bob bob-0">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#38bdf8"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-10" style="transform: translate(514.6px, 290.2px);">
+        <g class="ped ped-10">
           <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#6ee7b7"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-11" style="transform: translate(485.8px, 307.8px);">
+        <g class="ped ped-11">
           <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#fbbf24"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-12" style="transform: translate(451.5px, 326.9px);">
+        <g class="ped ped-12">
           <g class="bob bob-0">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#e2e8f0"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-13" style="transform: translate(458.4px, 323.8px);">
+        <g class="ped ped-13">
           <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#f472b6"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-14" style="transform: translate(554.3px, 267.1px);">
+        <g class="ped ped-14">
           <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#7dd3fc"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-15" style="transform: translate(477.4px, 312.4px);">
+        <g class="ped ped-15">
           <g class="bob bob-0">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#cbd5e1"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-16" style="transform: translate(264.7px, 260.6px);">
+        <g class="ped ped-16">
           <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#f8fafc"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
-        <g class="ped ped-17" style="transform: translate(473.6px, 307.8px);">
+        <g class="ped ped-17">
           <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
             <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#38bdf8"/>
@@ -2182,100 +2220,108 @@
 
       <!-- Hero callout pills (always rendered above passing vehicles) -->
       <g class="post-build">
-      <g class="fcar fcar-2" style="transform: translate(448.0px, 217.0px);">
-        <g transform="rotate(-5.4) scale(1.22)">
-          <!-- Dual luminous exhaust trails -->
-          <rect x="-78" y="1.1" width="65" height="2.2" rx="1.1" fill="url(#tr-2)"/>
-          <rect x="-60" y="-1.8" width="48" height="1.3" rx="0.65" fill="url(#tr-2)" opacity="0.72"/>
+      <g class="fcar fcar-2">
+        <g transform="rotate(-4.5) scale(1.58)">
+          <!-- Bold luminous twin exhaust trails -->
+          <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-2)"/>
+          <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-2)" opacity="0.82"/>
           <!-- Soft downward hover-repulsor glow -->
-          <ellipse cx="0" cy="6.8" rx="13" ry="2.4" fill="#38bdf8" opacity="0.28"/>
-          <!-- Subtle headlight cone -->
-          <polygon points="15,1.2 46,-4.2 46,6.8" fill="url(#hlBeam-2)" opacity="0.58"/>
-          <!-- Sculpted dark obsidian 3D chassis & underbody -->
-          <polygon points="-14,1.2 -11,-2.2 3,-3.8 14.5,0.2 15.8,3.2 -13.2,4.4" fill="#0b111b" stroke="#38bdf8" stroke-width="0.65" stroke-opacity="0.75" stroke-linejoin="round"/>
-          <!-- Upper fuselage deck -->
-          <polygon points="-12,-0.2 -9,-2.8 4,-4.2 14.5,0.2 6,1.6 -12,1.6" fill="#1b2a3e"/>
+          <ellipse cx="0" cy="7.2" rx="14" ry="2.7" fill="#38bdf8" opacity="0.34"/>
+          <!-- Volumetric headlight cone -->
+          <polygon points="15,1.2 48,-4.5 48,7.0" fill="url(#hlBeam-2)" opacity="0.68"/>
+          <!-- Sculpted bright metallic 3D chassis & underbody -->
+          <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#38bdf8" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular upper fuselage deck -->
+          <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#47607f"/>
+          <!-- Bright roof ridge highlight -->
+          <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.85"/>
           <!-- Aero side nacelle pod -->
-          <polygon points="-11,1.6 7,1.4 10,3.2 -12.5,3.8" fill="#131e2c" stroke="#2c415c" stroke-width="0.45"/>
+          <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="0.5"/>
           <!-- Glowing wrap-around panoramic canopy -->
-          <polygon points="-6,-1.6 1,-4.0 7.2,-2.2 2.5,-0.5" fill="#38bdf8" fill-opacity="0.88"/>
-          <line x1="-3.5" y1="-2.2" x2="3.5" y2="-3.1" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.8"/>
-          <!-- Front headlight & twin rear thrusters -->
-          <circle cx="15.0" cy="1.3" r="1.4" fill="#e6edf3" filter="url(#softGlow)"/>
-          <circle cx="-13.6" cy="2.1" r="1.8" fill="#38bdf8" filter="url(#softGlow)"/>
-          <circle cx="-12.8" cy="-1.2" r="1.2" fill="#38bdf8" opacity="0.9"/>
+          <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#38bdf8" fill-opacity="0.95"/>
+          <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#f8fafc" stroke-width="0.7" stroke-opacity="0.9"/>
+          <!-- Front headlight & twin glowing rear thrusters -->
+          <circle cx="15.4" cy="1.3" r="1.65" fill="#ffffff" filter="url(#softGlow)"/>
+          <circle cx="-13.8" cy="2.1" r="2.0" fill="#38bdf8" filter="url(#softGlow)"/>
+          <circle cx="-13.0" cy="-1.2" r="1.35" fill="#38bdf8" opacity="0.95"/>
         </g>
       </g>
-      <g class="fcar fcar-3" style="transform: translate(352.0px, 305.4px);">
-        <g transform="rotate(-2.6) scale(-1, 1) scale(1.08)">
-          <!-- Dual luminous exhaust trails -->
-          <rect x="-78" y="1.1" width="65" height="2.2" rx="1.1" fill="url(#tr-3)"/>
-          <rect x="-60" y="-1.8" width="48" height="1.3" rx="0.65" fill="url(#tr-3)" opacity="0.72"/>
+      <g class="fcar fcar-3">
+        <g transform="rotate(-2.4) scale(-1, 1) scale(1.46)">
+          <!-- Bold luminous twin exhaust trails -->
+          <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-3)"/>
+          <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-3)" opacity="0.82"/>
           <!-- Soft downward hover-repulsor glow -->
-          <ellipse cx="0" cy="6.8" rx="13" ry="2.4" fill="#e0e7ff" opacity="0.28"/>
-          <!-- Subtle headlight cone -->
-          <polygon points="15,1.2 46,-4.2 46,6.8" fill="url(#hlBeam-3)" opacity="0.58"/>
-          <!-- Sculpted dark obsidian 3D chassis & underbody -->
-          <polygon points="-14,1.2 -11,-2.2 3,-3.8 14.5,0.2 15.8,3.2 -13.2,4.4" fill="#0b111b" stroke="#e0e7ff" stroke-width="0.65" stroke-opacity="0.75" stroke-linejoin="round"/>
-          <!-- Upper fuselage deck -->
-          <polygon points="-12,-0.2 -9,-2.8 4,-4.2 14.5,0.2 6,1.6 -12,1.6" fill="#1b2a3e"/>
+          <ellipse cx="0" cy="7.2" rx="14" ry="2.7" fill="#fb7185" opacity="0.34"/>
+          <!-- Volumetric headlight cone -->
+          <polygon points="15,1.2 48,-4.5 48,7.0" fill="url(#hlBeam-3)" opacity="0.68"/>
+          <!-- Sculpted bright metallic 3D chassis & underbody -->
+          <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#fb7185" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular upper fuselage deck -->
+          <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#47607f"/>
+          <!-- Bright roof ridge highlight -->
+          <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.85"/>
           <!-- Aero side nacelle pod -->
-          <polygon points="-11,1.6 7,1.4 10,3.2 -12.5,3.8" fill="#131e2c" stroke="#2c415c" stroke-width="0.45"/>
+          <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#fb7185" stroke-opacity="0.55" stroke-width="0.5"/>
           <!-- Glowing wrap-around panoramic canopy -->
-          <polygon points="-6,-1.6 1,-4.0 7.2,-2.2 2.5,-0.5" fill="#e0e7ff" fill-opacity="0.88"/>
-          <line x1="-3.5" y1="-2.2" x2="3.5" y2="-3.1" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.8"/>
-          <!-- Front headlight & twin rear thrusters -->
-          <circle cx="15.0" cy="1.3" r="1.4" fill="#e6edf3" filter="url(#softGlow)"/>
-          <circle cx="-13.6" cy="2.1" r="1.8" fill="#f43f5e" filter="url(#softGlow)"/>
-          <circle cx="-12.8" cy="-1.2" r="1.2" fill="#f43f5e" opacity="0.9"/>
+          <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#fb7185" fill-opacity="0.95"/>
+          <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#f8fafc" stroke-width="0.7" stroke-opacity="0.9"/>
+          <!-- Front headlight & twin glowing rear thrusters -->
+          <circle cx="15.4" cy="1.3" r="1.65" fill="#ffffff" filter="url(#softGlow)"/>
+          <circle cx="-13.8" cy="2.1" r="2.0" fill="#f43f5e" filter="url(#softGlow)"/>
+          <circle cx="-13.0" cy="-1.2" r="1.35" fill="#f43f5e" opacity="0.95"/>
         </g>
       </g>
-      <g class="fcar fcar-4" style="transform: translate(448.0px, 271.2px);">
-        <g transform="rotate(4.0) scale(0.92)">
-          <!-- Dual luminous exhaust trails -->
-          <rect x="-78" y="1.1" width="65" height="2.2" rx="1.1" fill="url(#tr-4)"/>
-          <rect x="-60" y="-1.8" width="48" height="1.3" rx="0.65" fill="url(#tr-4)" opacity="0.72"/>
+      <g class="fcar fcar-4">
+        <g transform="rotate(3.4) scale(1.32)">
+          <!-- Bold luminous twin exhaust trails -->
+          <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-4)"/>
+          <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-4)" opacity="0.82"/>
           <!-- Soft downward hover-repulsor glow -->
-          <ellipse cx="0" cy="6.8" rx="13" ry="2.4" fill="#34d399" opacity="0.28"/>
-          <!-- Subtle headlight cone -->
-          <polygon points="15,1.2 46,-4.2 46,6.8" fill="url(#hlBeam-4)" opacity="0.58"/>
-          <!-- Sculpted dark obsidian 3D chassis & underbody -->
-          <polygon points="-14,1.2 -11,-2.2 3,-3.8 14.5,0.2 15.8,3.2 -13.2,4.4" fill="#0b111b" stroke="#34d399" stroke-width="0.65" stroke-opacity="0.75" stroke-linejoin="round"/>
-          <!-- Upper fuselage deck -->
-          <polygon points="-12,-0.2 -9,-2.8 4,-4.2 14.5,0.2 6,1.6 -12,1.6" fill="#1b2a3e"/>
+          <ellipse cx="0" cy="7.2" rx="14" ry="2.7" fill="#34d399" opacity="0.34"/>
+          <!-- Volumetric headlight cone -->
+          <polygon points="15,1.2 48,-4.5 48,7.0" fill="url(#hlBeam-4)" opacity="0.68"/>
+          <!-- Sculpted bright metallic 3D chassis & underbody -->
+          <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#34d399" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular upper fuselage deck -->
+          <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#47607f"/>
+          <!-- Bright roof ridge highlight -->
+          <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.85"/>
           <!-- Aero side nacelle pod -->
-          <polygon points="-11,1.6 7,1.4 10,3.2 -12.5,3.8" fill="#131e2c" stroke="#2c415c" stroke-width="0.45"/>
+          <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#34d399" stroke-opacity="0.55" stroke-width="0.5"/>
           <!-- Glowing wrap-around panoramic canopy -->
-          <polygon points="-6,-1.6 1,-4.0 7.2,-2.2 2.5,-0.5" fill="#34d399" fill-opacity="0.88"/>
-          <line x1="-3.5" y1="-2.2" x2="3.5" y2="-3.1" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.8"/>
-          <!-- Front headlight & twin rear thrusters -->
-          <circle cx="15.0" cy="1.3" r="1.4" fill="#e6edf3" filter="url(#softGlow)"/>
-          <circle cx="-13.6" cy="2.1" r="1.8" fill="#34d399" filter="url(#softGlow)"/>
-          <circle cx="-12.8" cy="-1.2" r="1.2" fill="#34d399" opacity="0.9"/>
+          <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#34d399" fill-opacity="0.95"/>
+          <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#f8fafc" stroke-width="0.7" stroke-opacity="0.9"/>
+          <!-- Front headlight & twin glowing rear thrusters -->
+          <circle cx="15.4" cy="1.3" r="1.65" fill="#ffffff" filter="url(#softGlow)"/>
+          <circle cx="-13.8" cy="2.1" r="2.0" fill="#34d399" filter="url(#softGlow)"/>
+          <circle cx="-13.0" cy="-1.2" r="1.35" fill="#34d399" opacity="0.95"/>
         </g>
       </g>
-      <g class="fcar fcar-5" style="transform: translate(352.0px, 238.7px);">
-        <g transform="rotate(-2.9) scale(-1, 1) scale(0.86)">
-          <!-- Dual luminous exhaust trails -->
-          <rect x="-78" y="1.1" width="65" height="2.2" rx="1.1" fill="url(#tr-5)"/>
-          <rect x="-60" y="-1.8" width="48" height="1.3" rx="0.65" fill="url(#tr-5)" opacity="0.72"/>
+      <g class="fcar fcar-5">
+        <g transform="rotate(-2.9) scale(-1, 1) scale(1.24)">
+          <!-- Bold luminous twin exhaust trails -->
+          <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-5)"/>
+          <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-5)" opacity="0.82"/>
           <!-- Soft downward hover-repulsor glow -->
-          <ellipse cx="0" cy="6.8" rx="13" ry="2.4" fill="#a5b4fc" opacity="0.28"/>
-          <!-- Subtle headlight cone -->
-          <polygon points="15,1.2 46,-4.2 46,6.8" fill="url(#hlBeam-5)" opacity="0.58"/>
-          <!-- Sculpted dark obsidian 3D chassis & underbody -->
-          <polygon points="-14,1.2 -11,-2.2 3,-3.8 14.5,0.2 15.8,3.2 -13.2,4.4" fill="#0b111b" stroke="#a5b4fc" stroke-width="0.65" stroke-opacity="0.75" stroke-linejoin="round"/>
-          <!-- Upper fuselage deck -->
-          <polygon points="-12,-0.2 -9,-2.8 4,-4.2 14.5,0.2 6,1.6 -12,1.6" fill="#1b2a3e"/>
+          <ellipse cx="0" cy="7.2" rx="14" ry="2.7" fill="#fbbf24" opacity="0.34"/>
+          <!-- Volumetric headlight cone -->
+          <polygon points="15,1.2 48,-4.5 48,7.0" fill="url(#hlBeam-5)" opacity="0.68"/>
+          <!-- Sculpted bright metallic 3D chassis & underbody -->
+          <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#fbbf24" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular upper fuselage deck -->
+          <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#47607f"/>
+          <!-- Bright roof ridge highlight -->
+          <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#e2e8f0" stroke-width="0.75" stroke-opacity="0.85"/>
           <!-- Aero side nacelle pod -->
-          <polygon points="-11,1.6 7,1.4 10,3.2 -12.5,3.8" fill="#131e2c" stroke="#2c415c" stroke-width="0.45"/>
+          <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="0.5"/>
           <!-- Glowing wrap-around panoramic canopy -->
-          <polygon points="-6,-1.6 1,-4.0 7.2,-2.2 2.5,-0.5" fill="#a5b4fc" fill-opacity="0.88"/>
-          <line x1="-3.5" y1="-2.2" x2="3.5" y2="-3.1" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.8"/>
-          <!-- Front headlight & twin rear thrusters -->
-          <circle cx="15.0" cy="1.3" r="1.4" fill="#e6edf3" filter="url(#softGlow)"/>
-          <circle cx="-13.6" cy="2.1" r="1.8" fill="#818cf8" filter="url(#softGlow)"/>
-          <circle cx="-12.8" cy="-1.2" r="1.2" fill="#818cf8" opacity="0.9"/>
+          <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#fbbf24" fill-opacity="0.95"/>
+          <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#f8fafc" stroke-width="0.7" stroke-opacity="0.9"/>
+          <!-- Front headlight & twin glowing rear thrusters -->
+          <circle cx="15.4" cy="1.3" r="1.65" fill="#ffffff" filter="url(#softGlow)"/>
+          <circle cx="-13.8" cy="2.1" r="2.0" fill="#fbbf24" filter="url(#softGlow)"/>
+          <circle cx="-13.0" cy="-1.2" r="1.35" fill="#fbbf24" opacity="0.95"/>
         </g>
       </g>
       </g>
@@ -2298,18 +2344,6 @@
           <circle cx="631" cy="188" r="3" fill="#34d399"/>
           <text x="641" y="192" class="tag">ironforge-gym</text>
         </g>
-    </g>
-
-    <!-- Orbiting AI patrol drone -->
-    <g class="post-build">
-      <polygon points="-14,0 14,0 24,52 -24,52" fill="url(#beamCone)" opacity="0.55">
-        <animateMotion dur="9s" repeatCount="indefinite" path="M192,124 A218,32 0 1,1 628,124 A218,32 0 1,1 192,124 Z"/>
-      </polygon>
-      <g filter="url(#softGlow)">
-        <path d="M0,-5 L6,0 L0,5 L-6,0 Z" fill="#e6edf3" stroke="#38bdf8" stroke-width="1.1"/>
-        <circle cx="0" cy="0" r="1.8" fill="#38bdf8"/>
-        <animateMotion dur="9s" repeatCount="indefinite" path="M192,124 A218,32 0 1,1 628,124 A218,32 0 1,1 192,124 Z"/>
-      </g>
     </g>
 
     <!-- Minimal top HUD -->
