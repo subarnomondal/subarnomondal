@@ -1,13 +1,13 @@
-![Subarno Mondal — Full-stack developer & AI tooling](assets/banner.jpg)
+![Subarno Mondal — Full-Stack Developer & AI Tooling](assets/banner.jpg)
 
 # Subarno Mondal
 
-Full-stack developer & SaaS architect · Final-year CSE (AI & ML) at **UEM Kolkata** · India
+Full-Stack Developer & SaaS Architect · B.Tech CSE (AI & ML), **UEM Kolkata** · India
 
-Building local-first AI agents, autonomous browser tooling, and minimal, dark-first web interfaces.
+Focused on local-first AI agents, autonomous browser automation, and high-performance web interfaces.
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Subarno Mondal terminal overview" width="100%" />
+  <img src="assets/terminal.svg" alt="Subarno Mondal — Profile Summary Terminal" width="100%" />
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
@@ -16,21 +16,21 @@ Building local-first AI agents, autonomous browser tooling, and minimal, dark-fi
 
 | Project | Overview |
 | :--- | :--- |
-| **[CursorPilot](https://github.com/subarnomondal/CursorPilot)**<br/>`TypeScript` `Electron` `CDP` `MCP` · [`v1.0.1`](https://github.com/subarnomondal/CursorPilot/releases/tag/v1.0.1) | Autonomous AI Chromium browser with a Copilot sidebar and animated AI cursor. Navigates and runs QA & defensive security audits via the live DOM (no screenshots), with 6 free-tier cloud providers + local LLMs (Ollama / LM Studio), multi-tab background playback, JSONL error logging, and a stdio MCP server. |
-| **[CLIO](https://github.com/subarnomondal/CLIO)**<br/>`Python` `Three.js` `Playwright` `MCP` | Local-first AI desktop assistant and 3D VTuber engine with FFT lip-sync, LLM-directed expressions, rolling 7-day memory with offline privacy mode, voice/text control, and Windows automation. |
-| **[ironforge-gym](https://github.com/subarnomondal/ironforge-gym)**<br/>`TypeScript` `Next.js` `Tailwind CSS` `Framer Motion` · [Live](https://ironforge-gym-eosin.vercel.app) | Responsive multi-page gym web app with dark aesthetics, smooth animations, class timetable, trainer profiles, membership plans, and a floating WhatsApp widget. |
+| **[CursorPilot](https://github.com/subarnomondal/CursorPilot)**<br/>`TypeScript` `Electron` `CDP` `MCP` · [`v1.0.1`](https://github.com/subarnomondal/CursorPilot/releases/tag/v1.0.1) | Autonomous Chromium browser featuring an integrated AI sidebar and animated cursor. Executes live DOM-based navigation, QA checks, and defensive security audits without screenshots, with support for six cloud inference providers, local LLMs (Ollama / LM Studio), multi-tab background playback, structured JSONL error logging, and a stdio MCP server. |
+| **[CLIO](https://github.com/subarnomondal/CLIO)**<br/>`Python` `Three.js` `Playwright` `MCP` | Local-first AI desktop assistant and real-time 3D VTuber engine featuring FFT lip-sync, LLM-directed expressions, rolling 7-day memory with offline privacy mode, voice and text orchestration, and Windows system automation. |
+| **[ironforge-gym](https://github.com/subarnomondal/ironforge-gym)**<br/>`TypeScript` `Next.js` `Tailwind CSS` `Framer Motion` · [Live](https://ironforge-gym-eosin.vercel.app) | Responsive multi-page fitness web application featuring class schedules, trainer profiles, membership tiers, motion choreography, and an integrated WhatsApp inquiry widget. |
 
 <p align="center">
-  <img src="assets/city-3d.svg" alt="Subarno Mondal animated 3D isometric city skyline" width="100%" />
+  <img src="assets/city-3d.svg" alt="Animated 3D isometric city skyline" width="100%" />
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
 ## Focus
 
-- **Full-stack & SaaS** — clean web architecture, REST APIs, and developer tooling
-- **Local-first AI & automation** — CDP/Playwright browser workflows, MCP servers, and privacy-respecting agents
-- **UI craft** — minimal, fast, dark-first interfaces
+- **Full-Stack & SaaS Engineering** — scalable web architecture, REST APIs, and developer tooling
+- **Autonomous AI & Browser Automation** — CDP and Playwright workflows, MCP servers, and privacy-first agents
+- **Interface Engineering** — responsive, accessible, performance-focused dark-mode interfaces
 
 ## Tech Stack
 
@@ -61,9 +61,9 @@ Building local-first AI agents, autonomous browser tooling, and minimal, dark-fi
 
 ## Highlights
 
-- Recognition certificate at **LTIMindtree Ideathon 2025** (Kolkata)
-- Participated in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
-- Shipped public tools including **CursorPilot** (`v1.0.1`), **CLIO**, and **ironforge-gym**
-- **169+ contributions** on GitHub in the past year
+- Recognized with a certificate at **LTIMindtree Ideathon 2025**, Kolkata
+- Participant in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
+- Maintainer of public repositories including **CursorPilot** (`v1.0.1`), **CLIO**, and **ironforge-gym**
+- **169+ contributions** on GitHub over the past year
 
 <img src="assets/wave.svg" alt="" width="100%" />

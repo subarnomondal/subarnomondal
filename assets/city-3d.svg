@@ -1267,13 +1267,13 @@
     <!-- Minimal top HUD -->
     <circle cx="24" cy="22" r="3.6" fill="none" stroke="#38bdf8" stroke-width="1.2"/>
     <circle cx="24" cy="22" r="1.2" fill="#38bdf8"/>
-    <text x="36" y="26" class="title">subarno<tspan class="sub"> // isometric skyline</tspan></text>
+    <text x="36" y="26" class="title">Subarno Mondal<tspan class="sub"> // Isometric Skyline</tspan></text>
     <circle class="live-dot" cx="734" cy="22" r="3" fill="#34d399"/>
-    <text x="744" y="26" class="hud" fill="#34d399">live &#183; 3d</text>
+    <text x="744" y="26" class="hud" fill="#34d399">Live &#183; 3D</text>
 
     <!-- Minimal bottom caption -->
-    <text x="24" y="378" class="hud">obsidian grid &#183; autonomous traffic &#183; orbiting ai</text>
-    <text x="796" y="378" text-anchor="end" class="hud">pure svg &#183; zero js</text>
+    <text x="24" y="378" class="hud">Isometric Skyline &#183; Autonomous Telemetry &#183; Orbital Monitor</text>
+    <text x="796" y="378" text-anchor="end" class="hud">SVG &#183; CSS Animations</text>
   </g>
 
   <!-- Outer hairline border -->

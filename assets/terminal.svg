@@ -126,18 +126,18 @@
 
     <!-- Static crisp info lines (always readable at frame 0) -->
     <text x="28" y="72" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> whoami</tspan></text>
-    <text x="45" y="96" class="mono muted">Subarno Mondal &#8212; Full-stack dev &amp; SaaS architect &#183; CSE (AI &amp; ML)</text>
+    <text x="45" y="96" class="mono muted">Subarno Mondal &#8212; Full-Stack Developer &#183; B.Tech CSE (AI &amp; ML)</text>
 
     <text x="28" y="126" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> ls ./projects</tspan></text>
     <text x="45" y="150" class="mono"><tspan class="cyan">CursorPilot/</tspan><tspan class="indigo" dx="24">CLIO/</tspan><tspan class="green" dx="24">ironforge-gym/</tspan></text>
 
     <text x="28" y="180" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat focus.env</tspan></text>
-    <text x="45" y="204" class="mono"><tspan class="muted">AI=</tspan><tspan class="sky">"local-first"</tspan><tspan class="muted" dx="22">UI=</tspan><tspan class="sky">"minimal dark"</tspan><tspan class="muted" dx="22">MCP=</tspan><tspan class="green">enabled</tspan></text>
+    <text x="45" y="204" class="mono"><tspan class="muted">AI=</tspan><tspan class="sky">"local-first"</tspan><tspan class="muted" dx="22">UI=</tspan><tspan class="sky">"dark-first"</tspan><tspan class="muted" dx="22">MCP=</tspan><tspan class="green">enabled</tspan></text>
 
     <!-- Animated typing prompt line with tracking cursor -->
     <text x="28" y="234" class="mono"><tspan class="prompt">&#10095;</tspan></text>
     <g clip-path="url(#typeClip)">
-      <text x="45" y="234" class="mono cmd" textLength="332" lengthAdjust="spacing">building CursorPilot &#183; CLIO &#183; MCP tools..</text>
+      <text x="45" y="234" class="mono cmd" textLength="332" lengthAdjust="spacing">Developing CursorPilot &#183; CLIO &#183; MCP tools</text>
     </g>
     <rect class="type-cursor" x="45" y="221" width="8" height="15" rx="1.5" fill="#38bdf8"/>
   </g>
