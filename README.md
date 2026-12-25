@@ -38,23 +38,54 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178c6)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776ab)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=f7df1e)
+![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=e34f26)
+![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=1572b6)
 
-**Web & Desktop**
+**Frontend, UI & Desktop**
 
 ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61dafb)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06b6d4)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-161b22?style=flat-square&logo=framer&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5fa04e)
-![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=9feaf9)
 ![Three.js](https://img.shields.io/badge/Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-161b22?style=flat-square&logo=googlechrome&logoColor=white)
 
-**AI & Automation**
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5fa04e)
+![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=white)
+![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-161b22?style=flat-square&logo=telegram&logoColor=26a5e4)
+
+**AI, ML & Inference**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=ee4c2c)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-161b22?style=flat-square&logo=huggingface&logoColor=ffd21e)
+![Transformers](https://img.shields.io/badge/Transformers-161b22?style=flat-square&logo=huggingface&logoColor=ffd21e)
+![Ollama](https://img.shields.io/badge/Ollama-161b22?style=flat-square&logo=ollama&logoColor=white)
+![LM Studio](https://img.shields.io/badge/LM_Studio-161b22?style=flat-square&logo=lmstudio&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-161b22?style=flat-square&logo=googlegemini&logoColor=8e75b2)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-161b22?style=flat-square&logo=openrouter&logoColor=white)
+![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-161b22?style=flat-square&logo=nvidia&logoColor=76b900)
+![Mistral AI](https://img.shields.io/badge/Mistral_AI-161b22?style=flat-square&logo=mistralai&logoColor=ff7000)
+![Groq](https://img.shields.io/badge/Groq-161b22?style=flat-square)
+![Cerebras](https://img.shields.io/badge/Cerebras-161b22?style=flat-square)
+![faster-whisper](https://img.shields.io/badge/faster--whisper-161b22?style=flat-square)
+
+**Automation, Tooling & Deployment**
 
 ![Chrome DevTools Protocol](https://img.shields.io/badge/Chrome_DevTools_Protocol-161b22?style=flat-square&logo=googlechrome&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-161b22?style=flat-square&logo=ollama&logoColor=white)
+![FastMCP](https://img.shields.io/badge/FastMCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-161b22?style=flat-square)
+![Chromium](https://img.shields.io/badge/Chromium-161b22?style=flat-square&logo=googlechrome&logoColor=4285f4)
+![Pygame](https://img.shields.io/badge/Pygame-161b22?style=flat-square&logo=python&logoColor=3776ab)
+![yt-dlp](https://img.shields.io/badge/yt--dlp-161b22?style=flat-square&logo=youtube&logoColor=ff0000)
+![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-161b22?style=flat-square&logo=eslint&logoColor=4b32c3)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=f05032)
+![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white)
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
