@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 236" width="820" height="236" role="img" aria-label="Hiyoku016 — Full-Stack Developer &amp; SaaS Architect">
+  <defs>
+    <radialGradient id="coreAura" cx="76%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#818cf8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftAura" cx="22%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0b1019"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc"/>
+      <stop offset="38%" stop-color="#f0f6fc"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="62%" stop-color="#a5b4fc"/>
+      <stop offset="74%" stop-color="#f0f6fc"/>
+      <stop offset="100%" stop-color="#f0f6fc"/>
+      <animate attributeName="x1" values="-120%;120%" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;240%" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="cursorTrail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.52"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.85" fill="#30363d" opacity="0.75"/>
+    </pattern>
+    <radialGradient id="gridMaskGrad" cx="56%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect x="0" y="0" width="820" height="236" fill="url(#gridMaskGrad)"/>
+    </mask>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="818" height="234" rx="14" ry="14"/>
+    </clipPath>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .ring-cw, .ring-ccw { transform-origin: 642px 118px; }
+      .cube-float { transform-origin: 642px 118px; }
+      .arrow-float { transform-origin: 766px 118px; }
+      .pulse-dot { transform-origin: 48px 57px; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .rail-top { animation: railR 4.4s linear infinite; }
+        .rail-bot { animation: railL 5.6s linear infinite; }
+        .ring-cw { animation: spinCW 28s linear infinite; }
+        .ring-ccw { animation: spinCCW 18s linear infinite; }
+        .cube-float { animation: floatY 5.2s ease-in-out infinite; }
+        .arrow-float { animation: arrowDrift 3.6s ease-in-out infinite; }
+        .pulse-dot { animation: ping 2.2s ease-out infinite; }
+        .pkt-1 { animation: stream1 3.4s linear infinite; }
+        .pkt-2 { animation: stream2 4.2s linear -1.5s infinite; }
+        .pkt-3 { animation: stream3 3.8s linear -2.2s infinite; }
+        .st-0 { animation: twinkle 3.6s ease-in-out infinite; }
+        .st-1 { animation: twinkle 4.8s ease-in-out -1.4s infinite; }
+        .st-2 { animation: twinkle 4.2s ease-in-out -2.6s infinite; }
+        .node-p0 { animation: glowPulse 2.8s ease-in-out infinite; }
+        .node-p1 { animation: glowPulse 2.8s ease-in-out -0.9s infinite; }
+        .node-p2 { animation: glowPulse 2.8s ease-in-out -1.8s infinite; }
+      }
+
+      @keyframes railR { from { transform: translateX(-280px); } to { transform: translateX(820px); } }
+      @keyframes railL { from { transform: translateX(820px); } to { transform: translateX(-280px); } }
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes arrowDrift { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(6px); } }
+      @keyframes ping { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(3.2); opacity: 0; } }
+      @keyframes stream1 { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(106px); opacity: 0; } }
+      @keyframes stream2 { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 0.9; } 85% { opacity: 0.9; } 100% { transform: translateX(82px); opacity: 0; } }
+      @keyframes stream3 { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 0.9; } 85% { opacity: 0.9; } 100% { transform: translateX(82px); opacity: 0; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.9; } }
+      @keyframes glowPulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Deep obsidian backdrop + ambient auras -->
+    <rect x="0" y="0" width="820" height="236" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="820" height="236" fill="url(#leftAura)"/>
+    <rect x="0" y="0" width="820" height="236" fill="url(#coreAura)"/>
+
+    <!-- Masked precision dot grid -->
+    <rect x="0" y="0" width="820" height="236" fill="url(#dotGrid)" mask="url(#gridMask)"/>
+
+    <!-- Sweeping top & bottom glowing energy rails -->
+    <rect x="0" y="0" width="820" height="2" fill="#1f2937" opacity="0.5"/>
+    <rect class="rail-top" x="0" y="0" width="280" height="2" fill="url(#beamGrad)"/>
+    <rect class="rail-bot" x="0" y="234" width="280" height="2" fill="url(#beamGrad)"/>
+
+    <!-- Subtle ambient stars/particles -->
+    <circle class="st-0" cx="468" cy="44" r="1.4" fill="#7dd3fc"/>
+    <circle class="st-1" cx="518" cy="186" r="1.2" fill="#c7d2fe"/>
+    <circle class="st-2" cx="412" cy="194" r="1.1" fill="#6ee7b7"/>
+    <circle class="st-0" cx="782" cy="42" r="1.3" fill="#e6edf3"/>
+    <circle class="st-1" cx="744" cy="198" r="1.2" fill="#7dd3fc"/>
+    <circle class="st-2" cx="566" cy="28" r="1.1" fill="#a5b4fc"/>
+    <circle class="st-0" cx="38" cy="196" r="1.0" fill="#7dd3fc"/>
+    <circle class="st-1" cx="386" cy="36" r="1.0" fill="#c7d2fe"/>
+
+    <!-- Faint structural horizon lines -->
+    <line x1="478" y1="118" x2="758" y2="118" stroke="#223044" stroke-width="0.9"/>
+    <line x1="510" y1="92" x2="578" y2="92" stroke="#223044" stroke-width="0.7" stroke-dasharray="3 4"/>
+    <line x1="510" y1="144" x2="578" y2="144" stroke="#223044" stroke-width="0.7" stroke-dasharray="3 4"/>
+
+    <!-- Right-side animated geometric prism & rings -->
+    <g class="ring-cw">
+      <circle cx="642" cy="118" r="82" fill="none" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="6 9"/>
+      <circle cx="724" cy="118" r="2.6" fill="#38bdf8" filter="url(#glow)"/>
+      <circle cx="560" cy="118" r="2.2" fill="#818cf8" opacity="0.85"/>
+    </g>
+    <g class="ring-ccw">
+      <circle cx="642" cy="118" r="59" fill="none" stroke="#818cf8" stroke-width="0.9" stroke-opacity="0.38" stroke-dasharray="3 6"/>
+      <circle cx="642" cy="59" r="2.4" fill="#34d399" filter="url(#glow)"/>
+      <circle cx="642" cy="177" r="2.0" fill="#38bdf8" opacity="0.8"/>
+    </g>
+
+    <!-- Hexagonal orbit frame -->
+    <polygon points="642,74 680,96 680,140 642,162 604,140 604,96" fill="#111824" fill-opacity="0.55" stroke="#30363d" stroke-width="0.9"/>
+
+    <!-- Floating isometric wireframe glass cube -->
+    <g class="cube-float">
+      <polygon points="642,90 668,105 642,120 616,105" fill="url(#cubeTop)" stroke="#38bdf8" stroke-width="1.15" stroke-linejoin="round"/>
+      <polygon points="616,105 642,120 642,148 616,133" fill="url(#cubeLeft)" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1" stroke-linejoin="round"/>
+      <polygon points="668,105 642,120 642,148 668,133" fill="url(#cubeRight)" stroke="#818cf8" stroke-opacity="0.8" stroke-width="1" stroke-linejoin="round"/>
+      <!-- Inner core vertex node -->
+      <circle class="node-p0" cx="642" cy="120" r="2.8" fill="#38bdf8" filter="url(#glow)"/>
+      <circle class="node-p1" cx="642" cy="90" r="2.1" fill="#e6edf3" filter="url(#glow)"/>
+      <circle class="node-p2" cx="668" cy="105" r="2.0" fill="#a5b4fc" filter="url(#glow)"/>
+      <circle class="node-p1" cx="616" cy="105" r="2.0" fill="#7dd3fc" filter="url(#glow)"/>
+    </g>
+
+    <!-- Streaming data rails from prism core toward vector cursor -->
+    <rect x="680" y="117" width="84" height="2" rx="1" fill="url(#cursorTrail)" opacity="0.65"/>
+    <rect class="pkt-1" x="676" y="116.5" width="16" height="3" rx="1.5" fill="#7dd3fc" filter="url(#glow)"/>
+    <rect class="pkt-2" x="676" y="101" width="12" height="2" rx="1" fill="#a5b4fc" opacity="0.9"/>
+    <rect class="pkt-3" x="676" y="133" width="12" height="2" rx="1" fill="#6ee7b7" opacity="0.9"/>
+
+    <!-- Minimal cyan-to-indigo vector cursor arrow (CursorPilot nod) -->
+    <g class="arrow-float" filter="url(#glow)">
+      <polygon points="758,108 784,118 758,128 764,118" fill="#0d1117" stroke="url(#cursorTrail)" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Left-side crisp typography -->
+    <circle class="pulse-dot" cx="48" cy="57" r="3.6" fill="none" stroke="#38bdf8" stroke-width="1.1" opacity="0"/>
+    <circle cx="48" cy="57" r="3.3" fill="#38bdf8"/>
+    <text x="61" y="61" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#38bdf8">FULL-STACK DEVELOPER &amp; SAAS ARCHITECT</text>
+
+    <!-- Hero Display Name with smooth animated light shimmer -->
+    <text x="44" y="122" class="sans" font-size="52" font-weight="700" letter-spacing="-1.2" fill="url(#wordGrad)">Hiyoku016</text>
+
+    <!-- Crisp subtitle -->
+    <text x="46" y="151" class="sans" font-size="13.5" fill="#8b949e">Local-First AI Agents &#183; Autonomous Browser Tooling &#183; Dark-First UIs</text>
+
+    <!-- Subtle metadata pill row -->
+    <rect x="46" y="170" width="96" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
+    <text x="94" y="186" text-anchor="middle" class="mono" font-size="10.5" fill="#c9d1d9">UEM Kolkata</text>
+
+    <rect x="150" y="170" width="114" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
+    <text x="207" y="186" text-anchor="middle" class="mono" font-size="10.5" fill="#a5b4fc">CSE (AI &amp; ML)</text>
+
+    <rect x="272" y="170" width="66" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
+    <text x="305" y="186" text-anchor="middle" class="mono" font-size="10.5" fill="#7ee787">India</text>
+  </g>
+
+  <!-- Crisp hairline border -->
+  <rect x="1" y="1" width="818" height="234" rx="14" ry="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

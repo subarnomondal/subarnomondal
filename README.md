@@ -1,8 +1,6 @@
-![Hiyoku016 — Full-Stack Developer & AI Tooling](assets/banner.jpg)
-
-# Hiyoku016
-
-Full-Stack Developer & SaaS Architect · B.Tech CSE (AI & ML), **UEM Kolkata** · India
+<p align="center">
+  <img src="assets/banner.svg" alt="Hiyoku016 — Full-Stack Developer &amp; SaaS Architect" width="100%" />
+</p>
 
 Focused on local-first AI agents, autonomous browser automation, and high-performance web interfaces.
 
