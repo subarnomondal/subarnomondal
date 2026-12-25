@@ -16,8 +16,8 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
 
 | Project | Overview |
 | :--- | :--- |
-| **[CursorPilot](https://github.com/subarnomondal/CursorPilot)**<br/>`TypeScript` `Electron` `CDP` `MCP` · [`v1.0.1`](https://github.com/subarnomondal/CursorPilot/releases/tag/v1.0.1) | Autonomous Chromium browser featuring an integrated AI sidebar and animated cursor. Executes live DOM-based navigation, QA checks, and defensive security audits without screenshots, with support for six cloud inference providers, local LLMs (Ollama / LM Studio), multi-tab background playback, structured JSONL error logging, and a stdio MCP server. |
-| **[CLIO](https://github.com/subarnomondal/CLIO)**<br/>`Python` `Three.js` `Playwright` `MCP` | Local-first AI desktop assistant and real-time 3D VTuber engine featuring FFT lip-sync, LLM-directed expressions, rolling 7-day memory with offline privacy mode, voice and text orchestration, and Windows system automation. |
+| **[CursorPilot](https://github.com/subarnomondal/CursorPilot)**<br/>`TypeScript` `Electron` `CDP` `MCP` · [`v1.0.1`](https://github.com/subarnomondal/CursorPilot/releases/tag/v1.0.1) · [Demo](https://github.com/subarnomondal/CursorPilot/blob/main/assets/demo.mp4) | Autonomous Chromium browser with an AI sidebar and animated cursor. Runs live DOM-based navigation, QA checks, and defensive security audits with cloud or local LLMs and a stdio MCP server. |
+| **[CLIO](https://github.com/subarnomondal/CLIO)**<br/>`Python` `Three.js` `Playwright` `MCP` · [Demo](https://github.com/subarnomondal/CLIO/blob/main/assets/demo_video.mp4) | Local-first AI desktop assistant and real-time 3D VTuber engine with FFT lip-sync, LLM-directed expressions, rolling 7-day memory, offline privacy mode, and Windows automation. |
 | **[ironforge-gym](https://github.com/subarnomondal/ironforge-gym)**<br/>`TypeScript` `Next.js` `Tailwind CSS` `Framer Motion` · [Live](https://ironforge-gym-eosin.vercel.app) | Responsive multi-page fitness web application featuring class schedules, trainer profiles, membership tiers, motion choreography, and an integrated WhatsApp inquiry widget. |
 
 <p align="center">
@@ -65,12 +65,17 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
   <img src="assets/award-ltimindtree.svg" alt="First Runner-Up — LTIMindtree Ideathon Contest, September 11, 2025" width="100%" />
 </p>
 
-- **First Runner-Up** — **LTIMindtree Ideathon Contest** (Sept 11, 2025) · *AI-Driven Virtual Interview Simulator with NLP-Based Assessment*
 - Participant in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
 - Maintainer of public repositories including **CursorPilot** (`v1.0.1`), **CLIO**, and **ironforge-gym**
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=subarnomondal&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=818CF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub Streak Stats for subarnomondal" />
+</p>
+
+<br/>
+
+<p align="center">
+  Currently building <a href="https://github.com/subarnomondal/CLIO"><strong>CLIO</strong></a> &amp; <a href="https://github.com/subarnomondal/CursorPilot"><strong>CursorPilot</strong></a> &#183; Open to full-stack &amp; AI engineering internships and collaborations.
 </p>
 
 <img src="assets/wave.svg" alt="" width="100%" />
