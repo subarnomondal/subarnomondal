@@ -1,13 +1,13 @@
-![Subarno Mondal — Full-Stack Developer & AI Tooling](assets/banner.jpg)
+![Hiyoku016 — Full-Stack Developer & AI Tooling](assets/banner.jpg)
 
-# Subarno Mondal
+# Hiyoku016
 
 Full-Stack Developer & SaaS Architect · B.Tech CSE (AI & ML), **UEM Kolkata** · India
 
 Focused on local-first AI agents, autonomous browser automation, and high-performance web interfaces.
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Subarno Mondal — Profile Summary Terminal" width="100%" />
+  <img src="assets/terminal.svg" alt="Hiyoku016 — Profile Summary Terminal" width="100%" />
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
