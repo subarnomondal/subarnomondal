@@ -21,7 +21,7 @@ Building local-first AI agents, autonomous browser tooling, and minimal, dark-fi
 | **[ironforge-gym](https://github.com/subarnomondal/ironforge-gym)**<br/>`TypeScript` `Next.js` `Tailwind CSS` `Framer Motion` · [Live](https://ironforge-gym-eosin.vercel.app) | Responsive multi-page gym web app with dark aesthetics, smooth animations, class timetable, trainer profiles, membership plans, and a floating WhatsApp widget. |
 
 <p align="center">
-  <img src="assets/cursorpilot-grid.svg" alt="CursorPilot autonomous live DOM scan grid" width="100%" />
+  <img src="assets/city-3d.svg" alt="Subarno Mondal animated 3D isometric city skyline" width="100%" />
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
