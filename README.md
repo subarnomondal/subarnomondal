@@ -61,7 +61,11 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
 
 ## Highlights
 
-- Recognized with a certificate at **LTIMindtree Ideathon 2025**, Kolkata
+<p align="center">
+  <img src="assets/award-ltimindtree.svg" alt="First Runner-Up — LTIMindtree Ideathon Contest, September 11, 2025" width="100%" />
+</p>
+
+- **First Runner-Up** — **LTIMindtree Ideathon Contest** (Sept 11, 2025) · *AI-Driven Virtual Interview Simulator with NLP-Based Assessment*
 - Participant in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
 - Maintainer of public repositories including **CursorPilot** (`v1.0.1`), **CLIO**, and **ironforge-gym**
 

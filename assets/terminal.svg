@@ -160,7 +160,7 @@
     <!-- 4. Recognition & Activity -->
     <text x="28" y="332" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat achievements.log</tspan></text>
     <text x="45" y="354" class="mono cyan">[2025]</text>
-    <text x="108" y="354" class="mono muted">LTIMindtree Ideathon, Kolkata &#8212; Recognition Certificate</text>
+    <text x="108" y="354" class="mono muted">First Runner-Up &#8212; LTIMindtree Ideathon Contest</text>
     <text x="45" y="374" class="mono indigo">[PROG]</text>
     <text x="108" y="374" class="mono muted">TCS HackQuest &#183; WEN-Ignite Entrepreneurship Program</text>
     <text x="45" y="394" class="mono green">[OPEN]</text>
