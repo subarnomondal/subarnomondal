@@ -132,8 +132,8 @@
         .city-float { animation: floatCity 6.8s ease-in-out infinite; }
         .shadow-float { animation: floatShadow 6.8s ease-in-out infinite; transform-origin: 410px 358px; }
         .rail-beam { animation: railSweep 4.6s linear infinite; }
-        .bp { animation: bpPulse 14.0s ease-in-out infinite; }
-        .post-build { animation: postBuild 14.0s ease-in-out infinite; }
+        .bp { animation: bpPulse 18.0s ease-in-out infinite; }
+        .post-build { animation: postBuild 18.0s ease-in-out infinite; }
         .win-0 { animation: winBlink 3.6s ease-in-out infinite; }
         .win-1 { animation: winBlink 5.0s ease-in-out -1.3s infinite; }
         .win-2 { animation: winBlink 4.2s ease-in-out -2.4s infinite; }
@@ -147,11 +147,11 @@
         .star-2 { animation: twinkle 5.3s ease-in-out -2.4s infinite; }
         .star-3 { animation: twinkle 4.0s ease-in-out -3.1s infinite; }
         .live-dot { animation: dotPulse 1.8s ease-in-out infinite; }
-        .ph-1 { animation: phase1 14.0s linear infinite; }
-        .ph-2 { animation: phase2 14.0s linear infinite; }
-        .ph-3 { animation: phase3 14.0s linear infinite; }
-        .ph-4 { animation: phase4 14.0s linear infinite; }
-        .prog-bar { animation: progSweep 14.0s linear infinite; transform-origin: 24px 407px; }
+        .ph-1 { animation: phase1 18.0s linear infinite; }
+        .ph-2 { animation: phase2 18.0s linear infinite; }
+        .ph-3 { animation: phase3 18.0s linear infinite; }
+        .ph-4 { animation: phase4 18.0s linear infinite; }
+        .prog-bar { animation: progSweep 18.0s linear infinite; transform-origin: 24px 407px; }
                 @keyframes carMove-0 { from { stroke-dashoffset: 288.5; } to { stroke-dashoffset: -28; } }
         .car-0 { animation: carMove-0 3.4s linear 0s infinite; }
         @keyframes carMove-1 { from { stroke-dashoffset: 278.5; } to { stroke-dashoffset: -18; } }
@@ -168,26 +168,26 @@
         .car-6 { animation: carMove-6 4.6s linear -1.4s infinite; }
         @keyframes carMove-7 { from { stroke-dashoffset: 278.5; } to { stroke-dashoffset: -18; } }
         .car-7 { animation: carMove-7 4.2s linear -3.0s infinite; }
-                @keyframes drive-0 { 0% { transform: translate(204.4px, 224.5px); } 100% { transform: translate(406.7px, 341.4px); } }
-        .rcar-0 { transform: translate(305.6px, 282.9px); animation: drive-0 7.2s linear -1.4s infinite; }
-        @keyframes drive-1 { 0% { transform: translate(404.3px, 342.8px); } 100% { transform: translate(201.9px, 226.0px); } }
-        .rcar-1 { transform: translate(303.1px, 284.4px); animation: drive-1 7.8s linear -3.6s infinite; }
-        @keyframes drive-2 { 0% { transform: translate(413.3px, 341.4px); } 100% { transform: translate(615.6px, 224.5px); } }
-        .rcar-2 { transform: translate(514.4px, 282.9px); animation: drive-2 7.5s linear -2.1s infinite; }
-        @keyframes drive-3 { 0% { transform: translate(618.1px, 226.0px); } 100% { transform: translate(415.7px, 342.8px); } }
-        .rcar-3 { transform: translate(516.9px, 284.4px); animation: drive-3 8.2s linear -5.0s infinite; }
-                @keyframes fly-0 { 0% { transform: translate(850px, 128px); } 100% { transform: translate(-50px, 166px); } }
-        .fcar-0 { transform: translate(598.0px, 138.6px); animation: fly-0 9.0s linear -2.5s infinite; }
-        @keyframes fly-1 { 0% { transform: translate(-50px, 134px); } 100% { transform: translate(850px, 82px); } }
-        .fcar-1 { transform: translate(310.0px, 113.2px); animation: fly-1 8.0s linear -5.0s infinite; }
-        @keyframes fly-2 { 0% { transform: translate(-50px, 290px); } 100% { transform: translate(850px, 160px); } }
-        .fcar-2 { transform: translate(418.0px, 222.4px); animation: fly-2 7.6s linear -2.8s infinite; }
-        @keyframes fly-3 { 0% { transform: translate(850px, 258px); } 100% { transform: translate(-50px, 326px); } }
-        .fcar-3 { transform: translate(274.0px, 301.5px); animation: fly-3 8.4s linear -4.1s infinite; }
-        @keyframes fly-4 { 0% { transform: translate(-50px, 206px); } 100% { transform: translate(850px, 304px); } }
-        .fcar-4 { transform: translate(634.0px, 280.5px); animation: fly-4 9.8s linear -6.2s infinite; }
-        @keyframes fly-5 { 0% { transform: translate(850px, 114px); } 100% { transform: translate(-50px, 198px); } }
-        .fcar-5 { transform: translate(58.0px, 187.9px); animation: fly-5 9.2s linear -1.3s infinite; }
+                @keyframes drive-0 { 0% { transform: translate(215.6px, 231.0px); } 100% { transform: translate(399.6px, 337.2px); } }
+        .rcar-0 { transform: translate(307.6px, 284.1px); animation: drive-0 7.8s linear -1.4s infinite; }
+        @keyframes drive-1 { 0% { transform: translate(397.1px, 338.6px); } 100% { transform: translate(213.2px, 232.4px); } }
+        .rcar-1 { transform: translate(305.2px, 285.5px); animation: drive-1 8.4s linear -3.6s infinite; }
+        @keyframes drive-2 { 0% { transform: translate(420.4px, 337.2px); } 100% { transform: translate(604.4px, 231.0px); } }
+        .rcar-2 { transform: translate(512.4px, 284.1px); animation: drive-2 8.0s linear -2.1s infinite; }
+        @keyframes drive-3 { 0% { transform: translate(606.8px, 232.4px); } 100% { transform: translate(422.9px, 338.6px); } }
+        .rcar-3 { transform: translate(514.8px, 285.5px); animation: drive-3 8.6s linear -5.0s infinite; }
+                @keyframes fly-0 { 0% { transform: translate(850px, 74px); } 100% { transform: translate(-50px, 108px); } }
+        .fcar-0 { transform: translate(598.0px, 83.5px); animation: fly-0 9.6s linear -2.5s infinite; }
+        @keyframes fly-1 { 0% { transform: translate(-50px, 96px); } 100% { transform: translate(850px, 62px); } }
+        .fcar-1 { transform: translate(310.0px, 82.4px); animation: fly-1 8.4s linear -5.0s infinite; }
+        @keyframes fly-2 { 0% { transform: translate(-50px, 182px); } 100% { transform: translate(850px, 128px); } }
+        .fcar-2 { transform: translate(418.0px, 153.9px); animation: fly-2 7.8s linear -2.8s infinite; }
+        @keyframes fly-3 { 0% { transform: translate(850px, 152px); } 100% { transform: translate(-50px, 196px); } }
+        .fcar-3 { transform: translate(274.0px, 180.2px); animation: fly-3 8.6s linear -4.1s infinite; }
+        @keyframes fly-4 { 0% { transform: translate(-50px, 132px); } 100% { transform: translate(850px, 188px); } }
+        .fcar-4 { transform: translate(634.0px, 174.6px); animation: fly-4 10.2s linear -6.2s infinite; }
+        @keyframes fly-5 { 0% { transform: translate(850px, 102px); } 100% { transform: translate(-50px, 148px); } }
+        .fcar-5 { transform: translate(58.0px, 142.5px); animation: fly-5 9.2s linear -1.3s infinite; }
                 @keyframes walk-0 { 0% { transform: translate(210.1px, 235.4px); } 50% { transform: translate(273.5px, 272.0px); } 100% { transform: translate(210.1px, 235.4px); } }
         .ped-0 { transform: translate(241.8px, 253.7px); animation: walk-0 17.0s linear -1.2s infinite; }
         @keyframes walk-1 { 0% { transform: translate(302.1px, 288.5px); } 50% { transform: translate(236.7px, 250.8px); } 100% { transform: translate(302.1px, 288.5px); } }
@@ -227,172 +227,172 @@
         .bob-0 { animation: walkBob 0.48s ease-in-out infinite; }
         .bob-1 { animation: walkBob 0.56s ease-in-out -0.2s infinite; }
         .bob-2 { animation: walkBob 0.52s ease-in-out -0.35s infinite; }
-                @keyframes rise-0 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-0 { transform-origin: 369.1px 141.4px; animation: rise-0 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-1 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-1 { transform-origin: 410.0px 141.4px; animation: rise-1 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-2 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-2 { transform-origin: 450.9px 141.4px; animation: rise-2 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-3 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-3 { transform-origin: 348.7px 153.2px; animation: rise-3 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-4 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-4 { transform-origin: 389.6px 153.2px; animation: rise-4 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-5 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-5 { transform-origin: 430.4px 153.2px; animation: rise-5 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-6 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-6 { transform-origin: 471.3px 153.2px; animation: rise-6 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-7 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-7 { transform-origin: 328.2px 165.0px; animation: rise-7 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-8 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-8 { transform-origin: 369.1px 165.0px; animation: rise-8 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-9 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-9 { transform-origin: 410.0px 165.0px; animation: rise-9 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-10 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-10 { transform-origin: 450.9px 165.0px; animation: rise-10 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-11 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-11 { transform-origin: 491.8px 165.0px; animation: rise-11 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-12 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-12 { transform-origin: 307.8px 176.8px; animation: rise-12 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-13 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-13 { transform-origin: 348.7px 176.8px; animation: rise-13 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-14 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-14 { transform-origin: 389.6px 176.8px; animation: rise-14 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-15 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-15 { transform-origin: 430.4px 176.8px; animation: rise-15 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-16 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-16 { transform-origin: 471.3px 176.8px; animation: rise-16 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-17 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-17 { transform-origin: 512.2px 176.8px; animation: rise-17 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-18 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-18 { transform-origin: 287.4px 188.6px; animation: rise-18 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-19 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-19 { transform-origin: 328.2px 188.6px; animation: rise-19 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-20 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-20 { transform-origin: 369.1px 188.6px; animation: rise-20 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-21 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-21 { transform-origin: 410.0px 188.6px; animation: rise-21 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-22 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-22 { transform-origin: 450.9px 188.6px; animation: rise-22 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-23 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-23 { transform-origin: 491.8px 188.6px; animation: rise-23 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-24 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-24 { transform-origin: 532.6px 188.6px; animation: rise-24 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-25 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-25 { transform-origin: 266.9px 200.4px; animation: rise-25 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-26 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-26 { transform-origin: 348.7px 200.4px; animation: rise-26 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-27 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-27 { transform-origin: 389.6px 200.4px; animation: rise-27 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-28 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-28 { transform-origin: 430.4px 200.4px; animation: rise-28 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-29 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-29 { transform-origin: 471.3px 200.4px; animation: rise-29 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-30 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-30 { transform-origin: 512.2px 200.4px; animation: rise-30 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-31 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-31 { transform-origin: 553.1px 200.4px; animation: rise-31 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-32 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-32 { transform-origin: 287.4px 212.2px; animation: rise-32 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-33 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-33 { transform-origin: 369.1px 212.2px; animation: rise-33 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-34 { 0%, 4.0% { transform: scaleY(0); opacity: 0; } 5.0% { opacity: 1; } 14.0% { transform: scaleY(1.035); opacity: 1; } 17.0%, 93.0% { transform: scaleY(1); opacity: 1; } 100.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-34 { transform-origin: 410.0px 212.2px; animation: rise-34 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-35 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-35 { transform-origin: 450.9px 212.2px; animation: rise-35 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-36 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-36 { transform-origin: 491.8px 212.2px; animation: rise-36 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-37 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-37 { transform-origin: 266.9px 224.0px; animation: rise-37 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-38 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-38 { transform-origin: 307.8px 224.0px; animation: rise-38 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-39 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-39 { transform-origin: 348.7px 224.0px; animation: rise-39 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-40 { 0%, 4.0% { transform: scaleY(0); opacity: 0; } 5.0% { opacity: 1; } 14.0% { transform: scaleY(1.035); opacity: 1; } 17.0%, 93.0% { transform: scaleY(1); opacity: 1; } 100.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-40 { transform-origin: 389.6px 224.0px; animation: rise-40 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-41 { 0%, 4.0% { transform: scaleY(0); opacity: 0; } 5.0% { opacity: 1; } 14.0% { transform: scaleY(1.035); opacity: 1; } 17.0%, 93.0% { transform: scaleY(1); opacity: 1; } 100.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-41 { transform-origin: 430.4px 224.0px; animation: rise-41 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-42 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-42 { transform-origin: 471.3px 224.0px; animation: rise-42 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-43 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-43 { transform-origin: 512.2px 224.0px; animation: rise-43 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-44 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-44 { transform-origin: 553.1px 224.0px; animation: rise-44 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-45 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-45 { transform-origin: 328.2px 235.8px; animation: rise-45 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-46 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-46 { transform-origin: 369.1px 235.8px; animation: rise-46 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-47 { 0%, 4.0% { transform: scaleY(0); opacity: 0; } 5.0% { opacity: 1; } 14.0% { transform: scaleY(1.035); opacity: 1; } 17.0%, 93.0% { transform: scaleY(1); opacity: 1; } 100.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-47 { transform-origin: 410.0px 235.8px; animation: rise-47 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-48 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-48 { transform-origin: 450.9px 235.8px; animation: rise-48 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-49 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-49 { transform-origin: 491.8px 235.8px; animation: rise-49 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-50 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-50 { transform-origin: 532.6px 235.8px; animation: rise-50 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-51 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-51 { transform-origin: 266.9px 247.6px; animation: rise-51 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-52 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-52 { transform-origin: 307.8px 247.6px; animation: rise-52 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-53 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-53 { transform-origin: 348.7px 247.6px; animation: rise-53 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-54 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-54 { transform-origin: 389.6px 247.6px; animation: rise-54 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-55 { 0%, 7.0% { transform: scaleY(0); opacity: 0; } 8.0% { opacity: 1; } 17.0% { transform: scaleY(1.035); opacity: 1; } 20.0%, 91.6% { transform: scaleY(1); opacity: 1; } 99.1%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-55 { transform-origin: 430.4px 247.6px; animation: rise-55 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-56 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-56 { transform-origin: 471.3px 247.6px; animation: rise-56 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-57 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-57 { transform-origin: 512.2px 247.6px; animation: rise-57 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-58 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-58 { transform-origin: 553.1px 247.6px; animation: rise-58 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-59 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-59 { transform-origin: 287.4px 259.4px; animation: rise-59 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-60 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-60 { transform-origin: 328.2px 259.4px; animation: rise-60 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-61 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-61 { transform-origin: 369.1px 259.4px; animation: rise-61 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-62 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-62 { transform-origin: 410.0px 259.4px; animation: rise-62 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-63 { 0%, 10.0% { transform: scaleY(0); opacity: 0; } 11.0% { opacity: 1; } 20.0% { transform: scaleY(1.035); opacity: 1; } 23.0%, 90.2% { transform: scaleY(1); opacity: 1; } 97.7%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-63 { transform-origin: 450.9px 259.4px; animation: rise-63 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-64 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-64 { transform-origin: 491.8px 259.4px; animation: rise-64 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-65 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-65 { transform-origin: 532.6px 259.4px; animation: rise-65 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-66 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-66 { transform-origin: 307.8px 271.2px; animation: rise-66 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-67 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-67 { transform-origin: 348.7px 271.2px; animation: rise-67 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-68 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-68 { transform-origin: 389.6px 271.2px; animation: rise-68 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-69 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-69 { transform-origin: 430.4px 271.2px; animation: rise-69 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-70 { 0%, 13.0% { transform: scaleY(0); opacity: 0; } 14.0% { opacity: 1; } 23.0% { transform: scaleY(1.035); opacity: 1; } 26.0%, 88.8% { transform: scaleY(1); opacity: 1; } 96.3%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-70 { transform-origin: 471.3px 271.2px; animation: rise-70 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-71 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-71 { transform-origin: 512.2px 271.2px; animation: rise-71 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-72 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-72 { transform-origin: 328.2px 283.0px; animation: rise-72 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-73 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-73 { transform-origin: 369.1px 283.0px; animation: rise-73 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-74 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-74 { transform-origin: 450.9px 283.0px; animation: rise-74 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-75 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-75 { transform-origin: 491.8px 283.0px; animation: rise-75 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-76 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-76 { transform-origin: 348.7px 294.8px; animation: rise-76 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-77 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-77 { transform-origin: 389.6px 294.8px; animation: rise-77 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-78 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-78 { transform-origin: 430.4px 294.8px; animation: rise-78 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-79 { 0%, 16.0% { transform: scaleY(0); opacity: 0; } 17.0% { opacity: 1; } 26.0% { transform: scaleY(1.035); opacity: 1; } 29.0%, 87.4% { transform: scaleY(1); opacity: 1; } 94.9%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-79 { transform-origin: 471.3px 294.8px; animation: rise-79 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-80 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-80 { transform-origin: 369.1px 306.6px; animation: rise-80 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-81 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-81 { transform-origin: 410.0px 306.6px; animation: rise-81 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes rise-82 { 0%, 19.0% { transform: scaleY(0); opacity: 0; } 20.0% { opacity: 1; } 29.0% { transform: scaleY(1.035); opacity: 1; } 32.0%, 86.0% { transform: scaleY(1); opacity: 1; } 93.5%, 100% { transform: scaleY(0); opacity: 0; } }
-        .b-82 { transform-origin: 450.9px 306.6px; animation: rise-82 14.0s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+                @keyframes rise-0 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 72.7% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.2%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-0 { transform-origin: 369.1px 141.4px; animation: rise-0 18.0s linear infinite; }
+        @keyframes rise-1 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 73.4% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.9%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-1 { transform-origin: 410.0px 141.4px; animation: rise-1 18.0s linear infinite; }
+        @keyframes rise-2 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-2 { transform-origin: 450.9px 141.4px; animation: rise-2 18.0s linear infinite; }
+        @keyframes rise-3 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.6% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.1%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-3 { transform-origin: 348.7px 153.2px; animation: rise-3 18.0s linear infinite; }
+        @keyframes rise-4 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-4 { transform-origin: 389.6px 153.2px; animation: rise-4 18.0s linear infinite; }
+        @keyframes rise-5 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-5 { transform-origin: 430.4px 153.2px; animation: rise-5 18.0s linear infinite; }
+        @keyframes rise-6 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-6 { transform-origin: 471.3px 153.2px; animation: rise-6 18.0s linear infinite; }
+        @keyframes rise-7 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.7% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.2%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-7 { transform-origin: 328.2px 165.0px; animation: rise-7 18.0s linear infinite; }
+        @keyframes rise-8 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-8 { transform-origin: 369.1px 165.0px; animation: rise-8 18.0s linear infinite; }
+        @keyframes rise-9 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 77.6% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 88.1%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-9 { transform-origin: 410.0px 165.0px; animation: rise-9 18.0s linear infinite; }
+        @keyframes rise-10 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-10 { transform-origin: 450.9px 165.0px; animation: rise-10 18.0s linear infinite; }
+        @keyframes rise-11 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-11 { transform-origin: 491.8px 165.0px; animation: rise-11 18.0s linear infinite; }
+        @keyframes rise-12 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.6% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.1%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-12 { transform-origin: 307.8px 176.8px; animation: rise-12 18.0s linear infinite; }
+        @keyframes rise-13 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 74.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-13 { transform-origin: 348.7px 176.8px; animation: rise-13 18.0s linear infinite; }
+        @keyframes rise-14 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 75.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 86.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-14 { transform-origin: 389.6px 176.8px; animation: rise-14 18.0s linear infinite; }
+        @keyframes rise-15 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 75.2% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.7%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-15 { transform-origin: 430.4px 176.8px; animation: rise-15 18.0s linear infinite; }
+        @keyframes rise-16 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 73.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-16 { transform-origin: 471.3px 176.8px; animation: rise-16 18.0s linear infinite; }
+        @keyframes rise-17 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-17 { transform-origin: 512.2px 176.8px; animation: rise-17 18.0s linear infinite; }
+        @keyframes rise-18 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-18 { transform-origin: 287.4px 188.6px; animation: rise-18 18.0s linear infinite; }
+        @keyframes rise-19 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 73.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-19 { transform-origin: 328.2px 188.6px; animation: rise-19 18.0s linear infinite; }
+        @keyframes rise-20 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 78.2% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 88.7%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-20 { transform-origin: 369.1px 188.6px; animation: rise-20 18.0s linear infinite; }
+        @keyframes rise-21 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 79.4% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 89.9%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-21 { transform-origin: 410.0px 188.6px; animation: rise-21 18.0s linear infinite; }
+        @keyframes rise-22 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 74.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-22 { transform-origin: 450.9px 188.6px; animation: rise-22 18.0s linear infinite; }
+        @keyframes rise-23 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 74.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-23 { transform-origin: 491.8px 188.6px; animation: rise-23 18.0s linear infinite; }
+        @keyframes rise-24 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-24 { transform-origin: 532.6px 188.6px; animation: rise-24 18.0s linear infinite; }
+        @keyframes rise-25 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 73.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-25 { transform-origin: 266.9px 200.4px; animation: rise-25 18.0s linear infinite; }
+        @keyframes rise-26 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 74.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-26 { transform-origin: 348.7px 200.4px; animation: rise-26 18.0s linear infinite; }
+        @keyframes rise-27 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 80.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 91.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-27 { transform-origin: 389.6px 200.4px; animation: rise-27 18.0s linear infinite; }
+        @keyframes rise-28 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 82.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 93.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-28 { transform-origin: 430.4px 200.4px; animation: rise-28 18.0s linear infinite; }
+        @keyframes rise-29 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 76.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 86.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-29 { transform-origin: 471.3px 200.4px; animation: rise-29 18.0s linear infinite; }
+        @keyframes rise-30 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.2% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.7%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-30 { transform-origin: 512.2px 200.4px; animation: rise-30 18.0s linear infinite; }
+        @keyframes rise-31 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 73.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-31 { transform-origin: 553.1px 200.4px; animation: rise-31 18.0s linear infinite; }
+        @keyframes rise-32 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-32 { transform-origin: 287.4px 212.2px; animation: rise-32 18.0s linear infinite; }
+        @keyframes rise-33 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 81.7% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 92.2%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-33 { transform-origin: 369.1px 212.2px; animation: rise-33 18.0s linear infinite; }
+        @keyframes rise-34 { 0%, 4.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 5.4% { opacity: 1; } 14.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 18.5%, 85.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 95.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-34 { transform-origin: 410.0px 212.2px; animation: rise-34 18.0s linear infinite; }
+        @keyframes rise-35 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 81.3% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 91.8%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-35 { transform-origin: 450.9px 212.2px; animation: rise-35 18.0s linear infinite; }
+        @keyframes rise-36 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 77.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 88.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-36 { transform-origin: 491.8px 212.2px; animation: rise-36 18.0s linear infinite; }
+        @keyframes rise-37 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-37 { transform-origin: 266.9px 224.0px; animation: rise-37 18.0s linear infinite; }
+        @keyframes rise-38 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 74.4% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.9%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-38 { transform-origin: 307.8px 224.0px; animation: rise-38 18.0s linear infinite; }
+        @keyframes rise-39 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 75.4% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.9%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-39 { transform-origin: 348.7px 224.0px; animation: rise-39 18.0s linear infinite; }
+        @keyframes rise-40 { 0%, 4.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 5.4% { opacity: 1; } 14.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 18.5%, 77.7% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 88.2%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-40 { transform-origin: 389.6px 224.0px; animation: rise-40 18.0s linear infinite; }
+        @keyframes rise-41 { 0%, 4.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 5.4% { opacity: 1; } 14.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 18.5%, 83.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 93.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-41 { transform-origin: 430.4px 224.0px; animation: rise-41 18.0s linear infinite; }
+        @keyframes rise-42 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 74.4% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.9%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-42 { transform-origin: 471.3px 224.0px; animation: rise-42 18.0s linear infinite; }
+        @keyframes rise-43 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 74.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-43 { transform-origin: 512.2px 224.0px; animation: rise-43 18.0s linear infinite; }
+        @keyframes rise-44 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-44 { transform-origin: 553.1px 224.0px; animation: rise-44 18.0s linear infinite; }
+        @keyframes rise-45 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 75.7% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 86.2%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-45 { transform-origin: 328.2px 235.8px; animation: rise-45 18.0s linear infinite; }
+        @keyframes rise-46 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 80.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 90.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-46 { transform-origin: 369.1px 235.8px; animation: rise-46 18.0s linear infinite; }
+        @keyframes rise-47 { 0%, 4.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 5.4% { opacity: 1; } 14.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 18.5%, 81.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 91.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-47 { transform-origin: 410.0px 235.8px; animation: rise-47 18.0s linear infinite; }
+        @keyframes rise-48 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 79.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 90.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-48 { transform-origin: 450.9px 235.8px; animation: rise-48 18.0s linear infinite; }
+        @keyframes rise-49 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 73.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-49 { transform-origin: 491.8px 235.8px; animation: rise-49 18.0s linear infinite; }
+        @keyframes rise-50 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-50 { transform-origin: 532.6px 235.8px; animation: rise-50 18.0s linear infinite; }
+        @keyframes rise-51 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 72.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-51 { transform-origin: 266.9px 247.6px; animation: rise-51 18.0s linear infinite; }
+        @keyframes rise-52 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-52 { transform-origin: 307.8px 247.6px; animation: rise-52 18.0s linear infinite; }
+        @keyframes rise-53 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 78.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 89.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-53 { transform-origin: 348.7px 247.6px; animation: rise-53 18.0s linear infinite; }
+        @keyframes rise-54 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 75.3% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.8%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-54 { transform-origin: 389.6px 247.6px; animation: rise-54 18.0s linear infinite; }
+        @keyframes rise-55 { 0%, 6.6% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 8.0% { opacity: 1; } 17.1% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 21.1%, 78.6% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 89.1%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-55 { transform-origin: 430.4px 247.6px; animation: rise-55 18.0s linear infinite; }
+        @keyframes rise-56 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 78.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 88.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-56 { transform-origin: 471.3px 247.6px; animation: rise-56 18.0s linear infinite; }
+        @keyframes rise-57 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-57 { transform-origin: 512.2px 247.6px; animation: rise-57 18.0s linear infinite; }
+        @keyframes rise-58 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 73.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-58 { transform-origin: 553.1px 247.6px; animation: rise-58 18.0s linear infinite; }
+        @keyframes rise-59 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-59 { transform-origin: 287.4px 259.4px; animation: rise-59 18.0s linear infinite; }
+        @keyframes rise-60 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 73.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-60 { transform-origin: 328.2px 259.4px; animation: rise-60 18.0s linear infinite; }
+        @keyframes rise-61 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 77.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 88.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-61 { transform-origin: 369.1px 259.4px; animation: rise-61 18.0s linear infinite; }
+        @keyframes rise-62 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 76.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 86.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-62 { transform-origin: 410.0px 259.4px; animation: rise-62 18.0s linear infinite; }
+        @keyframes rise-63 { 0%, 9.2% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 10.6% { opacity: 1; } 19.7% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 23.7%, 74.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-63 { transform-origin: 450.9px 259.4px; animation: rise-63 18.0s linear infinite; }
+        @keyframes rise-64 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 73.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-64 { transform-origin: 491.8px 259.4px; animation: rise-64 18.0s linear infinite; }
+        @keyframes rise-65 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-65 { transform-origin: 532.6px 259.4px; animation: rise-65 18.0s linear infinite; }
+        @keyframes rise-66 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.3% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.8%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-66 { transform-origin: 307.8px 271.2px; animation: rise-66 18.0s linear infinite; }
+        @keyframes rise-67 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 73.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-67 { transform-origin: 348.7px 271.2px; animation: rise-67 18.0s linear infinite; }
+        @keyframes rise-68 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 75.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 86.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-68 { transform-origin: 389.6px 271.2px; animation: rise-68 18.0s linear infinite; }
+        @keyframes rise-69 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 74.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-69 { transform-origin: 430.4px 271.2px; animation: rise-69 18.0s linear infinite; }
+        @keyframes rise-70 { 0%, 11.8% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 13.2% { opacity: 1; } 22.3% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 26.3%, 74.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-70 { transform-origin: 471.3px 271.2px; animation: rise-70 18.0s linear infinite; }
+        @keyframes rise-71 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.2% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.7%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-71 { transform-origin: 512.2px 271.2px; animation: rise-71 18.0s linear infinite; }
+        @keyframes rise-72 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-72 { transform-origin: 328.2px 283.0px; animation: rise-72 18.0s linear infinite; }
+        @keyframes rise-73 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.3% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.8%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-73 { transform-origin: 369.1px 283.0px; animation: rise-73 18.0s linear infinite; }
+        @keyframes rise-74 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.8% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 85.3%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-74 { transform-origin: 450.9px 283.0px; animation: rise-74 18.0s linear infinite; }
+        @keyframes rise-75 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 74.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-75 { transform-origin: 491.8px 283.0px; animation: rise-75 18.0s linear infinite; }
+        @keyframes rise-76 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-76 { transform-origin: 348.7px 294.8px; animation: rise-76 18.0s linear infinite; }
+        @keyframes rise-77 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.9% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.4%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-77 { transform-origin: 389.6px 294.8px; animation: rise-77 18.0s linear infinite; }
+        @keyframes rise-78 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 72.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-78 { transform-origin: 430.4px 294.8px; animation: rise-78 18.0s linear infinite; }
+        @keyframes rise-79 { 0%, 14.4% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 15.8% { opacity: 1; } 24.9% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 28.9%, 73.0% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 83.5%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-79 { transform-origin: 471.3px 294.8px; animation: rise-79 18.0s linear infinite; }
+        @keyframes rise-80 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 73.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-80 { transform-origin: 369.1px 306.6px; animation: rise-80 18.0s linear infinite; }
+        @keyframes rise-81 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 74.1% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.6%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-81 { transform-origin: 410.0px 306.6px; animation: rise-81 18.0s linear infinite; }
+        @keyframes rise-82 { 0%, 17.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 18.4% { opacity: 1; } 27.5% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 31.5%, 73.5% { transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); } 84.0%, 100% { transform: scaleY(0); opacity: 0; } }
+        .b-82 { transform-origin: 450.9px 306.6px; animation: rise-82 18.0s linear infinite; }
       }
 
       @keyframes floatCity {
@@ -409,39 +409,39 @@
       }
       @keyframes bpPulse {
         0%, 4% { opacity: 0.95; }
-        28%, 84% { opacity: 0.16; }
+        28%, 74% { opacity: 0.16; }
         92%, 100% { opacity: 0.95; }
       }
       @keyframes postBuild {
-        0%, 27% { opacity: 0; }
-        36%, 83% { opacity: 1; }
-        89%, 100% { opacity: 0; }
+        0%, 26% { opacity: 0; }
+        36%, 68% { opacity: 1; }
+        75%, 100% { opacity: 0; }
       }
       @keyframes phase1 {
-        0%, 7% { opacity: 1; }
-        9%, 94% { opacity: 0; }
-        96%, 100% { opacity: 1; }
+        0%, 5% { opacity: 1; }
+        7%, 95% { opacity: 0; }
+        97%, 100% { opacity: 1; }
       }
       @keyframes phase2 {
-        0%, 7% { opacity: 0; }
-        9%, 30% { opacity: 1; }
-        32%, 100% { opacity: 0; }
+        0%, 5% { opacity: 0; }
+        7%, 29% { opacity: 1; }
+        31%, 100% { opacity: 0; }
       }
       @keyframes phase3 {
-        0%, 30% { opacity: 0; }
-        32%, 40% { opacity: 1; }
-        42%, 85% { opacity: 0; }
-        86%, 94% { opacity: 1; }
-        96%, 100% { opacity: 0; }
+        0%, 29% { opacity: 0; }
+        31%, 38% { opacity: 1; }
+        40%, 71% { opacity: 0; }
+        73%, 95% { opacity: 1; }
+        97%, 100% { opacity: 0; }
       }
       @keyframes phase4 {
-        0%, 40% { opacity: 0; }
-        42%, 84% { opacity: 1; }
-        86%, 100% { opacity: 0; }
+        0%, 38% { opacity: 0; }
+        40%, 70% { opacity: 1; }
+        72%, 100% { opacity: 0; }
       }
       @keyframes progSweep {
         0% { transform: scaleX(0); opacity: 0.9; }
-        38%, 84% { transform: scaleX(1); opacity: 0.85; }
+        36%, 70% { transform: scaleX(1); opacity: 0.85; }
         96%, 100% { transform: scaleX(0); opacity: 0.4; }
       }
       @keyframes winBlink {
@@ -529,7 +529,7 @@
     <!-- Background high-altitude futuristic flying cars -->
     <g class="post-build">
       <g class="fcar fcar-0">
-        <g transform="rotate(-1.3) scale(-1, 1) scale(1.18)">
+        <g transform="rotate(-1.2) scale(-1, 1) scale(1.05)">
           <!-- Bold luminous twin exhaust trails -->
           <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-0)"/>
           <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-0)" opacity="0.82"/>
@@ -555,7 +555,7 @@
         </g>
       </g>
       <g class="fcar fcar-1">
-        <g transform="rotate(-1.8) scale(1.08)">
+        <g transform="rotate(-1.2) scale(0.96)">
           <!-- Bold luminous twin exhaust trails -->
           <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-1)"/>
           <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-1)" opacity="0.82"/>
@@ -2221,7 +2221,7 @@
       <!-- Hero callout pills (always rendered above passing vehicles) -->
       <g class="post-build">
       <g class="fcar fcar-2">
-        <g transform="rotate(-4.5) scale(1.58)">
+        <g transform="rotate(-1.9) scale(1.48)">
           <!-- Bold luminous twin exhaust trails -->
           <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-2)"/>
           <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-2)" opacity="0.82"/>
@@ -2247,7 +2247,7 @@
         </g>
       </g>
       <g class="fcar fcar-3">
-        <g transform="rotate(-2.4) scale(-1, 1) scale(1.46)">
+        <g transform="rotate(-1.5) scale(-1, 1) scale(1.38)">
           <!-- Bold luminous twin exhaust trails -->
           <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-3)"/>
           <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-3)" opacity="0.82"/>
@@ -2273,7 +2273,7 @@
         </g>
       </g>
       <g class="fcar fcar-4">
-        <g transform="rotate(3.4) scale(1.32)">
+        <g transform="rotate(2.0) scale(1.24)">
           <!-- Bold luminous twin exhaust trails -->
           <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-4)"/>
           <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-4)" opacity="0.82"/>
@@ -2299,7 +2299,7 @@
         </g>
       </g>
       <g class="fcar fcar-5">
-        <g transform="rotate(-2.9) scale(-1, 1) scale(1.24)">
+        <g transform="rotate(-1.6) scale(-1, 1) scale(1.18)">
           <!-- Bold luminous twin exhaust trails -->
           <rect x="-82" y="1.0" width="69" height="2.4" rx="1.2" fill="url(#tr-5)"/>
           <rect x="-62" y="-1.9" width="50" height="1.5" rx="0.75" fill="url(#tr-5)" opacity="0.82"/>
