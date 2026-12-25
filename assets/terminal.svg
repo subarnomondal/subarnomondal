@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-label="Subarno Mondal animated terminal overview">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="headerBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#11161d"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="818" height="258" rx="12" ry="12"/>
+    </clipPath>
+    <clipPath id="typeClip">
+      <rect class="type-mask" x="45" y="214" width="336" height="28"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 13.5px;
+      }
+      .title {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 12px;
+        fill: #8b949e;
+      }
+      .status-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 11px;
+        fill: #38bdf8;
+      }
+      .prompt { fill: #38bdf8; font-weight: 700; }
+      .cmd { fill: #e6edf3; font-weight: 600; }
+      .muted { fill: #8b949e; }
+      .cyan { fill: #38bdf8; }
+      .indigo { fill: #a5b4fc; }
+      .green { fill: #7ee787; }
+      .sky { fill: #a5d6ff; }
+
+      .type-cursor {
+        transform: translateX(338px);
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .beam-top {
+          animation: slideBeam 3.2s linear infinite;
+        }
+        .beam-bottom {
+          animation: slideBeamRev 4.4s linear infinite;
+        }
+        .pulse-ring {
+          transform-origin: 750px 20px;
+          animation: pulse 2s ease-out infinite;
+        }
+        .pulse-ring-2 {
+          transform-origin: 750px 20px;
+          animation: pulse 2s ease-out 1s infinite;
+        }
+        .type-mask {
+          animation: typeReveal 6s steps(42, end) infinite;
+        }
+        .type-cursor {
+          animation:
+            moveCursor 6s steps(42, end) infinite,
+            blink 0.9s steps(1, end) infinite;
+        }
+      }
+
+      @keyframes slideBeam {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(820px); }
+      }
+      @keyframes slideBeamRev {
+        0% { transform: translateX(820px); }
+        100% { transform: translateX(-260px); }
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.85; }
+        100% { transform: scale(3.2); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes typeReveal {
+        0%, 5% { width: 0px; }
+        52%, 86% { width: 336px; }
+        94%, 100% { width: 0px; }
+      }
+      @keyframes moveCursor {
+        0%, 5% { transform: translateX(0px); }
+        52%, 86% { transform: translateX(338px); }
+        94%, 100% { transform: translateX(0px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Terminal background -->
+    <rect x="0" y="0" width="820" height="260" fill="#0d1117"/>
+
+    <!-- Subtle top header bar -->
+    <rect x="0" y="0" width="820" height="40" fill="url(#headerBg)"/>
+    <line x1="0" y1="40" x2="820" y2="40" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Animated top & bottom glowing energy beams -->
+    <rect x="0" y="0" width="820" height="2" fill="#1f2937" opacity="0.5"/>
+    <rect class="beam-top" x="0" y="0" width="260" height="2" fill="url(#beam)"/>
+    <rect class="beam-bottom" x="0" y="258" width="240" height="2" fill="url(#beam)" opacity="0.8"/>
+
+    <!-- Window controls -->
+    <circle cx="24" cy="20" r="5.5" fill="#ff5f56" opacity="0.85"/>
+    <circle cx="42" cy="20" r="5.5" fill="#febc2e" opacity="0.85"/>
+    <circle cx="60" cy="20" r="5.5" fill="#28c840" opacity="0.85"/>
+
+    <!-- Centered title -->
+    <text x="410" y="24" text-anchor="middle" class="title">subarno@uem-kolkata: ~</text>
+
+    <!-- Dual-ring pulsing status indicator -->
+    <circle class="pulse-ring" cx="750" cy="20" r="3.5" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0"/>
+    <circle class="pulse-ring-2" cx="750" cy="20" r="3.5" fill="none" stroke="#818cf8" stroke-width="1.2" opacity="0"/>
+    <circle cx="750" cy="20" r="3.5" fill="#38bdf8"/>
+    <text x="762" y="23.5" class="status-text">active</text>
+
+    <!-- Static crisp info lines (always readable at frame 0) -->
+    <text x="28" y="72" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> whoami</tspan></text>
+    <text x="45" y="96" class="mono muted">Subarno Mondal &#8212; Full-stack dev &amp; SaaS architect &#183; CSE (AI &amp; ML)</text>
+
+    <text x="28" y="126" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> ls ./projects</tspan></text>
+    <text x="45" y="150" class="mono"><tspan class="cyan">CursorPilot/</tspan><tspan class="indigo" dx="24">CLIO/</tspan><tspan class="green" dx="24">ironforge-gym/</tspan></text>
+
+    <text x="28" y="180" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat focus.env</tspan></text>
+    <text x="45" y="204" class="mono"><tspan class="muted">AI=</tspan><tspan class="sky">"local-first"</tspan><tspan class="muted" dx="22">UI=</tspan><tspan class="sky">"minimal dark"</tspan><tspan class="muted" dx="22">MCP=</tspan><tspan class="green">enabled</tspan></text>
+
+    <!-- Animated typing prompt line with tracking cursor -->
+    <text x="28" y="234" class="mono"><tspan class="prompt">&#10095;</tspan></text>
+    <g clip-path="url(#typeClip)">
+      <text x="45" y="234" class="mono cmd" textLength="332" lengthAdjust="spacing">building CursorPilot &#183; CLIO &#183; MCP tools..</text>
+    </g>
+    <rect class="type-cursor" x="45" y="221" width="8" height="15" rx="1.5" fill="#38bdf8"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="1" y="1" width="818" height="258" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 8" width="820" height="8" role="presentation">
+  <defs>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .beam { transform: translateX(280px); }
+      @media (prefers-reduced-motion: no-preference) {
+        .beam { animation: glide 4s ease-in-out infinite; }
+      }
+      @keyframes glide {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(820px); }
+      }
+    </style>
+  </defs>
+  <line x1="0" y1="4" x2="820" y2="4" stroke="#21262d" stroke-width="1.5" stroke-linecap="round"/>
+  <rect class="beam" x="0" y="3" width="260" height="2" rx="1" fill="url(#pulseBeam)"/>
+</svg>

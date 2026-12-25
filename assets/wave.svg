@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 88" width="820" height="88" role="presentation">
+  <defs>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="waveFill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="waveFill2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .w1 { animation: flowLeft 12s linear infinite; }
+        .w2 { animation: flowRight 8.5s linear infinite; }
+        .w3 { animation: flowLeft 6s linear infinite; }
+      }
+      @keyframes flowLeft {
+        from { transform: translateX(0); }
+        to { transform: translateX(-820px); }
+      }
+      @keyframes flowRight {
+        from { transform: translateX(-820px); }
+        to { transform: translateX(0); }
+      }
+    </style>
+  </defs>
+
+  <!-- Seamless periodic waves (period = 820px, repeated twice to 1640px) -->
+  <path class="w1" fill="url(#waveFill1)" d="M0,48 C205,14 205,82 410,48 C615,14 615,82 820,48 C1025,14 1025,82 1230,48 C1435,14 1435,82 1640,48 L1640,88 L0,88 Z"/>
+  <path class="w2" fill="url(#waveFill2)" d="M0,56 C205,82 205,30 410,56 C615,82 615,30 820,56 C1025,82 1025,30 1230,56 C1435,82 1435,30 1640,56 L1640,88 L0,88 Z"/>
+  <path class="w3" fill="none" stroke="url(#waveStroke)" stroke-width="1.8" d="M0,62 C205,40 205,84 410,62 C615,40 615,84 820,62 C1025,40 1025,84 1230,62 C1435,40 1435,84 1640,62"/>
+</svg>
