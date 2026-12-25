@@ -163,8 +163,8 @@
     <text x="108" y="354" class="mono muted">LTIMindtree Ideathon, Kolkata &#8212; Recognition Certificate</text>
     <text x="45" y="374" class="mono indigo">[PROG]</text>
     <text x="108" y="374" class="mono muted">TCS HackQuest &#183; WEN-Ignite Entrepreneurship Program</text>
-    <text x="45" y="394" class="mono green">[STAT]</text>
-    <text x="108" y="394" class="mono muted">169+ GitHub contributions over the past year</text>
+    <text x="45" y="394" class="mono green">[OPEN]</text>
+    <text x="108" y="394" class="mono muted">Available for full-stack &amp; AI engineering collaborations</text>
 
     <!-- 5. Animated typing prompt line with tracking cursor -->
     <text x="28" y="422" class="mono"><tspan class="prompt">&#10095;</tspan></text>

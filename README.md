@@ -64,6 +64,9 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
 - Recognized with a certificate at **LTIMindtree Ideathon 2025**, Kolkata
 - Participant in **TCS HackQuest** and the **WEN-Ignite** entrepreneurship program
 - Maintainer of public repositories including **CursorPilot** (`v1.0.1`), **CLIO**, and **ironforge-gym**
-- **169+ contributions** on GitHub over the past year
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=subarnomondal&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=818CF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub Streak Stats for subarnomondal" />
+</p>
 
 <img src="assets/wave.svg" alt="" width="100%" />

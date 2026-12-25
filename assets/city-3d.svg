@@ -1250,6 +1250,25 @@
     <circle cx="458.5" cy="166.0" r="1.9" fill="#38bdf8" filter="url(#softGlow)"/>
     <circle class="bcn bcn-0" cx="385.8" cy="191.1" r="2.2" fill="none" stroke="#34d399" stroke-width="1.1"/>
     <circle cx="385.8" cy="191.1" r="1.9" fill="#34d399" filter="url(#softGlow)"/>
+
+    <!-- Minimal floating callout tags tied to hero towers -->
+    <polyline points="414,47 526,47" fill="none" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.65"/>
+    <circle cx="526" cy="47" r="2" fill="#38bdf8"/>
+    <rect x="530" y="35" width="110" height="24" rx="6" fill="#0d1117" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="543" cy="47" r="3" fill="#38bdf8"/>
+    <text x="553" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#e6edf3" font-weight="600">CursorPilot</text>
+
+    <polyline points="333,150 282,182 188,182" fill="none" stroke="#818cf8" stroke-width="0.9" stroke-opacity="0.65"/>
+    <circle cx="188" cy="182" r="2" fill="#818cf8"/>
+    <rect x="112" y="170" width="72" height="24" rx="6" fill="#0d1117" fill-opacity="0.88" stroke="#818cf8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="126" cy="182" r="3" fill="#818cf8"/>
+    <text x="136" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#e6edf3" font-weight="600">CLIO</text>
+
+    <polyline points="462,133 526,168 606,168" fill="none" stroke="#34d399" stroke-width="0.9" stroke-opacity="0.65"/>
+    <circle cx="606" cy="168" r="2" fill="#34d399"/>
+    <rect x="610" y="156" width="124" height="24" rx="6" fill="#0d1117" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="623" cy="168" r="3" fill="#34d399"/>
+    <text x="633" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#e6edf3" font-weight="600">ironforge-gym</text>
     </g>
 
     <!-- Autonomous AI patrol drone gliding smoothly along orbital loop -->
