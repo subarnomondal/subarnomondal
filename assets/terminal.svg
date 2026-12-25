@@ -13,8 +13,35 @@
     <clipPath id="cardClip">
       <rect x="1" y="1" width="818" height="462" rx="12" ry="12"/>
     </clipPath>
-    <clipPath id="typeClip">
-      <rect class="type-mask" x="45" y="424" width="336" height="28"/>
+    <clipPath id="tc-0">
+      <rect class="tm-0" x="45" y="424" width="319.8" height="28"/>
+    </clipPath>
+    <clipPath id="tc-1">
+      <rect class="tm-1" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-2">
+      <rect class="tm-2" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-3">
+      <rect class="tm-3" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-4">
+      <rect class="tm-4" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-5">
+      <rect class="tm-5" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-6">
+      <rect class="tm-6" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-7">
+      <rect class="tm-7" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-8">
+      <rect class="tm-8" x="45" y="424" width="0" height="28"/>
+    </clipPath>
+    <clipPath id="tc-9">
+      <rect class="tm-9" x="45" y="424" width="0" height="28"/>
     </clipPath>
     <style>
       .mono {
@@ -32,7 +59,8 @@
         fill: #38bdf8;
       }
       .prompt { fill: #38bdf8; font-weight: 700; }
-      .cmd { fill: #e6edf3; font-weight: 600; }
+      .cmd { font-weight: 600; }
+      .cmd-w { fill: #e6edf3; font-weight: 600; }
       .text { fill: #c9d1d9; }
       .muted { fill: #8b949e; }
       .dim { fill: #6e7681; }
@@ -42,33 +70,60 @@
       .sky { fill: #a5d6ff; }
       .amber { fill: #fbbf24; }
 
-      .type-cursor {
-        transform: translateX(338px);
-      }
+      .tl { opacity: 0; }
+      .tl-0 { opacity: 1; }
+      .type-cursor { transform: translateX(322.8px); }
 
       @media (prefers-reduced-motion: no-preference) {
-        .beam-top {
-          animation: slideBeam 3.2s linear infinite;
-        }
-        .beam-bottom {
-          animation: slideBeamRev 4.4s linear infinite;
-        }
-        .pulse-ring {
-          transform-origin: 750px 20px;
-          animation: pulse 2s ease-out infinite;
-        }
-        .pulse-ring-2 {
-          transform-origin: 750px 20px;
-          animation: pulse 2s ease-out 1s infinite;
-        }
-        .type-mask {
-          animation: typeReveal 6s steps(42, end) infinite;
-        }
+        .beam-top { animation: slideBeam 3.2s linear infinite; }
+        .beam-bottom { animation: slideBeamRev 4.4s linear infinite; }
+        .pulse-ring { transform-origin: 750px 20px; animation: pulse 2s ease-out infinite; }
+        .pulse-ring-2 { transform-origin: 750px 20px; animation: pulse 2s ease-out 1s infinite; }
         .type-cursor {
           animation:
-            moveCursor 6s steps(42, end) infinite,
-            blink 0.9s steps(1, end) infinite;
+            moveCursor 45.0s linear infinite,
+            blink 0.85s steps(1, end) infinite;
         }
+                @keyframes vis-0 { 0%, 9.60% { opacity: 1; } 10.00%, 99.99% { opacity: 0; } 100% { opacity: 1; } }
+        @keyframes tw-0 { 0%, 0.40% { width: 0px; } 5.00%, 8.40% { width: 319.8px; } 9.60%, 100% { width: 0px; } }
+        .tl-0 { animation: vis-0 45.0s linear infinite; }
+        .tm-0 { animation: tw-0 45.0s linear infinite; }
+        @keyframes vis-1 { 0%, 9.99% { opacity: 0; } 10.00%, 19.60% { opacity: 1; } 20.00%, 100% { opacity: 0; } }
+        @keyframes tw-1 { 0%, 10.40% { width: 0px; } 15.00%, 18.40% { width: 335.4px; } 19.60%, 100% { width: 0px; } }
+        .tl-1 { animation: vis-1 45.0s linear infinite; }
+        .tm-1 { animation: tw-1 45.0s linear infinite; }
+        @keyframes vis-2 { 0%, 19.99% { opacity: 0; } 20.00%, 29.60% { opacity: 1; } 30.00%, 100% { opacity: 0; } }
+        @keyframes tw-2 { 0%, 20.40% { width: 0px; } 25.00%, 28.40% { width: 319.8px; } 29.60%, 100% { width: 0px; } }
+        .tl-2 { animation: vis-2 45.0s linear infinite; }
+        .tm-2 { animation: tw-2 45.0s linear infinite; }
+        @keyframes vis-3 { 0%, 29.99% { opacity: 0; } 30.00%, 39.60% { opacity: 1; } 40.00%, 100% { opacity: 0; } }
+        @keyframes tw-3 { 0%, 30.40% { width: 0px; } 35.00%, 38.40% { width: 366.6px; } 39.60%, 100% { width: 0px; } }
+        .tl-3 { animation: vis-3 45.0s linear infinite; }
+        .tm-3 { animation: tw-3 45.0s linear infinite; }
+        @keyframes vis-4 { 0%, 39.99% { opacity: 0; } 40.00%, 49.60% { opacity: 1; } 50.00%, 100% { opacity: 0; } }
+        @keyframes tw-4 { 0%, 40.40% { width: 0px; } 45.00%, 48.40% { width: 351.0px; } 49.60%, 100% { width: 0px; } }
+        .tl-4 { animation: vis-4 45.0s linear infinite; }
+        .tm-4 { animation: tw-4 45.0s linear infinite; }
+        @keyframes vis-5 { 0%, 49.99% { opacity: 0; } 50.00%, 59.60% { opacity: 1; } 60.00%, 100% { opacity: 0; } }
+        @keyframes tw-5 { 0%, 50.40% { width: 0px; } 55.00%, 58.40% { width: 374.4px; } 59.60%, 100% { width: 0px; } }
+        .tl-5 { animation: vis-5 45.0s linear infinite; }
+        .tm-5 { animation: tw-5 45.0s linear infinite; }
+        @keyframes vis-6 { 0%, 59.99% { opacity: 0; } 60.00%, 69.60% { opacity: 1; } 70.00%, 100% { opacity: 0; } }
+        @keyframes tw-6 { 0%, 60.40% { width: 0px; } 65.00%, 68.40% { width: 358.8px; } 69.60%, 100% { width: 0px; } }
+        .tl-6 { animation: vis-6 45.0s linear infinite; }
+        .tm-6 { animation: tw-6 45.0s linear infinite; }
+        @keyframes vis-7 { 0%, 69.99% { opacity: 0; } 70.00%, 79.60% { opacity: 1; } 80.00%, 100% { opacity: 0; } }
+        @keyframes tw-7 { 0%, 70.40% { width: 0px; } 75.00%, 78.40% { width: 358.8px; } 79.60%, 100% { width: 0px; } }
+        .tl-7 { animation: vis-7 45.0s linear infinite; }
+        .tm-7 { animation: tw-7 45.0s linear infinite; }
+        @keyframes vis-8 { 0%, 79.99% { opacity: 0; } 80.00%, 89.60% { opacity: 1; } 90.00%, 100% { opacity: 0; } }
+        @keyframes tw-8 { 0%, 80.40% { width: 0px; } 85.00%, 88.40% { width: 312.0px; } 89.60%, 100% { width: 0px; } }
+        .tl-8 { animation: vis-8 45.0s linear infinite; }
+        .tm-8 { animation: tw-8 45.0s linear infinite; }
+        @keyframes vis-9 { 0%, 89.99% { opacity: 0; } 90.00%, 99.60% { opacity: 1; } 99.99%, 100% { opacity: 0; } }
+        @keyframes tw-9 { 0%, 90.40% { width: 0px; } 95.00%, 98.40% { width: 296.4px; } 99.60%, 100% { width: 0px; } }
+        .tl-9 { animation: vis-9 45.0s linear infinite; }
+        .tm-9 { animation: tw-9 45.0s linear infinite; }
       }
 
       @keyframes slideBeam {
@@ -87,53 +142,70 @@
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      @keyframes typeReveal {
-        0%, 5% { width: 0px; }
-        52%, 86% { width: 336px; }
-        94%, 100% { width: 0px; }
-      }
       @keyframes moveCursor {
-        0%, 5% { transform: translateX(0px); }
-        52%, 86% { transform: translateX(338px); }
-        94%, 100% { transform: translateX(0px); }
+        0.00%, 0.40% { transform: translateX(0px); }
+        5.00%, 8.40% { transform: translateX(322.8px); }
+        9.60% { transform: translateX(0px); }
+        10.00%, 10.40% { transform: translateX(0px); }
+        15.00%, 18.40% { transform: translateX(338.4px); }
+        19.60% { transform: translateX(0px); }
+        20.00%, 20.40% { transform: translateX(0px); }
+        25.00%, 28.40% { transform: translateX(322.8px); }
+        29.60% { transform: translateX(0px); }
+        30.00%, 30.40% { transform: translateX(0px); }
+        35.00%, 38.40% { transform: translateX(369.6px); }
+        39.60% { transform: translateX(0px); }
+        40.00%, 40.40% { transform: translateX(0px); }
+        45.00%, 48.40% { transform: translateX(354.0px); }
+        49.60% { transform: translateX(0px); }
+        50.00%, 50.40% { transform: translateX(0px); }
+        55.00%, 58.40% { transform: translateX(377.4px); }
+        59.60% { transform: translateX(0px); }
+        60.00%, 60.40% { transform: translateX(0px); }
+        65.00%, 68.40% { transform: translateX(361.8px); }
+        69.60% { transform: translateX(0px); }
+        70.00%, 70.40% { transform: translateX(0px); }
+        75.00%, 78.40% { transform: translateX(361.8px); }
+        79.60% { transform: translateX(0px); }
+        80.00%, 80.40% { transform: translateX(0px); }
+        85.00%, 88.40% { transform: translateX(315.0px); }
+        89.60% { transform: translateX(0px); }
+        90.00%, 90.40% { transform: translateX(0px); }
+        95.00%, 98.40% { transform: translateX(299.4px); }
+        99.60% { transform: translateX(0px); }
+        100% { transform: translateX(0px); }
       }
     </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Terminal background -->
     <rect x="0" y="0" width="820" height="464" fill="#0d1117"/>
 
-    <!-- Top header bar -->
     <rect x="0" y="0" width="820" height="40" fill="url(#headerBg)"/>
     <line x1="0" y1="40" x2="820" y2="40" stroke="#21262d" stroke-width="1"/>
 
-    <!-- Animated top & bottom glowing energy beams -->
     <rect x="0" y="0" width="820" height="2" fill="#1f2937" opacity="0.5"/>
     <rect class="beam-top" x="0" y="0" width="260" height="2" fill="url(#beam)"/>
     <rect class="beam-bottom" x="0" y="462" width="240" height="2" fill="url(#beam)" opacity="0.8"/>
 
-    <!-- Window controls -->
     <circle cx="24" cy="20" r="5.5" fill="#ff5f56" opacity="0.85"/>
     <circle cx="42" cy="20" r="5.5" fill="#febc2e" opacity="0.85"/>
     <circle cx="60" cy="20" r="5.5" fill="#28c840" opacity="0.85"/>
 
-    <!-- Centered title -->
     <text x="410" y="24" text-anchor="middle" class="title">hiyoku016@uem-kolkata: ~</text>
 
-    <!-- Dual-ring pulsing status indicator -->
     <circle class="pulse-ring" cx="750" cy="20" r="3.5" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0"/>
     <circle class="pulse-ring-2" cx="750" cy="20" r="3.5" fill="none" stroke="#818cf8" stroke-width="1.2" opacity="0"/>
     <circle cx="750" cy="20" r="3.5" fill="#38bdf8"/>
     <text x="762" y="23.5" class="status-text">active</text>
 
     <!-- 1. Identity -->
-    <text x="28" y="70" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> whoami</tspan></text>
+    <text x="28" y="70" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd-w"> whoami</tspan></text>
     <text x="45" y="92" class="mono text">Hiyoku016 &#8212; Full-Stack Developer &amp; SaaS Architect</text>
     <text x="45" y="112" class="mono muted">B.Tech CSE (AI &amp; ML), University of Engineering &amp; Management, Kolkata &#183; India</text>
 
     <!-- 2. Repositories -->
-    <text x="28" y="144" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> ls -l ./projects</tspan></text>
+    <text x="28" y="144" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd-w"> ls -l ./projects</tspan></text>
     <text x="45" y="166" class="mono cyan">CursorPilot/</text>
     <text x="178" y="166" class="mono dim">v1.0.1</text>
     <text x="252" y="166" class="mono muted">Autonomous AI Chromium browser, QA &amp; security workbench</text>
@@ -150,8 +222,8 @@
     <text x="178" y="226" class="mono dim">private</text>
     <text x="252" y="226" class="mono muted">Confidential project &#8212; undisclosed pending release</text>
 
-    <!-- 3. Environment / Tech Stack -->
-    <text x="28" y="258" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat stack.env</tspan></text>
+    <!-- 3. Tech Stack -->
+    <text x="28" y="258" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd-w"> cat stack.env</tspan></text>
     <text x="45" y="280" class="mono muted">LANG</text>
     <text x="90" y="280" class="mono dim">=</text>
     <text x="108" y="280" class="mono sky">"TypeScript, Python, JavaScript"</text>
@@ -162,8 +234,8 @@
     <text x="90" y="320" class="mono dim">=</text>
     <text x="108" y="320" class="mono green">"Chrome DevTools Protocol, Playwright, MCP, Ollama, Three.js"</text>
 
-    <!-- 4. Recognition & Activity -->
-    <text x="28" y="352" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd"> cat achievements.log</tspan></text>
+    <!-- 4. Recognition & Availability -->
+    <text x="28" y="352" class="mono"><tspan class="prompt">&#10095;</tspan><tspan class="cmd-w"> cat achievements.log</tspan></text>
     <text x="45" y="374" class="mono cyan">[2025]</text>
     <text x="108" y="374" class="mono muted">First Runner-Up &#8212; LTIMindtree Ideathon Contest</text>
     <text x="45" y="394" class="mono indigo">[PROG]</text>
@@ -171,14 +243,40 @@
     <text x="45" y="414" class="mono green">[OPEN]</text>
     <text x="108" y="414" class="mono muted">Available for full-stack &amp; AI engineering collaborations</text>
 
-    <!-- 5. Animated typing prompt line with tracking cursor -->
+    <!-- 5. 10-line rotating animated typewriter prompt -->
     <text x="28" y="442" class="mono"><tspan class="prompt">&#10095;</tspan></text>
-    <g clip-path="url(#typeClip)">
-      <text x="45" y="442" class="mono cmd" textLength="332" lengthAdjust="spacing">Developing CursorPilot &#183; CLIO &#183; MCP tools</text>
+    <g class="tl tl-0" clip-path="url(#tc-0)">
+      <text x="45" y="442" class="mono cmd" fill="#e6edf3" textLength="319.8" lengthAdjust="spacing">Developing CursorPilot · CLIO · MCP tools</text>
+    </g>
+    <g class="tl tl-1" clip-path="url(#tc-1)">
+      <text x="45" y="442" class="mono cmd" fill="#e6edf3" textLength="335.4" lengthAdjust="spacing">Building autonomous AI &amp; browser automation</text>
+    </g>
+    <g class="tl tl-2" clip-path="url(#tc-2)">
+      <text x="45" y="442" class="mono cmd" fill="#e6edf3" textLength="319.8" lengthAdjust="spacing">Crafting full-stack SaaS &amp; dark-first UIs</text>
+    </g>
+    <g class="tl tl-3" clip-path="url(#tc-3)">
+      <text x="45" y="442" class="mono cmd" fill="#fbbf24" textLength="366.6" lengthAdjust="spacing">Working on a confidential project (undisclosed)</text>
+    </g>
+    <g class="tl tl-4" clip-path="url(#tc-4)">
+      <text x="45" y="442" class="mono cmd" fill="#e6edf3" textLength="351.0" lengthAdjust="spacing">Anime · Attack on Titan — story, grit &amp; scale</text>
+    </g>
+    <g class="tl tl-5" clip-path="url(#tc-5)">
+      <text x="45" y="442" class="mono cmd" fill="#93c5fd" textLength="374.4" lengthAdjust="spacing">Anime · Darling in the FranXX — sci-fi &amp; emotion</text>
+    </g>
+    <g class="tl tl-6" clip-path="url(#tc-6)">
+      <text x="45" y="442" class="mono cmd" fill="#a5d6ff" textLength="358.8" lengthAdjust="spacing">Anime · Your Name — time, visuals &amp; soundtrack</text>
+    </g>
+    <g class="tl tl-7" clip-path="url(#tc-7)">
+      <text x="45" y="442" class="mono cmd" fill="#c4b5fd" textLength="358.8" lengthAdjust="spacing">Anime · A Silent Voice — quiet &amp; unforgettable</text>
+    </g>
+    <g class="tl tl-8" clip-path="url(#tc-8)">
+      <text x="45" y="442" class="mono cmd" fill="#7dd3fc" textLength="312.0" lengthAdjust="spacing">Anime · Suzume — journey, wonder &amp; music</text>
+    </g>
+    <g class="tl tl-9" clip-path="url(#tc-9)">
+      <text x="45" y="442" class="mono cmd" fill="#7ee787" textLength="296.4" lengthAdjust="spacing">Open to AI &amp; full-stack collaborations</text>
     </g>
     <rect class="type-cursor" x="45" y="429" width="8" height="15" rx="1.5" fill="#38bdf8"/>
   </g>
 
-  <!-- Card border -->
   <rect x="1" y="1" width="818" height="462" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1"/>
 </svg>
