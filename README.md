@@ -20,6 +20,10 @@ Building local-first AI agents, autonomous browser tooling, and minimal, dark-fi
 | **[CLIO](https://github.com/subarnomondal/CLIO)**<br/>`Python` `Three.js` `Playwright` `MCP` | Local-first AI desktop assistant and 3D VTuber engine with FFT lip-sync, LLM-directed expressions, rolling 7-day memory with offline privacy mode, voice/text control, and Windows automation. |
 | **[ironforge-gym](https://github.com/subarnomondal/ironforge-gym)**<br/>`TypeScript` `Next.js` `Tailwind CSS` `Framer Motion` · [Live](https://ironforge-gym-eosin.vercel.app) | Responsive multi-page gym web app with dark aesthetics, smooth animations, class timetable, trainer profiles, membership plans, and a floating WhatsApp widget. |
 
+<p align="center">
+  <img src="assets/cursorpilot-grid.svg" alt="CursorPilot autonomous live DOM scan grid" width="100%" />
+</p>
+
 <img src="assets/divider.svg" alt="" width="100%" />
 
 ## Focus
