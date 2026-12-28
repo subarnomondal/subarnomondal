@@ -537,14 +537,110 @@ for ri, (rx1, ry1, rx2, ry2, rcol, dur, delay) in enumerate(ROAD_CARS):
 
 # Futuristic BIG, high-contrast 3D flying cars — ALL kept strictly ABOVE terrain level (y <= 204!)
 FLYING_CARS = [
-    ("bg", 850, 74,  -50, 108, 1.05, "#a5b4fc", "#818cf8", 9.6, -2.5),
-    ("bg", -50, 96,  850, 62,  0.96, "#38bdf8", "#f43f5e", 8.4, -5.0),
+    ("bg", 850, 112, -50, 138, 1.02, "#a5b4fc", "#818cf8", 9.6, -2.5),
+    ("bg", -50, 104, 850, 74,  0.94, "#38bdf8", "#f43f5e", 8.4, -5.0),
     ("fg", -50, 182, 850, 128, 1.48, "#38bdf8", "#38bdf8", 7.8, -2.8),
     ("fg", 850, 152, -50, 196, 1.38, "#fb7185", "#f43f5e", 8.6, -4.1),
-    ("fg", -50, 132, 850, 188, 1.24, "#34d399", "#34d399", 10.2, -6.2),
-    ("fg", 850, 102, -50, 148, 1.18, "#fbbf24", "#fbbf24", 9.2, -1.3),
+    ("fg", -50, 136, 850, 188, 1.24, "#34d399", "#34d399", 10.2, -6.2),
+    ("fg", 850, 118, -50, 162, 1.18, "#fbbf24", "#fbbf24", 9.2, -1.3),
 ]
 assert all(max(y1, y2) <= 204 for _, _, y1, _, y2, *_ in FLYING_CARS), "Flying car dipped below terrain!"
+
+# Dedicated cantilevered rooftop landing pad off the main CursorPilot tower + hero landing car!
+PAD_X, PAD_Y = 462, 84
+LAND_CYCLE = 16.0  # seconds (approach -> descend -> dock/park -> lift-off -> depart)
+LAND_CAR_Y = PAD_Y - 7.0  # rests snugly atop the H pad surface!
+LAND_HOVER_Y = PAD_Y - 16.0  # clears CursorPilot callout line cleanly!
+
+pad_svg = f"""      <g class="post-build">
+        <!-- Angled steel support trusses anchored directly into CursorPilot upper tower -->
+        <line x1="414" y1="88" x2="443" y2="{PAD_Y + 1}" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="414" y1="88" x2="443" y2="{PAD_Y + 1}" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.7"/>
+        <line x1="413" y1="103" x2="450" y2="{PAD_Y + 5}" stroke="#334155" stroke-width="2.0" stroke-linecap="round"/>
+        <line x1="415" y1="95" x2="442" y2="{PAD_Y + 3}" stroke="#1e293b" stroke-width="1.3"/>
+        <!-- Soft guidance beam rising from H pad during approach/lift-off -->
+        <polygon class="pad-beam" points="{PAD_X - 18},{PAD_Y} {PAD_X + 18},{PAD_Y} {PAD_X + 24},{PAD_Y - 34} {PAD_X - 24},{PAD_Y - 34}" fill="url(#beamCone)" opacity="0.28"/>
+        <!-- 3D cantilevered metallic deck rim & top surface -->
+        <ellipse cx="{PAD_X}" cy="{PAD_Y + 4}" rx="23" ry="8.5" fill="#132032" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="0.9"/>
+        <ellipse cx="{PAD_X}" cy="{PAD_Y}" rx="23" ry="8.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.15" filter="url(#softGlow)"/>
+        <ellipse cx="{PAD_X}" cy="{PAD_Y}" rx="17" ry="6.0" fill="none" stroke="#7dd3fc" stroke-width="0.75" stroke-dasharray="4 3" stroke-opacity="0.78"/>
+        <!-- Crisp glowing H landing mark -->
+        <path d="M{PAD_X - 6},{PAD_Y - 3} L{PAD_X - 6},{PAD_Y + 3} M{PAD_X + 6},{PAD_Y - 3} L{PAD_X + 6},{PAD_Y + 3} M{PAD_X - 6},{PAD_Y} L{PAD_X + 6},{PAD_Y}" stroke="#e0f2fe" stroke-width="1.5" stroke-linecap="round" opacity="0.92"/>
+        <!-- 4 pulsing perimeter landing strobes -->
+        <circle class="pad-strobe" cx="{PAD_X - 21}" cy="{PAD_Y}" r="1.4" fill="#fbbf24" filter="url(#softGlow)"/>
+        <circle class="pad-strobe" cx="{PAD_X + 21}" cy="{PAD_Y}" r="1.4" fill="#fbbf24" filter="url(#softGlow)"/>
+        <circle class="pad-strobe" cx="{PAD_X}" cy="{PAD_Y - 7.5}" r="1.3" fill="#38bdf8" filter="url(#softGlow)"/>
+        <circle class="pad-strobe" cx="{PAD_X}" cy="{PAD_Y + 7.5}" r="1.3" fill="#38bdf8" filter="url(#softGlow)"/>
+      </g>"""
+
+lander_svg = f"""      <g class="post-build">
+        <g class="lander">
+          <g transform="scale(-1.12, 1.12)">
+            <!-- Luminous twin exhaust trails (fade out cleanly while docked) -->
+            <rect class="lander-trail" x="-72" y="1.0" width="59" height="2.3" rx="1.15" fill="url(#tr-lander)"/>
+            <rect class="lander-trail" x="-54" y="-1.8" width="42" height="1.4" rx="0.7" fill="url(#tr-lander)" opacity="0.82"/>
+            <!-- Soft cyan downward VTOL hover thruster glow -->
+            <ellipse class="lander-glow" cx="0" cy="7.2" rx="13.5" ry="2.6" fill="#38bdf8" opacity="0.45"/>
+            <!-- Headlight cone -->
+            <polygon class="lander-trail" points="15,1.2 44,-4.0 44,6.4" fill="url(#hlBeam-lander)" opacity="0.62"/>
+            <!-- Sculpted bright metallic 3D chassis -->
+            <polygon points="-14.5,1.2 -11.2,-2.5 3.2,-4.0 15,0.2 16.2,3.4 -13.4,4.5" fill="#1e293b" stroke="#38bdf8" stroke-width="0.95" stroke-linejoin="round"/>
+            <polygon points="-12.2,-0.2 -9,-2.9 4.2,-4.4 14.8,0.2 6.2,1.6 -12.2,1.6" fill="#526f94"/>
+            <line x1="-8.5" y1="-2.9" x2="3.8" y2="-4.2" stroke="#f8fafc" stroke-width="0.8" stroke-opacity="0.9"/>
+            <polygon points="-11,1.6 7.5,1.4 10.5,3.3 -12.5,3.9" fill="#2b3d54" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="0.5"/>
+            <!-- Panoramic glowing canopy -->
+            <polygon points="-6.2,-1.6 1,-4.2 7.8,-2.2 2.8,-0.4" fill="#38bdf8" fill-opacity="0.95"/>
+            <line x1="-3.5" y1="-2.3" x2="4.0" y2="-3.1" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.95"/>
+            <!-- Front headlight & twin rear thrusters -->
+            <circle cx="15.4" cy="1.3" r="1.6" fill="#ffffff" filter="url(#softGlow)"/>
+            <circle cx="-13.8" cy="2.1" r="1.9" fill="#38bdf8" filter="url(#softGlow)"/>
+            <circle cx="-13.0" cy="-1.2" r="1.3" fill="#7dd3fc" opacity="0.95"/>
+          </g>
+        </g>
+      </g>"""
+
+lander_css = f"""
+        .lander {{ transform: translate({PAD_X}px, {LAND_CAR_Y:.1f}px); animation: landSeq {LAND_CYCLE}s linear infinite; }}
+        .lander-trail {{ animation: trailFade {LAND_CYCLE}s linear infinite; }}
+        .lander-glow {{ animation: vtolGlow {LAND_CYCLE}s ease-in-out infinite; }}
+        .pad-beam {{ animation: padBeam {LAND_CYCLE}s ease-in-out infinite; }}
+        .pad-strobe {{ animation: strobeBlink 1.3s ease-in-out infinite; }}
+"""
+lander_kf = f"""
+      @keyframes landSeq {{
+        0% {{ transform: translate(860px, 78px); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }}
+        3% {{ opacity: 1; }}
+        22% {{ transform: translate({PAD_X}px, {LAND_HOVER_Y:.1f}px); opacity: 1; animation-timing-function: ease-in-out; }}
+        32%, 62% {{ transform: translate({PAD_X}px, {LAND_CAR_Y:.1f}px); opacity: 1; animation-timing-function: ease-in-out; }}
+        72% {{ transform: translate({PAD_X}px, {LAND_HOVER_Y:.1f}px); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 1, 1); }}
+        93% {{ transform: translate(-60px, 82px); opacity: 1; }}
+        96%, 100% {{ transform: translate(-60px, 82px); opacity: 0; }}
+      }}
+      @keyframes trailFade {{
+        0%, 24% {{ opacity: 0.92; }}
+        32%, 62% {{ opacity: 0; }}
+        70%, 95% {{ opacity: 0.95; }}
+        96%, 100% {{ opacity: 0; }}
+      }}
+      @keyframes vtolGlow {{
+        0%, 21% {{ opacity: 0.35; }}
+        26%, 32% {{ opacity: 0.85; }}
+        47% {{ opacity: 0.25; }}
+        62%, 72% {{ opacity: 0.88; }}
+        80%, 100% {{ opacity: 0.35; }}
+      }}
+      @keyframes padBeam {{
+        0%, 16% {{ opacity: 0.08; }}
+        24%, 34% {{ opacity: 0.52; }}
+        42%, 58% {{ opacity: 0.14; }}
+        64%, 74% {{ opacity: 0.48; }}
+        82%, 100% {{ opacity: 0.08; }}
+      }}
+      @keyframes strobeBlink {{
+        0%, 100% {{ opacity: 0.35; }}
+        50% {{ opacity: 1; }}
+      }}
+"""
 
 bg_cars_svg = []
 fg_cars_svg = []
@@ -681,6 +777,15 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="tr-lander" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#7dd3fc" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hlBeam-lander" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
 {chr(10).join(car_defs)}
     <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="2.1" result="b"/>
@@ -747,6 +852,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         {chr(10).join("        " + line for line in car_css)}
         {chr(10).join("        " + line for line in rcar_css)}
         {chr(10).join("        " + line for line in fly_css)}
+{lander_css}
         {chr(10).join("        " + line for line in ped_css)}
         .bob-0 {{ animation: walkBob 0.48s ease-in-out infinite; }}
         .bob-1 {{ animation: walkBob 0.56s ease-in-out -0.2s infinite; }}
@@ -827,6 +933,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         0%, 100% {{ transform: translateY(0px); }}
         50% {{ transform: translateY(-1.2px); }}
       }}
+{lander_kf}
     </style>
   </defs>
 
@@ -876,6 +983,12 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 
       <!-- Depth-sorted self-constructing 3D towers -->
 {chr(10).join(bld_svg)}
+
+      <!-- Cantilevered sky landing pad attached to CursorPilot main tower -->
+{pad_svg}
+
+      <!-- Hero flying car landing, parking & lifting off from main tower pad -->
+{lander_svg}
 
       <!-- Elevated glowing skybridges -->
 {chr(10).join(bridge_svg)}
