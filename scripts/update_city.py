@@ -354,66 +354,64 @@ for idx, (gx, gy, h, accent, kind, fp, dist) in enumerate(buildings):
     )
     bld_css.append(f".b-{idx} {{ transform-origin: {bcx:.1f}px {bcy:.1f}px; animation: rise-{idx} {CYCLE}s linear forwards; }}")
 
-    bld_svg.append(f'        <g class="b-{idx}">')
-    bld_svg.extend(prism(gx, gy, hw, 0.0, h, top_c, left_c, right_c, edge_c, accent, draw_win=True, ribs=kind.startswith("hero_")))
+    b_lines = [f'        <g class="b-{idx}">']
+    b_lines.extend(prism(gx, gy, hw, 0.0, h, top_c, left_c, right_c, edge_c, accent, draw_win=True, ribs=kind.startswith("hero_")))
 
     top_z = h
     if kind == "hero_cursor":
         sh1, sh2 = 1.6, 1.3
-        bld_svg.extend(prism(gx, gy, hw * 0.68, h, h + sh1, shade(top_c, 1.24), shade(left_c, 1.16), shade(right_c, 1.16), edge_c, accent, ribs=True))
-        # Glowing glass skyband
+        b_lines.extend(prism(gx, gy, hw * 0.68, h, h + sh1, shade(top_c, 1.24), shade(left_c, 1.16), shade(right_c, 1.16), edge_c, accent, ribs=True))
         g0, g1, g2 = iso(gx - hw * 0.68, gy + hw * 0.68, h + 0.8), iso(gx + hw * 0.68, gy + hw * 0.68, h + 0.8), iso(gx + hw * 0.68, gy - hw * 0.68, h + 0.8)
-        bld_svg.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="#38bdf8" stroke-width="1.6" filter="url(#softGlow)"/>')
-        bld_svg.extend(prism(gx, gy, hw * 0.36, h + sh1, h + sh1 + sh2, shade(top_c, 1.38), shade(left_c, 1.25), shade(right_c, 1.25), edge_c, accent, ribs=True))
+        b_lines.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="#38bdf8" stroke-width="1.6" filter="url(#softGlow)"/>')
+        b_lines.extend(prism(gx, gy, hw * 0.36, h + sh1, h + sh1 + sh2, shade(top_c, 1.38), shade(left_c, 1.25), shade(right_c, 1.25), edge_c, accent, ribs=True))
         top_z = h + sh1 + sh2
-        # Twin slender spires
         a0, a1 = iso(gx, gy, top_z), iso(gx, gy, top_z + 3.0)
-        bld_svg.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="#38bdf8" stroke-width="1.2"/>')
-        bld_svg.append(f'          <circle class="bcn bcn-0" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.5" fill="none" stroke="#38bdf8" stroke-width="1.3"/>')
-        bld_svg.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.3" fill="#38bdf8" filter="url(#softGlow)"/>')
+        b_lines.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="#38bdf8" stroke-width="1.2"/>')
+        b_lines.append(f'          <circle class="bcn bcn-0" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.5" fill="none" stroke="#38bdf8" stroke-width="1.3"/>')
+        b_lines.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.3" fill="#38bdf8" filter="url(#softGlow)"/>')
         hero_anchors["CursorPilot"] = a1
         assert a1[1] > 42, f"CursorPilot spire too high: {a1[1]}"
     elif kind == "hero_clio":
         sh1, sh2 = 1.3, 0.9
-        bld_svg.extend(prism(gx, gy, hw * 0.72, h, h + sh1, shade(top_c, 1.22), shade(left_c, 1.16), shade(right_c, 1.16), edge_c, accent, ribs=True))
-        bld_svg.extend(prism(gx, gy, hw * 0.45, h + sh1, h + sh1 + sh2, shade(top_c, 1.34), shade(left_c, 1.25), shade(right_c, 1.25), edge_c, accent, ribs=True))
-        # Glowing horizontal LED band
+        b_lines.extend(prism(gx, gy, hw * 0.72, h, h + sh1, shade(top_c, 1.22), shade(left_c, 1.16), shade(right_c, 1.16), edge_c, accent, ribs=True))
+        b_lines.extend(prism(gx, gy, hw * 0.45, h + sh1, h + sh1 + sh2, shade(top_c, 1.34), shade(left_c, 1.25), shade(right_c, 1.25), edge_c, accent, ribs=True))
         g0, g1, g2 = iso(gx - hw, gy + hw, h * 0.72), iso(gx + hw, gy + hw, h * 0.72), iso(gx + hw, gy - hw, h * 0.72)
-        bld_svg.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="#818cf8" stroke-width="1.4" filter="url(#softGlow)"/>')
+        b_lines.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="#818cf8" stroke-width="1.4" filter="url(#softGlow)"/>')
         top_z = h + sh1 + sh2
         a0, a1 = iso(gx, gy, top_z), iso(gx, gy, top_z + 2.2)
-        bld_svg.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="#818cf8" stroke-width="1.1"/>')
-        bld_svg.append(f'          <circle class="bcn bcn-1" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.3" fill="none" stroke="#818cf8" stroke-width="1.2"/>')
-        bld_svg.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.1" fill="#818cf8" filter="url(#softGlow)"/>')
+        b_lines.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="#818cf8" stroke-width="1.1"/>')
+        b_lines.append(f'          <circle class="bcn bcn-1" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.3" fill="none" stroke="#818cf8" stroke-width="1.2"/>')
+        b_lines.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.1" fill="#818cf8" filter="url(#softGlow)"/>')
         hero_anchors["CLIO"] = a1
     elif kind == "hero_iron":
         sh = 0.85
-        bld_svg.extend(prism(gx, gy, hw * 0.86, h, h + sh, shade(top_c, 1.28), shade(left_c, 1.18), shade(right_c, 1.18), edge_c, accent, ribs=True))
+        b_lines.extend(prism(gx, gy, hw * 0.86, h, h + sh, shade(top_c, 1.28), shade(left_c, 1.18), shade(right_c, 1.18), edge_c, accent, ribs=True))
         g0, g1, g2 = iso(gx - hw * 0.86, gy + hw * 0.86, h + 0.42), iso(gx + hw * 0.86, gy + hw * 0.86, h + 0.42), iso(gx + hw * 0.86, gy - hw * 0.86, h + 0.42)
-        bld_svg.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="#34d399" stroke-width="1.5" filter="url(#softGlow)"/>')
+        b_lines.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="#34d399" stroke-width="1.5" filter="url(#softGlow)"/>')
         top_z = h + sh
         a0, a1 = iso(gx, gy, top_z), iso(gx, gy, top_z + 2.1)
-        bld_svg.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="#34d399" stroke-width="1.1"/>')
-        bld_svg.append(f'          <circle class="bcn bcn-2" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.3" fill="none" stroke="#34d399" stroke-width="1.2"/>')
-        bld_svg.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.1" fill="#34d399" filter="url(#softGlow)"/>')
+        b_lines.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="#34d399" stroke-width="1.1"/>')
+        b_lines.append(f'          <circle class="bcn bcn-2" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.3" fill="none" stroke="#34d399" stroke-width="1.2"/>')
+        b_lines.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.1" fill="#34d399" filter="url(#softGlow)"/>')
         hero_anchors["ironforge-gym"] = a1
     elif kind == "step":
         sh = 1.05
-        bld_svg.extend(prism(gx, gy, hw * 0.62, h, h + sh, shade(top_c, 1.2), shade(left_c, 1.12), shade(right_c, 1.12), edge_c, accent))
+        b_lines.extend(prism(gx, gy, hw * 0.62, h, h + sh, shade(top_c, 1.2), shade(left_c, 1.12), shade(right_c, 1.12), edge_c, accent))
         top_z = h + sh
     elif kind == "crown":
         sh = 0.68
-        bld_svg.extend(prism(gx, gy, hw * 0.82, h, h + sh, shade(top_c, 1.25), shade(left_c, 1.16), shade(right_c, 1.16), edge_c, accent))
+        b_lines.extend(prism(gx, gy, hw * 0.82, h, h + sh, shade(top_c, 1.25), shade(left_c, 1.16), shade(right_c, 1.16), edge_c, accent))
         g0, g1, g2 = iso(gx - hw * 0.82, gy + hw * 0.82, h + 0.34), iso(gx + hw * 0.82, gy + hw * 0.82, h + 0.34), iso(gx + hw * 0.82, gy - hw * 0.82, h + 0.34)
-        bld_svg.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="{accent}" stroke-width="1.15" stroke-opacity="0.88"/>')
+        b_lines.append(f'          <polyline points="{poly([g0, g1, g2])}" fill="none" stroke="{accent}" stroke-width="1.15" stroke-opacity="0.88"/>')
         top_z = h + sh
     if kind == "antenna" or (kind in ("step", "crown") and h > 8.0):
         a0, a1 = iso(gx, gy, top_z), iso(gx, gy, top_z + 1.55)
-        bld_svg.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="{accent}" stroke-width="0.9" stroke-opacity="0.75"/>')
-        bld_svg.append(f'          <circle class="bcn bcn-{idx % 4}" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.0" fill="none" stroke="{accent}" stroke-width="1.0"/>')
-        bld_svg.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="1.6" fill="{accent}" filter="url(#softGlow)"/>')
+        b_lines.append(f'          <line x1="{a0[0]:.1f}" y1="{a0[1]:.1f}" x2="{a1[0]:.1f}" y2="{a1[1]:.1f}" stroke="{accent}" stroke-width="0.9" stroke-opacity="0.75"/>')
+        b_lines.append(f'          <circle class="bcn bcn-{idx % 4}" cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="2.0" fill="none" stroke="{accent}" stroke-width="1.0"/>')
+        b_lines.append(f'          <circle cx="{a1[0]:.1f}" cy="{a1[1]:.1f}" r="1.6" fill="{accent}" filter="url(#softGlow)"/>')
 
-    bld_svg.append('        </g>')
+    b_lines.append('        </g>')
+    bld_svg.append((gx + gy + 0.4, b_lines))
 
 # Glowing elevated skybridges connecting neighboring core skyscrapers
 skybridges = [
@@ -455,10 +453,23 @@ for pos in (0.6, 2.1, 3.8, 5.4, 7.1, 8.7):
     lamps_svg.append(f'        <line x1="{lb[0]:.1f}" y1="{lb[1]:.1f}" x2="{lt[0]:.1f}" y2="{lt[1]:.1f}" stroke="#64748b" stroke-width="0.9"/>')
     lamps_svg.append(f'        <circle cx="{lt[0]:.1f}" cy="{lt[1]:.1f}" r="1.45" fill="{lcol}" filter="url(#softGlow)"/>')
 
-# 18 animated tiny futuristic pedestrians walking along visible front sidewalks & crosswalks!
+# Illuminated interior public plazas on open city lots (clearly visible between blocks!)
+plazas_svg = []
+for (px, py, pcol) in [
+    (8, 9, "#38bdf8"), (9, 8, "#818cf8"), (9, 9, "#34d399"),
+    (7, 7, "#38bdf8"), (2, 8, "#a5b4fc"), (1, 9, "#38bdf8"),
+    (0, 8, "#34d399"), (9, 1, "#fbbf24"), (8, 0, "#38bdf8"),
+]:
+    phw = 0.38
+    pp = [iso(px - phw, py - phw, 0.008), iso(px + phw, py - phw, 0.008),
+          iso(px + phw, py + phw, 0.008), iso(px - phw, py + phw, 0.008)]
+    pcx, pcy = iso(px, py, 0.012)
+    plazas_svg.append(f'      <polygon points="{poly(pp)}" fill="#162231" stroke="{pcol}" stroke-opacity="0.38" stroke-width="0.65"/>')
+    plazas_svg.append(f'      <ellipse cx="{pcx:.1f}" cy="{pcy:.1f}" rx="6.5" ry="3.2" fill="{pcol}" opacity="0.16"/>')
+
+# 18 outer promenade pedestrians + 20 interior city pedestrians (plazas & boulevards) = 38 total!
 ped_specs = [
-    # (x1, y1, x2, y2, coat_col, dur_s, delay_s)
-    # Front-left promenade (y = 9.88)
+    # --- Front-left promenade (y = 9.88) ---
     (0.1, 9.88, 3.2, 9.88, "#38bdf8", 8.5, -1.2),
     (4.6, 9.88, 1.4, 9.88, "#e2e8f0", 9.8, -4.1),
     (3.3, 9.92, 6.2, 9.92, "#a5b4fc", 8.2, -2.5),
@@ -467,7 +478,7 @@ ped_specs = [
     (9.4, 9.86, 6.8, 9.86, "#f472b6", 9.5, -5.2),
     (1.8, 9.92, 4.2, 9.92, "#cbd5e1", 7.8, -3.4),
     (5.2, 9.87, 8.4, 9.87, "#38bdf8", 10.2, -7.1),
-    # Front-right promenade (x = 9.88)
+    # --- Front-right promenade (x = 9.88) ---
     (9.88, 0.2, 9.88, 3.4, "#a5b4fc", 9.0, -1.8),
     (9.92, 4.5, 9.92, 1.1, "#38bdf8", 10.0, -5.4),
     (9.87, 3.2, 9.87, 6.3, "#6ee7b7", 8.6, -2.9),
@@ -476,16 +487,48 @@ ped_specs = [
     (9.92, 9.1, 9.92, 6.0, "#f472b6", 9.7, -4.8),
     (9.86, 1.5, 9.86, 4.1, "#7dd3fc", 8.0, -3.2),
     (9.90, 5.0, 9.90, 8.2, "#cbd5e1", 9.6, -7.6),
-    # Pedestrians crossing the visible front crosswalks!
+    # --- Outer crosswalks ---
     (2.5, 9.32, 2.5, 9.90, "#f8fafc", 4.6, -1.1),
     (9.32, 6.5, 9.90, 6.5, "#38bdf8", 4.8, -2.3),
 ]
+
+# Interior city pedestrians depth-sorted cleanly right between buildings!
+inner_ped_specs = [
+    # Front interior courtyards (8,9), (9,8), (9,9) — huge open foreground park!
+    (7.7, 9.0, 8.3, 9.0, "#38bdf8", 4.8, -0.6),
+    (8.2, 8.75, 7.8, 9.25, "#fbbf24", 5.2, -2.4),
+    (8.75, 8.1, 9.25, 7.85, "#a5b4fc", 5.0, -1.7),
+    (9.1, 7.7, 9.1, 8.3, "#f472b6", 4.6, -3.1),
+    (8.75, 9.15, 9.25, 8.75, "#6ee7b7", 5.4, -0.9),
+    (9.0, 8.65, 8.7, 9.2, "#f8fafc", 5.1, -2.8),
+    # Left interior plazas (2,8), (1,9), (0,8)
+    (1.75, 8.1, 2.25, 7.8, "#fbbf24", 5.3, -1.3),
+    (2.2, 8.25, 1.8, 7.75, "#38bdf8", 4.9, -3.4),
+    (0.75, 9.1, 1.3, 8.85, "#f472b6", 5.0, -2.0),
+    (1.25, 8.8, 0.85, 9.25, "#6ee7b7", 4.7, -0.5),
+    (0.0, 8.2, 0.35, 7.75, "#e2e8f0", 5.2, -1.9),
+    # Right interior plazas (9,1), (8,0)
+    (8.75, 1.2, 9.25, 0.85, "#fbbf24", 4.9, -1.1),
+    (9.15, 0.75, 8.8, 1.25, "#38bdf8", 5.4, -2.7),
+    (7.75, 0.0, 8.25, 0.3, "#a5b4fc", 5.1, -0.8),
+    # Mid-front plaza (7,7)
+    (6.8, 7.2, 7.25, 6.8, "#6ee7b7", 5.0, -1.6),
+    (7.25, 7.2, 6.8, 6.85, "#f8fafc", 4.6, -3.0),
+    # Interior boulevard sidewalks walking right between city blocks!
+    (6.30, 7.0, 6.30, 9.15, "#38bdf8", 6.8, -1.5),
+    (6.70, 9.10, 6.70, 7.0, "#f472b6", 7.2, -3.9),
+    (7.05, 6.30, 9.15, 6.30, "#fbbf24", 6.9, -2.2),
+    (9.10, 6.70, 7.05, 6.70, "#6ee7b7", 7.4, -4.6),
+]
+
 peds_svg = []
 ped_css = []
-for pi, (x1, y1, x2, y2, coat, dur, delay) in enumerate(ped_specs):
+inner_peds_depth = []
+
+def add_ped(pi, x1, y1, x2, y2, coat, dur, delay, inner=False):
     p1, p2 = iso(x1, y1, 0.015), iso(x2, y2, 0.015)
     mx, my = (p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2
-    peds_svg.append(
+    markup = (
         f'        <g class="ped ped-{pi}">\n'
         f'          <g class="bob bob-{pi % 3}">\n'
         f'            <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>\n'
@@ -501,6 +544,19 @@ for pi, (x1, y1, x2, y2, coat, dur, delay) in enumerate(ped_specs):
         f"100% {{ transform: translate({p1[0]:.1f}px, {p1[1]:.1f}px); }} }}"
     )
     ped_css.append(f".ped-{pi} {{ transform: translate({mx:.1f}px, {my:.1f}px); animation: walk-{pi} {dur * 2:.1f}s linear {delay}s infinite; }}")
+    if inner:
+        inner_peds_depth.append(((x1 + x2) / 2 + (y1 + y2) / 2, [f'        <g class="post-build">\n{markup}\n        </g>']))
+    else:
+        peds_svg.append(markup)
+
+for pi, spec in enumerate(ped_specs):
+    add_ped(pi, *spec, inner=False)
+for j, spec in enumerate(inner_ped_specs):
+    add_ped(len(ped_specs) + j, *spec, inner=True)
+
+# Merge buildings + interior pedestrians strictly back-to-front!
+scene_items = sorted(bld_svg + inner_peds_depth, key=lambda item: item[0])
+scene_svg = [line for _, lines in scene_items for line in lines]
 
 # Real visible miniature cars clamped strictly inside the front asphalt ring roads
 ROAD_CARS = [
@@ -962,6 +1018,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 {chr(10).join(road_svg)}
 {chr(10).join(xwalk_svg)}
 {chr(10).join(sidewalk_svg)}
+{chr(10).join(plazas_svg)}
 
       <!-- Central blueprint diamond + building foundation plots -->
       <polygon class="bp" points="{poly(bp_ring)}" fill="none" stroke="#38bdf8" stroke-width="1.0" stroke-dasharray="4 4"/>
@@ -972,8 +1029,8 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 {chr(10).join(traffic_svg)}
       </g>
 
-      <!-- Depth-sorted self-constructing 3D towers -->
-{chr(10).join(bld_svg)}
+      <!-- Depth-sorted self-constructing 3D towers & interior city pedestrians -->
+{chr(10).join(scene_svg)}
 
       <!-- Cantilevered sky landing pad attached to CursorPilot main tower -->
 {pad_svg}
