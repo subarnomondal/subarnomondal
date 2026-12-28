@@ -29,7 +29,7 @@ UNIT_H = 8.4
 
 GRID_N = 10  # 10x10 district (0..9)
 MID = (GRID_N - 1) / 2.0  # 4.5
-CYCLE = 150.0  # seconds — 120s (2 min) completed skyline hold + smooth build & retract
+CYCLE = 12.0  # seconds — one-shot build sequence; stays online permanently (forwards)
 
 def iso(x, y, z=0.0):
     dx = (x - MID) * TILE_X
@@ -340,25 +340,19 @@ for idx, (gx, gy, h, accent, kind, fp, dist) in enumerate(buildings):
     # Exact base anchor for mathematically pure vertical isometric extrusion (scaleY around z=0!)
     bcx, bcy = iso(gx, gy, 0.0)
     ring = min(5, int(dist / 0.95))
-    t_start = 2.00 + ring * 0.50      # 2.00%..4.50% (3.0s..6.75s)
-    t_over = t_start + 2.50           # 4.50%..7.00% (3.75s smooth rise)
-    t_lock = t_start + 3.40           # 5.40%..7.90% (locked before Phase 03 at 8.00%!)
-
-    # Smooth retract strictly ordered smallest-first -> tallest hero spires LAST (< 98.5%!)
-    retract_rank = max(0.0, min(1.0, (12.8 - h) / 12.1))  # 1.0 = smallest, 0.0 = tallest
-    t_drop = 90.00 + (1.0 - retract_rank) * 3.80          # smallest: 90.00%, tallest: 93.80%
-    t_gone = t_drop + 4.20                                # smallest: 94.20%, tallest: 98.00% (6.3s retract!)
-    assert t_gone <= 98.2, f"Retract overflows 100%: {t_gone}"
+    t_start = 14.0 + ring * 6.0       # 14%..44% (1.7s..5.3s — core rises first)
+    t_over = t_start + 28.0           # 42%..72% (3.36s smooth rise)
+    t_lock = t_start + 38.0           # 52%..82% (all 84 towers locked permanently before 85%!)
+    assert t_lock <= 85.0, f"Tower lock too late: {t_lock}"
 
     bld_css.append(
         f"@keyframes rise-{idx} {{ "
-        f"0%, {t_start:.2f}% {{ transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }} "
-        f"{t_start + 0.35:.2f}% {{ opacity: 1; }} "
-        f"{t_over:.2f}% {{ transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; }} "
-        f"{t_lock:.2f}%, {t_drop:.2f}% {{ transform: scaleY(1); opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }} "
-        f"{t_gone:.2f}%, 100% {{ transform: scaleY(0); opacity: 0; }} }}"
+        f"0%, {t_start:.1f}% {{ transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }} "
+        f"{t_start + 3.0:.1f}% {{ opacity: 1; }} "
+        f"{t_over:.1f}% {{ transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; }} "
+        f"{t_lock:.1f}%, 100% {{ transform: scaleY(1); opacity: 1; }} }}"
     )
-    bld_css.append(f".b-{idx} {{ transform-origin: {bcx:.1f}px {bcy:.1f}px; animation: rise-{idx} {CYCLE}s linear infinite; }}")
+    bld_css.append(f".b-{idx} {{ transform-origin: {bcx:.1f}px {bcy:.1f}px; animation: rise-{idx} {CYCLE}s linear forwards; }}")
 
     bld_svg.append(f'        <g class="b-{idx}">')
     bld_svg.extend(prism(gx, gy, hw, 0.0, h, top_c, left_c, right_c, edge_c, accent, draw_win=True, ribs=kind.startswith("hero_")))
@@ -833,8 +827,8 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         .city-float {{ animation: floatCity 6.8s ease-in-out infinite; }}
         .shadow-float {{ animation: floatShadow 6.8s ease-in-out infinite; transform-origin: 410px 358px; }}
         .rail-beam {{ animation: railSweep 4.6s linear infinite; }}
-        .bp {{ animation: bpPulse {CYCLE}s ease-in-out infinite; }}
-        .post-build {{ animation: postBuild {CYCLE}s ease-in-out infinite; }}
+        .bp {{ animation: bpPulse {CYCLE}s ease-in-out forwards; }}
+        .post-build {{ animation: postBuild {CYCLE}s ease-in-out forwards; }}
         .win-0 {{ animation: winBlink 3.6s ease-in-out infinite; }}
         .win-1 {{ animation: winBlink 5.0s ease-in-out -1.3s infinite; }}
         .win-2 {{ animation: winBlink 4.2s ease-in-out -2.4s infinite; }}
@@ -848,11 +842,11 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         .star-2 {{ animation: twinkle 5.3s ease-in-out -2.4s infinite; }}
         .star-3 {{ animation: twinkle 4.0s ease-in-out -3.1s infinite; }}
         .live-dot {{ animation: dotPulse 1.8s ease-in-out infinite; }}
-        .ph-1 {{ animation: phase1 {CYCLE}s linear infinite; }}
-        .ph-2 {{ animation: phase2 {CYCLE}s linear infinite; }}
-        .ph-3 {{ animation: phase3 {CYCLE}s linear infinite; }}
-        .ph-4 {{ animation: phase4 {CYCLE}s linear infinite; }}
-        .prog-bar {{ animation: progSweep {CYCLE}s linear infinite; transform-origin: 24px {H - 13}px; }}
+        .ph-1 {{ animation: phase1 {CYCLE}s linear forwards; }}
+        .ph-2 {{ animation: phase2 {CYCLE}s linear forwards; }}
+        .ph-3 {{ animation: phase3 {CYCLE}s linear forwards; }}
+        .ph-4 {{ animation: phase4 {CYCLE}s linear forwards; }}
+        .prog-bar {{ animation: progSweep {CYCLE}s linear forwards; transform-origin: 24px {H - 13}px; }}
         {chr(10).join("        " + line for line in car_css)}
         {chr(10).join("        " + line for line in rcar_css)}
         {chr(10).join("        " + line for line in fly_css)}
@@ -877,41 +871,34 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         to {{ transform: translateX({W}px); }}
       }}
       @keyframes bpPulse {{
-        0%, 1.90% {{ opacity: 0.95; }}
-        8.00%, 91.00% {{ opacity: 0.16; }}
-        98.00%, 100% {{ opacity: 0.95; }}
+        0%, 14% {{ opacity: 0.95; }}
+        76%, 100% {{ opacity: 0.16; }}
       }}
       @keyframes postBuild {{
-        0%, 7.50% {{ opacity: 0; }}
-        9.60%, 89.50% {{ opacity: 1; }}
-        91.20%, 100% {{ opacity: 0; }}
+        0%, 68% {{ opacity: 0; }}
+        92%, 100% {{ opacity: 1; }}
       }}
       @keyframes phase1 {{
-        0%, 1.80% {{ opacity: 1; }}
-        2.20%, 97.80% {{ opacity: 0; }}
-        98.20%, 100% {{ opacity: 1; }}
+        0%, 13% {{ opacity: 1; }}
+        16%, 100% {{ opacity: 0; }}
       }}
       @keyframes phase2 {{
-        0%, 1.80% {{ opacity: 0; }}
-        2.20%, 7.80% {{ opacity: 1; }}
-        8.20%, 100% {{ opacity: 0; }}
+        0%, 13% {{ opacity: 0; }}
+        16%, 73% {{ opacity: 1; }}
+        76%, 100% {{ opacity: 0; }}
       }}
       @keyframes phase3 {{
-        0%, 7.80% {{ opacity: 0; }}
-        8.20%, 9.80% {{ opacity: 1; }}
-        10.20%, 89.80% {{ opacity: 0; }}
-        90.20%, 97.80% {{ opacity: 1; }}
-        98.20%, 100% {{ opacity: 0; }}
+        0%, 73% {{ opacity: 0; }}
+        76%, 93% {{ opacity: 1; }}
+        96%, 100% {{ opacity: 0; }}
       }}
       @keyframes phase4 {{
-        0%, 9.80% {{ opacity: 0; }}
-        10.20%, 89.80% {{ opacity: 1; }}
-        90.20%, 100% {{ opacity: 0; }}
+        0%, 93% {{ opacity: 0; }}
+        96%, 100% {{ opacity: 1; }}
       }}
       @keyframes progSweep {{
         0% {{ transform: scaleX(0); opacity: 0.9; }}
-        10.00%, 90.00% {{ transform: scaleX(1); opacity: 0.85; }}
-        98.00%, 100% {{ transform: scaleX(0); opacity: 0.4; }}
+        96%, 100% {{ transform: scaleX(1); opacity: 0.85; }}
       }}
       @keyframes winBlink {{
         0%, 100% {{ opacity: 0.56; }}
