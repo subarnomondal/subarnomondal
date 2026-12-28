@@ -260,46 +260,50 @@ def prism(cx_g, cy_g, hw, z0, z1, top_c, left_c, right_c, edge_c, accent=None, d
     ]
     if draw_win and (z1 - z0) >= 0.65:
         dz = z1 - z0
-        floors = max(1, int(dz * 1.15))
+        floors = max(1, int(dz * 1.3))
         cols = 3 if hw >= 0.31 else 2
         is_muted = (accent == "#64748b")
         left_count = 0
         right_count = 0
         for fl in range(floors):
-            zf0 = z0 + min(0.28, dz * 0.22) + (fl / max(1, floors)) * max(0.18, dz - 0.50)
-            zf1 = zf0 + min(0.28, max(0.16, dz - 0.42) / max(1, floors) * 0.58)
-            if zf1 >= z1 - 0.10:
+            if floors == 1:
+                zf0 = z0 + dz * 0.28
+                zf1 = min(z1 - 0.14, zf0 + max(0.28, dz * 0.42))
+            else:
+                zf0 = z0 + 0.22 + (fl / floors) * (dz - 0.42)
+                zf1 = min(z1 - 0.12, zf0 + max(0.24, (dz - 0.42) / floors * 0.62))
+            if zf1 <= zf0 + 0.08:
                 continue
             for wc in range(cols):
-                force_l = (fl == floors - 1 and wc == 0 and left_count == 0)
-                if not force_l and rng.random() < (0.50 if is_muted else 0.42):
+                force_l = (left_count == 0 and fl == floors - 1 and wc == 0)
+                if not force_l and rng.random() < (0.36 if is_muted else 0.34):
                     continue
-                u0 = x0 + 0.10 + (wc / cols) * (2 * hw - 0.18)
-                u1 = u0 + (2 * hw - 0.22) / cols * 0.60
+                u0 = x0 + 0.09 + (wc / cols) * (2 * hw - 0.16)
+                u1 = u0 + (2 * hw - 0.20) / cols * 0.66
                 wp = [iso(u0, y1, zf1), iso(u1, y1, zf1), iso(u1, y1, zf0), iso(u0, y1, zf0)]
-                wcls = f"win win-{rng.randint(0, 3)}" if rng.random() < 0.5 else "win-s"
+                wcls = f"win win-{rng.randint(0, 3)}" if rng.random() < 0.45 else "win-s"
                 if is_muted:
-                    wcol = rng.choice(["#7dd3fc", "#fde68a", "#c7d2fe"])
-                    wop = rng.uniform(0.32, 0.62)
+                    wcol = rng.choice(["#fbbf24", "#fde68a", "#7dd3fc", "#a5b4fc"])
+                    wop = rng.uniform(0.68, 0.96)
                 else:
                     wcol = accent if (accent and rng.random() < 0.72) else "#7dd3fc"
-                    wop = rng.uniform(0.42, 0.90)
+                    wop = rng.uniform(0.62, 0.98)
                 parts.append(f'          <polygon class="{wcls}" points="{poly(wp)}" fill="{wcol}" opacity="{wop:.2f}"/>')
                 left_count += 1
             for wc in range(cols):
-                force_r = (fl == floors - 1 and wc == cols - 1 and right_count == 0)
-                if not force_r and rng.random() < (0.45 if is_muted else 0.36):
+                force_r = (right_count == 0 and fl == floors - 1 and wc == cols - 1)
+                if not force_r and rng.random() < (0.32 if is_muted else 0.30):
                     continue
-                v0 = y0 + 0.10 + (wc / cols) * (2 * hw - 0.18)
-                v1 = v0 + (2 * hw - 0.22) / cols * 0.60
+                v0 = y0 + 0.09 + (wc / cols) * (2 * hw - 0.16)
+                v1 = v0 + (2 * hw - 0.20) / cols * 0.66
                 wp = [iso(x1, v0, zf1), iso(x1, v1, zf1), iso(x1, v1, zf0), iso(x1, v0, zf0)]
-                wcls = f"win win-{rng.randint(0, 3)}" if rng.random() < 0.5 else "win-s"
+                wcls = f"win win-{rng.randint(0, 3)}" if rng.random() < 0.45 else "win-s"
                 if is_muted:
-                    wcol = rng.choice(["#93c5fd", "#fde68a", "#e0e7ff"])
-                    wop = rng.uniform(0.38, 0.68)
+                    wcol = rng.choice(["#fbbf24", "#fde68a", "#93c5fd", "#c7d2fe"])
+                    wop = rng.uniform(0.72, 1.00)
                 else:
                     wcol = accent if (accent and rng.random() < 0.72) else "#e0e7ff"
-                    wop = rng.uniform(0.48, 0.95)
+                    wop = rng.uniform(0.68, 1.00)
                 parts.append(f'          <polygon class="{wcls}" points="{poly(wp)}" fill="{wcol}" opacity="{wop:.2f}"/>')
                 right_count += 1
     if ribs and accent:
@@ -310,8 +314,8 @@ def prism(cx_g, cy_g, hw, z0, z1, top_c, left_c, right_c, edge_c, accent=None, d
     if accent and accent != "#64748b" and (z1 - z0) >= 1.8:
         parts.append(f'          <polyline points="{poly([t3, t2, t1])}" fill="none" stroke="{accent}" stroke-width="0.85" stroke-opacity="0.72"/>')
     elif draw_win:
-        rim_col = accent if (accent and accent != "#64748b") else "#64748b"
-        parts.append(f'          <polyline points="{poly([t3, t2, t1])}" fill="none" stroke="{rim_col}" stroke-width="0.65" stroke-opacity="0.52"/>')
+        rim_col = accent if (accent and accent != "#64748b") else "#60a5fa"
+        parts.append(f'          <polyline points="{poly([t3, t2, t1])}" fill="none" stroke="{rim_col}" stroke-width="0.7" stroke-opacity="0.48"/>')
     return parts
 
 footprints_svg = []
@@ -322,7 +326,7 @@ hero_anchors = {}
 # Assign 5 radial construction rings for clean, dramatic center-outward build-from-scratch wave!
 for idx, (gx, gy, h, accent, kind, fp, dist) in enumerate(buildings):
     hw = fp / 2.0
-    top_c = "#1e2e40" if accent == "#38bdf8" else ("#252442" if accent == "#818cf8" else ("#16312a" if accent == "#34d399" else "#1b222c"))
+    top_c = "#1e2e40" if accent == "#38bdf8" else ("#252442" if accent == "#818cf8" else ("#16312a" if accent == "#34d399" else "#202b3a"))
     left_c = shade(top_c, 0.56)
     right_c = shade(top_c, 0.80)
     edge_c = "#080c12"
@@ -910,8 +914,8 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         98.00%, 100% {{ transform: scaleX(0); opacity: 0.4; }}
       }}
       @keyframes winBlink {{
-        0%, 100% {{ opacity: 0.25; }}
-        45%, 65% {{ opacity: 0.95; }}
+        0%, 100% {{ opacity: 0.56; }}
+        45%, 65% {{ opacity: 1; }}
       }}
       @keyframes beaconPulse {{
         0% {{ transform: scale(1); opacity: 0.9; }}
