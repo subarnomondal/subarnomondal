@@ -258,39 +258,60 @@ def prism(cx_g, cy_g, hw, z0, z1, top_c, left_c, right_c, edge_c, accent=None, d
         f'          <polygon points="{poly([t3, t2, b2, b3])}" fill="{left_c}" stroke="{edge_c}" stroke-width="0.45" stroke-linejoin="round"/>',
         f'          <polygon points="{poly([t1, t2, b2, b1])}" fill="{right_c}" stroke="{edge_c}" stroke-width="0.45" stroke-linejoin="round"/>',
     ]
-    if draw_win and (z1 - z0) >= 1.7:
-        floors = max(1, int((z1 - z0) * 1.1))
+    if draw_win and (z1 - z0) >= 0.65:
+        dz = z1 - z0
+        floors = max(1, int(dz * 1.15))
         cols = 3 if hw >= 0.31 else 2
+        is_muted = (accent == "#64748b")
+        left_count = 0
+        right_count = 0
         for fl in range(floors):
-            zf0 = z0 + 0.32 + (fl / max(1, floors)) * (z1 - z0 - 0.62)
-            zf1 = zf0 + min(0.30, (z1 - z0 - 0.62) / max(1, floors) * 0.56)
-            if zf1 >= z1 - 0.14:
+            zf0 = z0 + min(0.28, dz * 0.22) + (fl / max(1, floors)) * max(0.18, dz - 0.50)
+            zf1 = zf0 + min(0.28, max(0.16, dz - 0.42) / max(1, floors) * 0.58)
+            if zf1 >= z1 - 0.10:
                 continue
             for wc in range(cols):
-                if rng.random() < 0.48:
+                force_l = (fl == floors - 1 and wc == 0 and left_count == 0)
+                if not force_l and rng.random() < (0.50 if is_muted else 0.42):
                     continue
                 u0 = x0 + 0.10 + (wc / cols) * (2 * hw - 0.18)
                 u1 = u0 + (2 * hw - 0.22) / cols * 0.60
                 wp = [iso(u0, y1, zf1), iso(u1, y1, zf1), iso(u1, y1, zf0), iso(u0, y1, zf0)]
                 wcls = f"win win-{rng.randint(0, 3)}" if rng.random() < 0.5 else "win-s"
-                wcol = accent if (accent and accent != "#64748b" and rng.random() < 0.72) else "#7dd3fc"
-                parts.append(f'          <polygon class="{wcls}" points="{poly(wp)}" fill="{wcol}" opacity="{rng.uniform(0.35, 0.88):.2f}"/>')
+                if is_muted:
+                    wcol = rng.choice(["#7dd3fc", "#fde68a", "#c7d2fe"])
+                    wop = rng.uniform(0.32, 0.62)
+                else:
+                    wcol = accent if (accent and rng.random() < 0.72) else "#7dd3fc"
+                    wop = rng.uniform(0.42, 0.90)
+                parts.append(f'          <polygon class="{wcls}" points="{poly(wp)}" fill="{wcol}" opacity="{wop:.2f}"/>')
+                left_count += 1
             for wc in range(cols):
-                if rng.random() < 0.42:
+                force_r = (fl == floors - 1 and wc == cols - 1 and right_count == 0)
+                if not force_r and rng.random() < (0.45 if is_muted else 0.36):
                     continue
                 v0 = y0 + 0.10 + (wc / cols) * (2 * hw - 0.18)
                 v1 = v0 + (2 * hw - 0.22) / cols * 0.60
                 wp = [iso(x1, v0, zf1), iso(x1, v1, zf1), iso(x1, v1, zf0), iso(x1, v0, zf0)]
                 wcls = f"win win-{rng.randint(0, 3)}" if rng.random() < 0.5 else "win-s"
-                wcol = accent if (accent and accent != "#64748b" and rng.random() < 0.72) else "#e0e7ff"
-                parts.append(f'          <polygon class="{wcls}" points="{poly(wp)}" fill="{wcol}" opacity="{rng.uniform(0.42, 0.95):.2f}"/>')
+                if is_muted:
+                    wcol = rng.choice(["#93c5fd", "#fde68a", "#e0e7ff"])
+                    wop = rng.uniform(0.38, 0.68)
+                else:
+                    wcol = accent if (accent and rng.random() < 0.72) else "#e0e7ff"
+                    wop = rng.uniform(0.48, 0.95)
+                parts.append(f'          <polygon class="{wcls}" points="{poly(wp)}" fill="{wcol}" opacity="{wop:.2f}"/>')
+                right_count += 1
     if ribs and accent:
         # Vertical glowing architectural light ribs on hero corners
         p_mid_top, p_mid_bot = iso(x1, y1, z1), iso(x1, y1, z0)
         parts.append(f'          <line x1="{p_mid_top[0]:.1f}" y1="{p_mid_top[1]:.1f}" x2="{p_mid_bot[0]:.1f}" y2="{p_mid_bot[1]:.1f}" stroke="{accent}" stroke-width="1.15" stroke-opacity="0.82"/>')
     parts.append(f'          <polygon points="{poly([t0, t1, t2, t3])}" fill="{top_c}" stroke="{edge_c}" stroke-width="0.5" stroke-linejoin="round"/>')
-    if accent and accent != "#64748b" and (z1 - z0) >= 2.8:
+    if accent and accent != "#64748b" and (z1 - z0) >= 1.8:
         parts.append(f'          <polyline points="{poly([t3, t2, t1])}" fill="none" stroke="{accent}" stroke-width="0.85" stroke-opacity="0.72"/>')
+    elif draw_win:
+        rim_col = accent if (accent and accent != "#64748b") else "#64748b"
+        parts.append(f'          <polyline points="{poly([t3, t2, t1])}" fill="none" stroke="{rim_col}" stroke-width="0.65" stroke-opacity="0.52"/>')
     return parts
 
 footprints_svg = []
