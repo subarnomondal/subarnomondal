@@ -453,10 +453,9 @@ for pos in (0.6, 2.1, 3.8, 5.4, 7.1, 8.7):
     lamps_svg.append(f'        <line x1="{lb[0]:.1f}" y1="{lb[1]:.1f}" x2="{lt[0]:.1f}" y2="{lt[1]:.1f}" stroke="#64748b" stroke-width="0.9"/>')
     lamps_svg.append(f'        <circle cx="{lt[0]:.1f}" cy="{lt[1]:.1f}" r="1.45" fill="{lcol}" filter="url(#softGlow)"/>')
 
-# Illuminated interior public plazas on open city lots (clearly visible between blocks!)
+# Illuminated interior public plazas + front cyber-playground & pocket park!
 plazas_svg = []
 for (px, py, pcol) in [
-    (8, 9, "#38bdf8"), (9, 8, "#818cf8"), (9, 9, "#34d399"),
     (7, 7, "#38bdf8"), (2, 8, "#a5b4fc"), (1, 9, "#38bdf8"),
     (0, 8, "#34d399"), (9, 1, "#fbbf24"), (8, 0, "#38bdf8"),
 ]:
@@ -466,6 +465,79 @@ for (px, py, pcol) in [
     pcx, pcy = iso(px, py, 0.012)
     plazas_svg.append(f'      <polygon points="{poly(pp)}" fill="#162231" stroke="{pcol}" stroke-opacity="0.38" stroke-width="0.65"/>')
     plazas_svg.append(f'      <ellipse cx="{pcx:.1f}" cy="{pcy:.1f}" rx="6.5" ry="3.2" fill="{pcol}" opacity="0.16"/>')
+
+# Stylized miniature glowing trees in corner pocket plazas
+def iso_tree(tx, ty, crown_col="#10b981", hi_col="#6ee7b7"):
+    b, t = iso(tx, ty, 0.01), iso(tx, ty, 0.44)
+    c_top = iso(tx, ty, 0.62)
+    return (
+        f'      <ellipse cx="{b[0]:.1f}" cy="{b[1]:.1f}" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>\n'
+        f'      <line x1="{b[0]:.1f}" y1="{b[1]:.1f}" x2="{t[0]:.1f}" y2="{t[1]:.1f}" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>\n'
+        f'      <circle cx="{c_top[0]:.1f}" cy="{c_top[1]:.1f}" r="3.6" fill="{crown_col}" fill-opacity="0.92"/>\n'
+        f'      <circle cx="{c_top[0] - 1.0:.1f}" cy="{c_top[1] - 1.0:.1f}" r="1.5" fill="{hi_col}" fill-opacity="0.72"/>'
+    )
+
+for (tx, ty) in [(0.25, 7.75), (1.25, 9.2), (7.75, 0.2), (9.2, 1.25)]:
+    plazas_svg.append(iso_tree(tx, ty))
+
+# (8, 9) — Glowing Mini Futsal / Sports Playground Turf Court
+fhw = 0.42
+fp_turf = [iso(8 - fhw, 9 - fhw, 0.01), iso(8 + fhw, 9 - fhw, 0.01),
+           iso(8 + fhw, 9 + fhw, 0.01), iso(8 - fhw, 9 + fhw, 0.01)]
+plazas_svg.append(f'      <polygon points="{poly(fp_turf)}" fill="#0c3b2c" stroke="#34d399" stroke-width="0.9" stroke-opacity="0.9"/>')
+# Halfway line + center circle + twin miniature goal frames
+hl1, hl2 = iso(8, 9 - fhw, 0.014), iso(8, 9 + fhw, 0.014)
+fc = iso(8, 9, 0.014)
+plazas_svg.append(f'      <line x1="{hl1[0]:.1f}" y1="{hl1[1]:.1f}" x2="{hl2[0]:.1f}" y2="{hl2[1]:.1f}" stroke="#a7f3d0" stroke-width="0.65" stroke-opacity="0.8"/>')
+plazas_svg.append(f'      <ellipse cx="{fc[0]:.1f}" cy="{fc[1]:.1f}" rx="4.2" ry="2.1" fill="none" stroke="#a7f3d0" stroke-width="0.65" stroke-opacity="0.85"/>')
+for gx_end in (8 - fhw, 8 + fhw):
+    gl1, gl2 = iso(gx_end, 9 - 0.14, 0.015), iso(gx_end, 9 + 0.14, 0.015)
+    gt1, gt2 = iso(gx_end, 9 - 0.14, 0.24), iso(gx_end, 9 + 0.14, 0.24)
+    plazas_svg.append(f'      <polyline points="{poly([gl1, gt1, gt2, gl2])}" fill="none" stroke="#f8fafc" stroke-width="0.85" stroke-opacity="0.92"/>')
+# Animated glowing ball passing across the futsal court
+bp1, bp2 = iso(8 - 0.24, 9 + 0.06, 0.06), iso(8 + 0.24, 9 - 0.06, 0.06)
+plazas_svg.append(f'      <circle class="pg-ball" cx="{fc[0]:.1f}" cy="{fc[1]:.1f}" r="1.45" fill="#fef08a" filter="url(#softGlow)"/>')
+
+# (9, 8) — Glowing Mini Cyber Basketball Court + Hoop
+bhw = 0.42
+bp_court = [iso(9 - bhw, 8 - bhw, 0.01), iso(9 + bhw, 8 - bhw, 0.01),
+            iso(9 + bhw, 8 + bhw, 0.01), iso(9 - bhw, 8 + bhw, 0.01)]
+plazas_svg.append(f'      <polygon points="{poly(bp_court)}" fill="#142347" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.9"/>')
+bhl1, bhl2 = iso(9 - bhw, 8, 0.014), iso(9 + bhw, 8, 0.014)
+bc = iso(9, 8, 0.014)
+plazas_svg.append(f'      <line x1="{bhl1[0]:.1f}" y1="{bhl1[1]:.1f}" x2="{bhl2[0]:.1f}" y2="{bhl2[1]:.1f}" stroke="#fbbf24" stroke-width="0.65" stroke-opacity="0.85"/>')
+plazas_svg.append(f'      <ellipse cx="{bc[0]:.1f}" cy="{bc[1]:.1f}" rx="4.0" ry="2.0" fill="none" stroke="#7dd3fc" stroke-width="0.65" stroke-opacity="0.85"/>')
+# Miniature basketball hoop pole + glowing orange rim
+hp_b, hp_t = iso(9, 8 - bhw, 0.01), iso(9, 8 - bhw, 0.56)
+plazas_svg.append(f'      <line x1="{hp_b[0]:.1f}" y1="{hp_b[1]:.1f}" x2="{hp_t[0]:.1f}" y2="{hp_t[1]:.1f}" stroke="#94a3b8" stroke-width="0.9"/>')
+plazas_svg.append(f'      <rect x="{hp_t[0] - 2.6:.1f}" y="{hp_t[1] - 2.2:.1f}" width="5.2" height="3.2" rx="0.5" fill="#e2e8f0" stroke="#38bdf8" stroke-width="0.4"/>')
+plazas_svg.append(f'      <ellipse cx="{hp_t[0]:.1f}" cy="{hp_t[1] + 1.4:.1f}" rx="1.6" ry="0.7" fill="none" stroke="#fb923c" stroke-width="0.85"/>')
+
+# (9, 9) — Green Pocket Park with Glowing Cyan Fountain & Twin Trees
+ghw = 0.42
+gp_park = [iso(9 - ghw, 9 - ghw, 0.01), iso(9 + ghw, 9 - ghw, 0.01),
+           iso(9 + ghw, 9 + ghw, 0.01), iso(9 - ghw, 9 + ghw, 0.01)]
+pc9 = iso(9, 9, 0.02)
+plazas_svg.append(f'      <polygon points="{poly(gp_park)}" fill="#0e3326" stroke="#34d399" stroke-width="0.7" stroke-opacity="0.65"/>')
+plazas_svg.append(f'      <ellipse cx="{pc9[0]:.1f}" cy="{pc9[1]:.1f}" rx="5.0" ry="2.5" fill="#0ea5e9" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="0.8"/>')
+plazas_svg.append(f'      <ellipse class="fnt-ring" cx="{pc9[0]:.1f}" cy="{pc9[1]:.1f}" rx="2.6" ry="1.3" fill="none" stroke="#e0f2fe" stroke-width="0.8"/>')
+plazas_svg.append(iso_tree(8.72, 8.76))
+plazas_svg.append(iso_tree(9.26, 9.22, "#059669", "#a7f3d0"))
+
+pg_css = f"""
+        .pg-ball {{ transform: translate(0px, 0px); animation: ballPass 2.8s ease-in-out infinite; }}
+        .fnt-ring {{ transform-origin: {pc9[0]:.1f}px {pc9[1]:.1f}px; animation: fntPulse 2.2s ease-out infinite; }}
+"""
+pg_kf = f"""
+      @keyframes ballPass {{
+        0%, 100% {{ transform: translate({bp1[0] - fc[0]:.1f}px, {bp1[1] - fc[1]:.1f}px); }}
+        50% {{ transform: translate({bp2[0] - fc[0]:.1f}px, {bp2[1] - fc[1]:.1f}px); }}
+      }}
+      @keyframes fntPulse {{
+        0% {{ transform: scale(0.6); opacity: 0.95; }}
+        100% {{ transform: scale(2.1); opacity: 0; }}
+      }}
+"""
 
 # 18 outer promenade pedestrians + 20 interior city pedestrians (plazas & boulevards) = 38 total!
 ped_specs = [
@@ -499,8 +571,8 @@ inner_ped_specs = [
     (8.2, 8.75, 7.8, 9.25, "#fbbf24", 5.2, -2.4),
     (8.75, 8.1, 9.25, 7.85, "#a5b4fc", 5.0, -1.7),
     (9.1, 7.7, 9.1, 8.3, "#f472b6", 4.6, -3.1),
-    (8.75, 9.15, 9.25, 8.75, "#6ee7b7", 5.4, -0.9),
-    (9.0, 8.65, 8.7, 9.2, "#f8fafc", 5.1, -2.8),
+    (8.66, 8.98, 8.66, 9.30, "#6ee7b7", 5.4, -0.9),
+    (9.05, 8.66, 9.30, 8.92, "#f8fafc", 5.1, -2.8),
     # Left interior plazas (2,8), (1,9), (0,8)
     (1.75, 8.1, 2.25, 7.8, "#fbbf24", 5.3, -1.3),
     (2.2, 8.25, 1.8, 7.75, "#38bdf8", 4.9, -3.4),
@@ -911,6 +983,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         .bob-0 {{ animation: walkBob 0.48s ease-in-out infinite; }}
         .bob-1 {{ animation: walkBob 0.56s ease-in-out -0.2s infinite; }}
         .bob-2 {{ animation: walkBob 0.52s ease-in-out -0.35s infinite; }}
+{pg_css}
         {chr(10).join("        " + line for line in bld_css)}
       }}
 
@@ -981,6 +1054,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         50% {{ transform: translateY(-1.2px); }}
       }}
 {lander_kf}
+{pg_kf}
     </style>
   </defs>
 

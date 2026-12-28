@@ -248,10 +248,10 @@
         .ped-20 { transform: translate(430.9px, 318.0px); animation: walk-20 10.0s linear -1.7s infinite; }
         @keyframes walk-21 { 0% { transform: translate(438.6px, 315.9px); } 50% { transform: translate(426.4px, 323.0px); } 100% { transform: translate(438.6px, 315.9px); } }
         .ped-21 { transform: translate(432.5px, 319.5px); animation: walk-21 9.2s linear -3.1s infinite; }
-        @keyframes walk-22 { 0% { transform: translate(401.8px, 328.9px); } 50% { transform: translate(420.2px, 330.1px); } 100% { transform: translate(401.8px, 328.9px); } }
-        .ped-22 { transform: translate(411.0px, 329.5px); animation: walk-22 10.8s linear -0.9s infinite; }
-        @keyframes walk-23 { 0% { transform: translate(417.2px, 325.9px); } 50% { transform: translate(399.8px, 328.9px); } 100% { transform: translate(417.2px, 325.9px); } }
-        .ped-23 { transform: translate(408.5px, 327.4px); animation: walk-23 10.2s linear -2.8s infinite; }
+        @keyframes walk-22 { 0% { transform: translate(403.5px, 325.8px); } 50% { transform: translate(396.9px, 329.6px); } 100% { transform: translate(403.5px, 325.8px); } }
+        .ped-22 { transform: translate(400.2px, 327.7px); animation: walk-22 10.8s linear -0.9s infinite; }
+        @keyframes walk-23 { 0% { transform: translate(418.0px, 326.7px); } 50% { transform: translate(417.8px, 332.7px); } 100% { transform: translate(418.0px, 326.7px); } }
+        .ped-23 { transform: translate(417.9px, 329.7px); animation: walk-23 10.2s linear -2.8s infinite; }
         @keyframes walk-24 { 0% { transform: translate(280.2px, 233.9px); } 50% { transform: translate(296.6px, 236.3px); } 100% { transform: translate(280.2px, 233.9px); } }
         .ped-24 { transform: translate(288.4px, 235.1px); animation: walk-24 10.6s linear -1.3s infinite; }
         @keyframes walk-25 { 0% { transform: translate(286.3px, 241.0px); } 50% { transform: translate(288.4px, 230.4px); } 100% { transform: translate(286.3px, 241.0px); } }
@@ -283,6 +283,10 @@
         .bob-0 { animation: walkBob 0.48s ease-in-out infinite; }
         .bob-1 { animation: walkBob 0.56s ease-in-out -0.2s infinite; }
         .bob-2 { animation: walkBob 0.52s ease-in-out -0.35s infinite; }
+
+        .pg-ball { transform: translate(0px, 0px); animation: ballPass 2.8s ease-in-out infinite; }
+        .fnt-ring { transform-origin: 410.0px 330.0px; animation: fntPulse 2.2s ease-out infinite; }
+
                 @keyframes rise-0 { 0%, 44.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 47.0% { opacity: 1; } 72.0% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 82.0%, 100% { transform: scaleY(1); opacity: 1; } }
         .b-0 { transform-origin: 430.4px 129.6px; animation: rise-0 12.0s linear forwards; }
         @keyframes rise-1 { 0%, 44.0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); } 47.0% { opacity: 1; } 72.0% { transform: scaleY(1.02); opacity: 1; animation-timing-function: ease-in-out; } 82.0%, 100% { transform: scaleY(1); opacity: 1; } }
@@ -554,6 +558,16 @@
         50% { opacity: 1; }
       }
 
+
+      @keyframes ballPass {
+        0%, 100% { transform: translate(-6.1px, -2.5px); }
+        50% { transform: translate(6.1px, 1.7px); }
+      }
+      @keyframes fntPulse {
+        0% { transform: scale(0.6); opacity: 0.95; }
+        100% { transform: scale(2.1); opacity: 0; }
+      }
+
     </style>
   </defs>
 
@@ -756,12 +770,6 @@
       <polygon points="410.0,267.7 415.9,271.1 410.0,274.5 404.1,271.1" fill="#0a1019"/>
       <polygon points="188.9,221.3 414.5,351.6 410.0,354.2 184.4,223.9" fill="#1c2736" stroke="#2c3e55" stroke-width="0.4"/>
       <polygon points="631.1,221.3 635.6,223.9 410.0,354.2 405.5,351.6" fill="#1c2736" stroke="#2c3e55" stroke-width="0.4"/>
-      <polygon points="389.6,309.4 405.1,318.3 389.6,327.3 374.0,318.3" fill="#162231" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="0.65"/>
-      <ellipse cx="389.6" cy="318.3" rx="6.5" ry="3.2" fill="#38bdf8" opacity="0.16"/>
-      <polygon points="430.4,309.4 446.0,318.3 430.4,327.3 414.9,318.3" fill="#162231" stroke="#818cf8" stroke-opacity="0.38" stroke-width="0.65"/>
-      <ellipse cx="430.4" cy="318.3" rx="6.5" ry="3.2" fill="#818cf8" opacity="0.16"/>
-      <polygon points="410.0,321.2 425.5,330.1 410.0,339.1 394.5,330.1" fill="#162231" stroke="#34d399" stroke-opacity="0.38" stroke-width="0.65"/>
-      <ellipse cx="410.0" cy="330.1" rx="6.5" ry="3.2" fill="#34d399" opacity="0.16"/>
       <polygon points="410.0,274.0 425.5,282.9 410.0,291.9 394.5,282.9" fill="#162231" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="0.65"/>
       <ellipse cx="410.0" cy="282.9" rx="6.5" ry="3.2" fill="#38bdf8" opacity="0.16"/>
       <polygon points="287.4,226.8 302.9,235.7 287.4,244.7 271.8,235.7" fill="#162231" stroke="#a5b4fc" stroke-opacity="0.38" stroke-width="0.65"/>
@@ -774,6 +782,45 @@
       <ellipse cx="573.5" cy="235.7" rx="6.5" ry="3.2" fill="#fbbf24" opacity="0.16"/>
       <polygon points="573.5,203.2 589.0,212.1 573.5,221.1 558.0,212.1" fill="#162231" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="0.65"/>
       <ellipse cx="573.5" cy="212.1" rx="6.5" ry="3.2" fill="#38bdf8" opacity="0.16"/>
+      <ellipse cx="256.7" cy="212.1" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>
+      <line x1="256.7" y1="212.1" x2="256.7" y2="208.5" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="256.7" cy="207.0" r="3.6" fill="#10b981" fill-opacity="0.92"/>
+      <circle cx="255.7" cy="206.0" r="1.5" fill="#6ee7b7" fill-opacity="0.72"/>
+      <ellipse cx="247.5" cy="241.0" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>
+      <line x1="247.5" y1="241.0" x2="247.5" y2="237.4" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="247.5" cy="235.9" r="3.6" fill="#10b981" fill-opacity="0.92"/>
+      <circle cx="246.5" cy="234.9" r="1.5" fill="#6ee7b7" fill-opacity="0.72"/>
+      <ellipse cx="564.3" cy="211.5" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>
+      <line x1="564.3" y1="211.5" x2="564.3" y2="207.9" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="564.3" cy="206.4" r="3.6" fill="#10b981" fill-opacity="0.92"/>
+      <circle cx="563.3" cy="205.4" r="1.5" fill="#6ee7b7" fill-opacity="0.72"/>
+      <ellipse cx="572.5" cy="241.0" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>
+      <line x1="572.5" y1="241.0" x2="572.5" y2="237.4" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="572.5" cy="235.9" r="3.6" fill="#10b981" fill-opacity="0.92"/>
+      <circle cx="571.5" cy="234.9" r="1.5" fill="#6ee7b7" fill-opacity="0.72"/>
+      <polygon points="389.6,308.4 406.7,318.3 389.6,328.2 372.4,318.3" fill="#0c3b2c" stroke="#34d399" stroke-width="0.9" stroke-opacity="0.9"/>
+      <line x1="398.1" y1="313.3" x2="381.0" y2="323.2" stroke="#a7f3d0" stroke-width="0.65" stroke-opacity="0.8"/>
+      <ellipse cx="389.6" cy="318.3" rx="4.2" ry="2.1" fill="none" stroke="#a7f3d0" stroke-width="0.65" stroke-opacity="0.85"/>
+      <polyline points="383.8,311.7 383.8,309.8 378.1,313.1 378.1,315.0" fill="none" stroke="#f8fafc" stroke-width="0.85" stroke-opacity="0.92"/>
+      <polyline points="401.0,321.6 401.0,319.7 395.3,323.0 395.3,324.9" fill="none" stroke="#f8fafc" stroke-width="0.85" stroke-opacity="0.92"/>
+      <circle class="pg-ball" cx="389.6" cy="318.3" r="1.45" fill="#fef08a" filter="url(#softGlow)"/>
+      <polygon points="430.4,308.4 447.6,318.3 430.4,328.2 413.3,318.3" fill="#142347" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.9"/>
+      <line x1="421.9" y1="313.3" x2="439.0" y2="323.2" stroke="#fbbf24" stroke-width="0.65" stroke-opacity="0.85"/>
+      <ellipse cx="430.4" cy="318.3" rx="4.0" ry="2.0" fill="none" stroke="#7dd3fc" stroke-width="0.65" stroke-opacity="0.85"/>
+      <line x1="439.0" y1="313.4" x2="439.0" y2="308.7" stroke="#94a3b8" stroke-width="0.9"/>
+      <rect x="436.4" y="306.5" width="5.2" height="3.2" rx="0.5" fill="#e2e8f0" stroke="#38bdf8" stroke-width="0.4"/>
+      <ellipse cx="439.0" cy="310.1" rx="1.6" ry="0.7" fill="none" stroke="#fb923c" stroke-width="0.85"/>
+      <polygon points="410.0,320.2 427.2,330.1 410.0,340.0 392.8,330.1" fill="#0e3326" stroke="#34d399" stroke-width="0.7" stroke-opacity="0.65"/>
+      <ellipse cx="410.0" cy="330.0" rx="5.0" ry="2.5" fill="#0ea5e9" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="0.8"/>
+      <ellipse class="fnt-ring" cx="410.0" cy="330.0" rx="2.6" ry="1.3" fill="none" stroke="#e0f2fe" stroke-width="0.8"/>
+      <ellipse cx="409.2" cy="324.0" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>
+      <line x1="409.2" y1="324.0" x2="409.2" y2="320.4" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="409.2" cy="318.9" r="3.6" fill="#10b981" fill-opacity="0.92"/>
+      <circle cx="408.2" cy="317.9" r="1.5" fill="#6ee7b7" fill-opacity="0.72"/>
+      <ellipse cx="410.8" cy="335.8" rx="3.2" ry="1.6" fill="#030712" opacity="0.55"/>
+      <line x1="410.8" y1="335.8" x2="410.8" y2="332.2" stroke="#785a46" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="410.8" cy="330.7" r="3.6" fill="#059669" fill-opacity="0.92"/>
+      <circle cx="409.8" cy="329.7" r="1.5" fill="#a7f3d0" fill-opacity="0.72"/>
 
       <!-- Central blueprint diamond + building foundation plots -->
       <polygon class="bp" points="410.0,186.1 475.4,223.8 410.0,261.6 344.6,223.8" fill="none" stroke="#38bdf8" stroke-width="1.0" stroke-dasharray="4 4"/>
@@ -2862,19 +2909,19 @@
         </g>
         </g>
         <g class="post-build">
-        <g class="ped ped-23">
-          <g class="bob bob-2">
+        <g class="ped ped-22">
+          <g class="bob bob-1">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
-            <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#f8fafc"/>
+            <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#6ee7b7"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
         </g>
         <g class="post-build">
-        <g class="ped ped-22">
-          <g class="bob bob-1">
+        <g class="ped ped-23">
+          <g class="bob bob-2">
             <ellipse cx="0" cy="0.3" rx="1.9" ry="0.9" fill="#030712" opacity="0.6"/>
-            <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#6ee7b7"/>
+            <rect x="-1.2" y="-4.2" width="2.4" height="4.0" rx="0.9" fill="#f8fafc"/>
             <circle cx="0" cy="-5.4" r="1.25" fill="#f1f5f9"/>
           </g>
         </g>
