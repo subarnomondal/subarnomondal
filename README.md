@@ -2,7 +2,8 @@
   <img src="assets/banner.svg" alt="Hiyoku016 — Full-Stack Developer &amp; SaaS Architect" width="100%" />
 </p>
 
-Focused on local-first AI agents, autonomous browser automation, and high-performance web interfaces.
+**Subarno "Rivu" Mondal** (`Hiyoku016`) · B.Tech CSE (AI/ML) at **IEM Kolkata** · First Runner-Up, LTIMindtree Ideathon 2025.  
+Focused on local-first AI agents, autonomous browser automation, and high-performance web interfaces — **[Portfolio → subarno-portfolio.vercel.app](https://subarno-portfolio.vercel.app)**.
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Hiyoku016 — Profile Summary Terminal" width="100%" />
@@ -105,7 +106,7 @@ Focused on local-first AI agents, autonomous browser automation, and high-perfor
 <br/>
 
 <p align="center">
-  Currently building <a href="https://github.com/subarnomondal/CLIO"><strong>CLIO</strong></a> &amp; <a href="https://github.com/subarnomondal/CursorPilot"><strong>CursorPilot</strong></a> &#183; Open to full-stack &amp; AI engineering internships and collaborations.
+  Currently building <a href="https://github.com/subarnomondal/CLIO"><strong>CLIO</strong></a> &amp; <a href="https://github.com/subarnomondal/CursorPilot"><strong>CursorPilot</strong></a> &#183; <a href="https://subarno-portfolio.vercel.app"><strong>Portfolio</strong></a> &#183; Open to full-stack &amp; AI engineering internships and collaborations.
 </p>
 
 <img src="assets/wave.svg" alt="" width="100%" />
