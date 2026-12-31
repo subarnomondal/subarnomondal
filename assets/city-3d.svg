@@ -3326,7 +3326,7 @@
     <text x="24" y="398" class="hud ph ph-2" fill="#818cf8">Phase 02 &#183; Structural Extrusion</text>
     <text x="24" y="398" class="hud ph ph-3" fill="#38bdf8">Phase 03 &#183; Telemetry &amp; Lighting</text>
     <text x="24" y="398" class="hud ph ph-4" fill="#34d399">Phase 04 &#183; Skyline Online</text>
-    <text x="796" y="398" text-anchor="end" class="hud">287 Contribs &#183; 52 Active Days &#183; Live</text>
+    <text x="796" y="398" text-anchor="end" class="hud">288 Contribs &#183; 52 Active Days &#183; Live</text>
     <rect x="24" y="406" width="772" height="2" rx="1" fill="#1f2937"/>
     <rect class="prog-bar" x="24" y="406" width="772" height="2" rx="1" fill="url(#orbitGrad)"/>
   </g>
